@@ -1,0 +1,41 @@
+{
+  "status": "synthetic_only",
+  "seed": 20261128,
+  "n_problems": 300,
+  "n_vertices_small": 7,
+  "exact_matches": 300,
+  "tighter_than_box": 137,
+  "box_certified": 69,
+  "forest_certified": 78,
+  "cycle_rejected": true,
+  "runtime_median_ms": [
+    {
+      "m": 50,
+      "k": 50,
+      "edges": 1584,
+      "ms": 1.96
+    },
+    {
+      "m": 100,
+      "k": 100,
+      "edges": 6042,
+      "ms": 5.42
+    },
+    {
+      "m": 200,
+      "k": 200,
+      "edges": 23893,
+      "ms": 19.5
+    },
+    {
+      "m": 500,
+      "k": 500,
+      "edges": 150864,
+      "ms": 110.2
+    }
+  ],
+  "timing_repetitions": 5,
+  "biological_data_used": false,
+  "trained_model": false,
+  "novelty_established": false
+}
