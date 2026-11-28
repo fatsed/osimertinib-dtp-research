@@ -1,0 +1,83 @@
+{
+  "status": "retrospective_LOCO_common_mask_stress_not_cross_study",
+  "source_sha256": "c4bd1b3d7e158783347a7b678df70bec2c590728a59486d67fcb3a8e21750949",
+  "manifest_sha256": "4de006d4bd2f39316de70a90ad55b8f9a127d5826014b21edd02256c4c567f15",
+  "local_full_results_sha256": "a817963fa1051e19e0fe60a3a075eef504b6827da8ee4957a94ce8e3b5a0c266",
+  "exhaustive_checks": 1000,
+  "unique_evaluation_samples": 28,
+  "reference_samples": 8,
+  "results": [
+    {
+      "missing": 0,
+      "cohorts": 4,
+      "n": 28,
+      "raw_accepted": 28,
+      "raw_wrong": 3,
+      "raw_dtp_correct": 12,
+      "shared_accepted": 23,
+      "shared_wrong": 1,
+      "shared_dtp_correct": 6,
+      "tighter_lower": 0,
+      "exact_lower": 0.75,
+      "exact_upper": 0.9583333333333333,
+      "independent_lower": 0.75,
+      "independent_upper": 0.9583333333333333
+    },
+    {
+      "missing": 7,
+      "cohorts": 200,
+      "n": 1400,
+      "raw_accepted": 546,
+      "raw_wrong": 1,
+      "raw_dtp_correct": 502,
+      "shared_accepted": 30,
+      "shared_wrong": 0,
+      "shared_dtp_correct": 0,
+      "tighter_lower": 122,
+      "exact_lower": 0.214375,
+      "exact_upper": 1,
+      "independent_lower": 0.01875,
+      "independent_upper": 1
+    },
+    {
+      "missing": 10,
+      "cohorts": 200,
+      "n": 1400,
+      "raw_accepted": 377,
+      "raw_wrong": 0,
+      "raw_dtp_correct": 373,
+      "shared_accepted": 5,
+      "shared_wrong": 0,
+      "shared_dtp_correct": 0,
+      "tighter_lower": 64,
+      "exact_lower": 0.06229166666666667,
+      "exact_upper": 1,
+      "independent_lower": 0.003125,
+      "independent_upper": 1
+    },
+    {
+      "missing": 20,
+      "cohorts": 200,
+      "n": 1400,
+      "raw_accepted": 43,
+      "raw_wrong": 0,
+      "raw_dtp_correct": 43,
+      "shared_accepted": 0,
+      "shared_wrong": 0,
+      "shared_dtp_correct": 0,
+      "tighter_lower": 0,
+      "exact_lower": 0,
+      "exact_upper": 1,
+      "independent_lower": 0,
+      "independent_upper": 1
+    }
+  ],
+  "feasible_cohorts": 604,
+  "zero_in_cutoff_interval": [
+    0,
+    148,
+    178,
+    200
+  ],
+  "gate": "STOP_AS_PREDICTION_IMPROVEMENT_RETAIN_CONDITIONAL_EVALUATION_RESULT"
+}
