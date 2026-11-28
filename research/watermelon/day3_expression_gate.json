@@ -1,0 +1,69 @@
+{
+  "status": "exploratory_same_study_shared_founder_population_not_independent",
+  "genes": 22166,
+  "cells": 56419,
+  "eligible_early_cells": 2803,
+  "groups": 1090,
+  "results": [
+    {
+      "train": 1,
+      "test": 2,
+      "method": "size",
+      "n": 563,
+      "cycling": 91,
+      "auc": 0.5511734028683181,
+      "ap": 0.17407313336478258,
+      "ba": 0.5440608120692867
+    },
+    {
+      "train": 1,
+      "test": 2,
+      "method": "expression",
+      "n": 563,
+      "cycling": 91,
+      "auc": 0.6577807785434905,
+      "ap": 0.28292573290068257,
+      "ba": 0.606572452970758
+    },
+    {
+      "train": 1,
+      "test": 2,
+      "method": "combined",
+      "n": 563,
+      "cycling": 91,
+      "auc": 0.6547774259638666,
+      "ap": 0.2804039206340452,
+      "ba": 0.6131262804991618
+    },
+    {
+      "train": 2,
+      "test": 1,
+      "method": "size",
+      "n": 527,
+      "cycling": 57,
+      "auc": 0.556476297125793,
+      "ap": 0.12293027181303193,
+      "ba": 0.5615341545352743
+    },
+    {
+      "train": 2,
+      "test": 1,
+      "method": "expression",
+      "n": 527,
+      "cycling": 57,
+      "auc": 0.7050391937290034,
+      "ap": 0.25069510961000663,
+      "ba": 0.6493467711832773
+    },
+    {
+      "train": 2,
+      "test": 1,
+      "method": "combined",
+      "n": 527,
+      "cycling": 57,
+      "auc": 0.7039567002612915,
+      "ap": 0.2533060639022897,
+      "ba": 0.6634378499440089
+    }
+  ]
+}
