@@ -1,0 +1,124 @@
+{
+  "status": "reproducibility_and_cross_platform_stress_not_independent_validation",
+  "source_replay": {
+    "score_count": 300,
+    "max_abs_difference": 0
+  },
+  "target_replay": {
+    "n": 9,
+    "max_abs_difference": 0,
+    "summary_identical": true,
+    "alias_corrected_max_abs_difference": 0
+  },
+  "theory": {
+    "completion_enumerations": 400,
+    "gap_condition_checks": 800,
+    "shared_ba_enumerations": 500,
+    "passed": 1700
+  },
+  "watermelon": {
+    "study": "GSE150949",
+    "pc9_cells": 16477,
+    "groups": 7,
+    "matched_genes": 98,
+    "unmatched": [
+      "NTF3",
+      "PTPRCAP"
+    ],
+    "input_hashes": {
+      "metadata": "8f3495c01769e942108f357ec43de129a88787d7b744fa1e36c6ee3f17a05ba8",
+      "matrix": "a3650c9c07d4ddffb0075e2b0a28fe6057d89f92b1e998ec7a4cb2964124579e"
+    },
+    "profiles": [
+      {
+        "pool": "Ex1_0_A",
+        "n": 1290,
+        "state": "naive",
+        "L": 0.3027532232517049,
+        "U": 1.6027608821270076,
+        "call": 1
+      },
+      {
+        "pool": "Ex1_0_B",
+        "n": 804,
+        "state": "naive",
+        "L": 0.2990559144777729,
+        "U": 1.5990635733530756,
+        "call": 1
+      },
+      {
+        "pool": "Ex2_0",
+        "n": 1399,
+        "state": "naive",
+        "L": 0.3061839122664301,
+        "U": 1.6061915711417327,
+        "call": 1
+      },
+      {
+        "pool": "Ex2_10_Non-cycling",
+        "n": 3709,
+        "state": "non-cycling",
+        "L": 0.6140709447001202,
+        "U": 1.9140786035754231,
+        "call": 1
+      },
+      {
+        "pool": "Ex3_0",
+        "n": 3526,
+        "state": "naive",
+        "L": 0.1516965471228629,
+        "U": 1.4517042059981655,
+        "call": 1
+      },
+      {
+        "pool": "Ex3_10_Cycling",
+        "n": 2147,
+        "state": "cycling",
+        "L": 0.10380987845870049,
+        "U": 1.4038175373340032,
+        "call": 1
+      },
+      {
+        "pool": "Ex3_10_Non-cycling",
+        "n": 3602,
+        "state": "non-cycling",
+        "L": 0.4362566503500648,
+        "U": 1.7362643092253673,
+        "call": 1
+      }
+    ],
+    "mask_results": [
+      {
+        "additional_missing": 7,
+        "n": 210,
+        "exact_width": 2.55604767060333,
+        "box_width": 2.8905794889631866,
+        "exact_accepted": 47,
+        "box_accepted": 14,
+        "exact_wrong": 15,
+        "box_wrong": 0
+      },
+      {
+        "additional_missing": 10,
+        "n": 210,
+        "exact_width": 3.042704440173608,
+        "box_width": 3.5012947781748487,
+        "exact_accepted": 15,
+        "box_accepted": 0,
+        "exact_wrong": 2,
+        "box_wrong": 0
+      },
+      {
+        "additional_missing": 20,
+        "n": 210,
+        "exact_width": 4.679597857453697,
+        "box_width": 5.471963743461085,
+        "exact_accepted": 0,
+        "box_accepted": 0,
+        "exact_wrong": 0,
+        "box_wrong": 0
+      }
+    ]
+  },
+  "decision": "mathematical_and_replay_checks_pass; predictive_transfer_not_validated; novelty_not_established"
+}
