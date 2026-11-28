@@ -1,0 +1,151 @@
+{
+  "status": "retrospective_same_study_no_independent_validation",
+  "full_local_results_sha256": "db7ea0eb4c18aec416bbdf78451e8138635a9ee9f54537a0ccb69323955757e7",
+  "input_hashes": {
+    "GSE193256_HCC827_ATAC_counts.filtered.annotated.tsv.gz": "9c4e722c5921747eb1a8888b7722d7f38d46dd63d73f0f4b79511c97addb12ff",
+    "GSE193256_H1975_ATAC_counts.filtered.annotated.tsv.gz": "9d30dfc8f5bdbe29111053a5c2c4892a1f268ac1ae9c2ad3d683ecbd14506200",
+    "GSE193256_HCC2935_ATAC_counts.filtered.annotated.tsv.gz": "4878acff26f0be271e266e8ac2652d3a6518d5bbb37d19e58b3c245469e9c771",
+    "GSE193256_PC9_ATAC_counts.filtered.annotated.tsv.gz": "60859d8742ef6a13f5a7590965ccd822c0829c626855d941a13d8ba24c689856",
+    "GSE193258_RNAseq_log2TPM_abundance (1).tsv.gz": "c4bd1b3d7e158783347a7b678df70bec2c590728a59486d67fcb3a8e21750949",
+    "matrix_manifest.csv": "4de006d4bd2f39316de70a90ad55b8f9a127d5826014b21edd02256c4c567f15"
+  },
+  "line_order": [
+    "H1975",
+    "HCC2935",
+    "HCC827",
+    "PC9"
+  ],
+  "atac_inventory": [
+    {
+      "line": "H1975",
+      "peaks": 76952,
+      "promoter_peaks": 35918,
+      "promoter_genes": 14885,
+      "rna_overlap": 12617
+    },
+    {
+      "line": "HCC2935",
+      "peaks": 65264,
+      "promoter_peaks": 29125,
+      "promoter_genes": 14287,
+      "rna_overlap": 12219
+    },
+    {
+      "line": "HCC827",
+      "peaks": 30709,
+      "promoter_peaks": 16371,
+      "promoter_genes": 10489,
+      "rna_overlap": 9183
+    },
+    {
+      "line": "PC9",
+      "peaks": 69565,
+      "promoter_peaks": 35841,
+      "promoter_genes": 15260,
+      "rna_overlap": 13020
+    }
+  ],
+  "summary": [
+    {
+      "method": "protected",
+      "ba": 0.9375,
+      "mean_auc": 1,
+      "dtp_correct": 12,
+      "correct": 33,
+      "fold_ba": [
+        0.9166666666666666,
+        1,
+        0.8333333333333334,
+        1
+      ],
+      "acute_fp": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "panel_overlap": [
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    {
+      "method": "atac_signed",
+      "ba": 0.9166666666666666,
+      "mean_auc": 1,
+      "dtp_correct": 12,
+      "correct": 32,
+      "fold_ba": [
+        0.9166666666666666,
+        1,
+        0.75,
+        1
+      ],
+      "acute_fp": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "panel_overlap": [
+        91,
+        87,
+        88,
+        85
+      ]
+    },
+    {
+      "method": "atac_unsigned",
+      "ba": 0.9166666666666666,
+      "mean_auc": 1,
+      "dtp_correct": 12,
+      "correct": 32,
+      "fold_ba": [
+        0.9166666666666666,
+        1,
+        0.75,
+        1
+      ],
+      "acute_fp": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "panel_overlap": [
+        91,
+        89,
+        88,
+        90
+      ]
+    },
+    {
+      "method": "atac_sham",
+      "ba": 0.875,
+      "mean_auc": 1,
+      "dtp_correct": 12,
+      "correct": 30,
+      "fold_ba": [
+        0.75,
+        0.9166666666666666,
+        0.8333333333333334,
+        1
+      ],
+      "acute_fp": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "panel_overlap": [
+        92,
+        91,
+        88,
+        86
+      ]
+    }
+  ],
+  "gate": "STOP_NO_GAIN_OVER_RNA_ONLY"
+}
