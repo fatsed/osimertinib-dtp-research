@@ -4,6 +4,7 @@ Conditional on declared uncertainty sets; not a statistical confidence interval.
 import numpy as np
 
 def cutoff_interval(ref, source):
+    """Return the outer cutoff interval; exactness is not assumed."""
     ref=np.asarray(ref,float); a,b=source
     if ref.ndim!=2 or ref.shape[1]!=2 or not len(ref) or not np.isfinite(ref).all() or np.any(ref[:,0]>ref[:,1]) or not np.isfinite([a,b]).all() or a>b: raise ValueError('invalid reference bounds')
     return float(max(ref[:,0]-b)),float(min(ref[:,1]-a))
@@ -29,3 +30,23 @@ def calls(intervals,cut,tol=1e-9):
     l,u=np.asarray(intervals).T;a,b=cut
     if a>b: raise ValueError('empty cutoff set')
     return np.where(l>b+tol,1,np.where(u<a-tol,-1,0))
+
+
+def checked_cutoff_interval(ref, source, gap_bounds):
+    """Classify the outer cutoff interval using the sufficient gap condition.
+
+    Returns (interval, status), where status is 'exact', 'outer_only',
+    or 'infeasible'. Exactness assumes independent reference completions
+    and valid adjacent-exchange upper bounds; numerical arithmetic is
+    floating point. Failure of the sufficient condition is not proof
+    that the interval is inexact.
+    """
+    interval = cutoff_interval(ref, source)
+    gaps = np.asarray(gap_bounds, dtype=float)
+    if gaps.shape != (len(ref),) or not np.isfinite(gaps).all() or np.any(gaps < 0):
+        raise ValueError("one finite nonnegative gap bound per reference is required")
+    if interval[0] > interval[1]:
+        return interval, "infeasible"
+    a, b = map(float, source)
+    status = "exact" if np.all(gaps <= b - a) else "outer_only"
+    return interval, status
