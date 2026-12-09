@@ -2,7 +2,7 @@
   "source_repository": "fatsed/osimertinib-response-ml",
   "source_commit": "3130b2051639ada5bbed82596a42c4e592966eac",
   "archive_role": "selected public historical evidence; not active code, not a standalone replay",
-  "selection": "source-only feature universe correction, frozen Acute/DTP baseline, ranking and threshold diagnostics, cross-study stress test; not equivalent to current DTP-versus-rest",
+  "selection": "source-only feature universe correction, frozen Acute/DTP baseline, ranking and threshold diagnostics, cross-study stress test; not equivalent to current DTP-versus-rest; includes the original Stage-35 binary baseline package modules and packaging metadata.",
   "license_status": "No explicit project license identified at inspected tip; author-directed preservation of already-public material, not a new general redistribution grant. Release licensing and third-party review remain open.",
   "files": [
     {
@@ -54,6 +54,56 @@
       "source_path": "results/cross_study_threshold_stress_test.json",
       "git_blob_sha": "c02fa442a4988f751f60fa3725b80670a69f9a12",
       "destination": "archive/legacy_response_ml/results/cross_study_threshold_stress_test.json"
+    },
+    {
+      "source_path": "src/osimertinib_ml/__init__.py",
+      "git_blob_sha": "2145aff1c9133667aebae753e859907aef79ec33",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/__init__.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/data/cohorts.py",
+      "git_blob_sha": "0bf384d46995d6525b9dfa01f4d2bfedf4ee64fa",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/data/cohorts.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/features/selection.py",
+      "git_blob_sha": "f5d8f66b6b919a23a881871d656a190ec8d20531",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/features/selection.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/models/baselines.py",
+      "git_blob_sha": "7b0f1c964c7ded7d79453cf5a2801d0be7b30627",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/baselines.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/evaluation/metrics.py",
+      "git_blob_sha": "a7a7b9aea55ab47faee4855bfe976b900f0af9b6",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/evaluation/metrics.py"
+    },
+    {
+      "source_path": "pyproject.toml",
+      "git_blob_sha": "5456d57571b6cc1c679eaa7d16fff413ec20f5dd",
+      "destination": "archive/legacy_response_ml/pyproject.toml"
+    },
+    {
+      "source_path": "src/osimertinib_ml/data/__init__.py",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/data/__init__.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/features/__init__.py",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/features/__init__.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/models/__init__.py",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/__init__.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/evaluation/__init__.py",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/evaluation/__init__.py"
     }
   ]
 }
