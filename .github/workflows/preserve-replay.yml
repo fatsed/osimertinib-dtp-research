@@ -1,0 +1,86 @@
+name: Preserve verified replay artifacts
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/preserve-replay.yml'
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  preserve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48308904385
+          name: replay-core-7022d04cd268c02c82a1998efbdc861ae5652712
+          path: local_runs/preserve/core
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48308904385
+          name: replay-khan-7022d04cd268c02c82a1998efbdc861ae5652712
+          path: local_runs/preserve/khan
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48308904580
+          name: geo-replay-source-7022d04cd268c02c82a1998efbdc861ae5652712
+          path: local_runs/preserve/source
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48308904580
+          name: geo-replay-target-7022d04cd268c02c82a1998efbdc861ae5652712
+          path: local_runs/preserve/target
+      - name: Verify provenance and retain explicitly allowed derived files
+        run: |
+          python - <<'PY'
+          import hashlib, json, shutil
+          from pathlib import Path
+          source = Path("local_runs/preserve")
+          dest = Path("results/replay/fresh-2026-12-09")
+          commit = "7022d04cd268c02c82a1998efbdc861ae5652712"
+          files = {
+              "core": ["verification.json", "unittest.log", "rank_audit.log", "unequal.log", "cutoff.log", "model_algebra.log"],
+              "khan": ["verification.json", "khan.json", "khan.log"],
+              "source": ["verification.json", "washout.json", "shared.json", "solvers.json", "washout.log", "shared.log", "solvers.log"],
+              "target": ["verification.json", "external_alias.json", "external_alias.log"],
+          }
+          if dest.exists():
+              raise SystemExit("Refusing to overwrite an existing replay snapshot")
+          provenance = {"tested_commit": commit, "public_inputs_only": True,
+                        "runs": {"core": 48308904385, "khan": 48308904385,
+                                 "source": 48308904580, "target": 48308904580},
+                        "sha256": {}}
+          for mode, names in files.items():
+              report = json.loads((source / mode / "verification.json").read_text())
+              if (report.get("status"), report.get("commit"), report.get("mode")) != ("passed", commit, mode):
+                  raise SystemExit(f"Unexpected verification report: {mode}")
+              for name in names:
+                  p = source / mode / name
+                  if not p.is_file() or p.is_symlink():
+                      raise SystemExit(f"Missing/invalid expected artifact: {p}")
+                  q = dest / mode / name
+                  q.parent.mkdir(parents=True, exist_ok=True)
+                  shutil.copyfile(p, q)
+                  provenance["sha256"][f"{mode}/{name}"] = hashlib.sha256(q.read_bytes()).hexdigest()
+          (dest / "provenance.json").write_text(json.dumps(provenance, indent=2) + "\n")
+          PY
+      - name: Commit immutable replay snapshot to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f results/replay/fresh-2026-12-09
+          git commit -m "Preserve verified fresh-checkout replay artifacts (2026-12-09)"
+          git push origin HEAD:main
