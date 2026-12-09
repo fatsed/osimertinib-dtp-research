@@ -1,0 +1,52 @@
+name: Public GEO checksum replay
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-geo.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    name: ${{ matrix.mode }} GEO replay
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [source, target]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Install replay dependencies and package
+        run: |
+          python -m pip install -r requirements-replay.txt
+          python -m pip install --no-deps -e .
+          python -m pip check
+          python -m pip freeze
+      - name: Download public GEO supplementary inputs
+        run: |
+          mkdir -p local_runs/geo-input
+          curl --fail --location --retry 3 --silent --show-error 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193258/suppl/GSE193258_RNAseq_log2TPM_abundance.tsv.gz' -o local_runs/geo-input/GSE193258_RNAseq_log2TPM_abundance.tsv.gz
+          if [ "${{ matrix.mode }}" = target ]; then
+            curl --fail --location --retry 3 --silent --show-error 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE255nnn/GSE255958/suppl/GSE255958_RAW.tar' -o local_runs/geo-input/GSE255958_RAW.tar
+          fi
+      - name: Source replay
+        if: matrix.mode == 'source'
+        run: python tools/reproduce.py source --source local_runs/geo-input/GSE193258_RNAseq_log2TPM_abundance.tsv.gz --out local_runs/source
+      - name: Target replay
+        if: matrix.mode == 'target'
+        run: python tools/reproduce.py target --source local_runs/geo-input/GSE193258_RNAseq_log2TPM_abundance.tsv.gz --target local_runs/geo-input/GSE255958_RAW.tar --out local_runs/target
+      - name: Retain derived public-data results and verification reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: geo-replay-${{ matrix.mode }}-${{ github.sha }}
+          path: local_runs/${{ matrix.mode }}/
+          if-no-files-found: warn
