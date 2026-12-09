@@ -1,80 +1,69 @@
-# Osimertinib DTP Research — Exploratory Cross-Study Analysis
+# Exact rank-completion and shared-threshold certification
 
-Reproducible research code for exploratory **observed-state classification** of osimertinib-treated lung cancer cell-line transcriptomic samples. The project compares expression/rank-based representations and examines sensitivity to cell-line holdout, external-study transfer, missing genes, and differences in experimental design.
+Research code for conditional robustness of fixed affine rank-based transcriptomic classifiers, with osimertinib-associated treatment states as a case study.
 
-> **Research status (November 2026):** exploratory, supervisor-review stage. Neither biological state identity nor independent external validation has been established. The results **do not** establish a clinically useful response predictor, a causal/persistence-specific biomarker, or a new state-of-the-art algorithm.
+**Status:** release preparation / research review. This repository does not establish clinical utility, independent DTP validation, biological specificity, or priority over classical optimization algorithms. A certificate concerns decision invariance, not predictive correctness.
 
-## Data and experimental scope
+## Core methods
 
-- Development source: [GSE193258](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193258), four cell lines (H1975, HCC2935, HCC827, PC9). The primary binary task uses 24 Control/DTP samples; the three-class development task uses 36 Control/Acute/DTP samples.
-- Exploratory three-class cross-study stress test: [GSE255958](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255958), nine PC9 samples (three each Control, Acute, DTP). Three *Resistant* samples are **excluded**, not relabeled DTP.
-- Additional previously inspected exploratory datasets are assessed by stages 07–15; consult their audit reports for sample eligibility, expression scales, and label caveats.
-- Source Acute (24 h) and DTP (21 d) labels are confounded with treatment duration. Other studies differ in dose, culture conditions, gene annotations, and expression-processing provenance.
+- Exact score extrema over admissible rank completions, preserving observed order and ties.
+- Convex-hull solver, checked against dynamic programming and classical chain decomposition; pairwise box relaxation as a comparator.
+- Reference-based shared-cutoff uncertainty: the interval is exact only under the stated sufficient condition (or separate proof of exactness).
+- Conditional empirical balanced-accuracy bounds under independent specimen completions.
 
-## Project layout
+The scheduling equivalence and assumptions are documented in [the contribution audit](research/contribution_audit/CONTRIBUTION_AUDIT.md). The hull solver is a specialization, not a new general scheduling algorithm.
 
-```text
-scripts/            Sequential data audit, modeling, stress tests, and evidence checks (01–20)
-data/raw/           Downloaded source material (local; Git-ignored)
-data/processed/     Derived matrices (local; Git-ignored)
-data/metadata/      GEO metadata, alignment, manifests, evaluation protocol (local; Git-ignored)
-outputs/            Results, figures and audit reports (local; Git-ignored)
-requirements.txt   Pinned Python package versions
-```
+## Data and evaluation
 
-The public repository is primarily a **code snapshot**, not a complete data or results archive. The metadata, matrices and historical output files required by later stages must be generated locally from the audited original sources. A fresh clone cannot directly execute stages 16–20 without these prerequisites.
+| Dataset | Role |
+|---|---|
+| GSE193258 | 36 primary profiles, four cell lines; retrospective leave-one-cell-line-out DTP vs Control + Acute |
+| GSE255958 | Nine previously inspected PC9 profiles; frozen cross-study stress test, not independent validation |
+| Khan (ISLP) | 63 training and 20 test profiles; separate computational benchmark, not validation of the DTP classifier |
+| GSE150949 | Exploratory pooled single-cell cross-platform stress test |
 
-## Environment
+Earlier Control/DTP and three-class endpoints are distinct from the principal DTP-versus-rest task. Exposure duration is confounded with treatment-state labels.
 
-Tested locally with Python 3.12 (64-bit) and the pinned requirements:
+## Repository map
 
-```powershell
+| Path | Purpose |
+|---|---|
+| [research/rank_completion/](research/rank_completion/) | Exact hull and DP solvers, box comparison, missing-gene and alias audits |
+| [research/shared_shift/](research/shared_shift/) | Shared-cutoff BA sweep and reference-assisted experiments |
+| [research/contribution_audit/](research/contribution_audit/) | Classical solver, gap condition, solver comparisons and Khan benchmark |
+| [research/base_study/](research/base_study/) | Source manifests, classifier reconstruction and auxiliary experiments |
+| [research/watermelon/](research/watermelon/) | Cross-platform stress test |
+| [scripts/](scripts/) | Historical staged analyses, data preparation and model experiments |
+| [research/graph_certifiable/](research/graph_certifiable/) and [research/robust_training/](research/robust_training/) | Exploratory methods and negative results retained for provenance |
+| [results/](results/) | Earlier consolidated exploratory results, not the final certification tables |
+
+## Archived computational evidence
+
+- Source solver comparison: 2,880 repeated sample–mask evaluations; hull, DP and chain agree within approximately 3.56e-15. At seven missing genes, exact accepted 225/720 versus 161/720 for the box relaxation. See [summary](research/contribution_audit/summary.json).
+- Khan benchmark: four one-vs-rest tasks on the same 20 test profiles; 9,600 repeated score evaluations. See [benchmark protocol](research/contribution_audit/KHAN_BENCHMARK.md) and [recorded results](research/contribution_audit/khan_benchmark_results.json).
+- Reference interval exactness and numerical replay: see [validation audit](research/contribution_audit/VALIDATION_AUDIT.md).
+- External transfer and identifier reconciliation: see [alias audit](research/rank_completion/EXTERNAL_ALIAS_AUDIT.md). Complete-panel decisions can remain incorrect.
+
+Mask repetitions are not independent biological observations. Conditional bounds are not statistical confidence intervals.
+
+## Environment and checks
+
+The historical Python environment targets Python 3.12 and uses pinned [requirements](requirements.txt). The Khan benchmark is a separate Node.js ES module.
+
+From the repository root:
+
+```bash
 python -m venv .venv
-.\.venv\Scripts\Activate.ps1
+# Activate the environment for your operating system.
 python -m pip install -r requirements.txt
+python research/rank_completion/test_audit.py
+python research/shared_shift/test_unequal.py
 ```
 
-The scripts should be invoked from the repository root. The data acquisition/QC workflow begins at `scripts/01_geo_audit.py` and proceeds through stages 02–05 before modeling. Review each script's usage, source-data requirements and guard conditions; do not infer that a file present on disk has approved biological labels.
+These checks are computational tests, not biological validation. See [release verification notes](docs/REPRODUCIBILITY.md) for provenance, input requirements and the distinction between archived and newly reproduced outputs.
 
-## Audit and evidence commands (when upstream local inputs exist)
+## Reproducibility status
 
-```powershell
-python scripts/18_protocol_integrity_audit.py --self-test
-python scripts/18_protocol_integrity_audit.py --full-hashes --run-upstream-self-tests
+The archived research snapshot is commit [2648863b6f393c0be7b9c3b91b100a9c3d0d5681](https://github.com/fatsed/osimertinib-dtp-research/tree/2648863b6f393c0be7b9c3b91b100a9c3d0d5681). Raw expression files and some historical local outputs are not tracked. End-to-end execution from a fresh clone has not yet been independently verified. Do not treat a historical summary or successful synthetic test as a fresh reproduction.
 
-python scripts/19_confounding_feasibility_audit.py --self-test
-python scripts/19_confounding_feasibility_audit.py
-
-python scripts/20_final_evidence_pack.py --self-test
-python scripts/20_final_evidence_pack.py
-```
-
-Key generated local reports:
-
-- `outputs/protocol_audit/18_audit.md` / `18_audit.json`
-- `outputs/confounding_feasibility/19_design_audit.md` / `19_design_audit.json`
-- `outputs/final_evidence/20_paper_ready_tables.md` / `20_evidence_manifest.json`
-
-Stage 20 recalculates descriptive metrics from stored per-sample predictions and checks identities against prior reports. **It does not retrain models, optimize thresholds, test significance or perform new independent validation.**
-
-## Summary of the current three-class exploration
-
-The source leave-one-cell-line-out evaluation contains 36 pooled held-out predictions across four distinct folds; each fold fits on 27 samples. The raw-expression logistic-regression comparator had **35/36 correct** in the pooled source holdouts. In the previously inspected GSE255958 nine-sample comparison it had **8/9 correct** when trained on all 36 source samples, and **9/9 correct** when source PC9 was excluded (27 training samples). For the selected-rank classifier the analogous external scores were **9/9** and **7/9**.
-
-These are small, **post-hoc exploratory** scores. Do not use them to select a winner and then present the same external dataset as untouched validation. Full details and per-class recalls are in `20_paper_ready_tables.md` after local generation.
-
-## Open limitations and required review
-
-1. Biological labels, expression mappings, and biological replicate interpretation still require independent source-supported review.
-2. Acute and DTP differ in treatment duration; their contrast cannot isolate intrinsic DTP specificity.
-3. External transfer is historically inspected and is not a confirmatory validation set.
-4. Cross-study gene-symbol compatibility and normalization/processing differences are not fully resolved; source and external expression units must not be pooled naïvely.
-5. Six GSE303413 treatment-dose annotation discrepancies remain unresolved.
-6. Stage 18 passes mechanical integrity checks, not a proof that every leakage path has been ruled out.
-7. Small test sizes make precision and generalization claims unwarranted.
-
-The appropriate manuscript framing is **exploratory observed-state classification and cross-study stress testing**. Confirmatory or clinical claims require independently adjudicated samples and a genuinely untouched test set.
-
-## Reproducibility and responsible publication
-
-Retain source accessions, download-file checksums, preprocessing manifests, code commit SHA and prediction-level output hashes with the final study record. Avoid committing local raw datasets, derived data, environment folders or unreviewed output files. When writing about performance, distinguish source LOCO from cross-study tests, binary from three-class tasks, and descriptive scores from independently validated results.
+Earlier development code: [osimertinib-response-ml](https://github.com/fatsed/osimertinib-response-ml). All historical branches and files remain intact during release preparation.
