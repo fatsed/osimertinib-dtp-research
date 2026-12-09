@@ -1,0 +1,59 @@
+{
+  "source_repository": "fatsed/osimertinib-response-ml",
+  "source_commit": "3130b2051639ada5bbed82596a42c4e592966eac",
+  "archive_role": "selected public historical evidence; not active code, not a standalone replay",
+  "selection": "source-only feature universe correction, frozen Acute/DTP baseline, ranking and threshold diagnostics, cross-study stress test; not equivalent to current DTP-versus-rest",
+  "license_status": "No explicit project license identified at inspected tip; author-directed preservation of already-public material, not a new general redistribution grant. Release licensing and third-party review remain open.",
+  "files": [
+    {
+      "source_path": "docs/stage34_research_direction.md",
+      "git_blob_sha": "e31cc955fdb210d7f5ea57c820c3f12baf49b4f2",
+      "destination": "archive/legacy_response_ml/docs/stage34_research_direction.md"
+    },
+    {
+      "source_path": "scripts/34_source_only_rebaseline.py",
+      "git_blob_sha": "75f991b146b9a161c2b4c9ab10be857f5af08637",
+      "destination": "archive/legacy_response_ml/scripts/34_source_only_rebaseline.py"
+    },
+    {
+      "source_path": "scripts/35_dtp_vs_acute_benchmark.py",
+      "git_blob_sha": "fd751dfd5dd329d48662a2816a258783e2760723",
+      "destination": "archive/legacy_response_ml/scripts/35_dtp_vs_acute_benchmark.py"
+    },
+    {
+      "source_path": "scripts/binary_score_diagnostics.py",
+      "git_blob_sha": "f00c15e299070280392e1221d4479b1c96c54c29",
+      "destination": "archive/legacy_response_ml/scripts/binary_score_diagnostics.py"
+    },
+    {
+      "source_path": "scripts/binary_threshold_transfer.py",
+      "git_blob_sha": "b3e850c593956eac96cb92cf0fb99ad5a3eb8f73",
+      "destination": "archive/legacy_response_ml/scripts/binary_threshold_transfer.py"
+    },
+    {
+      "source_path": "scripts/cross_study_threshold_stress_test.py",
+      "git_blob_sha": "af73977a82354571dce9b76bfce4687e937448bd",
+      "destination": "archive/legacy_response_ml/scripts/cross_study_threshold_stress_test.py"
+    },
+    {
+      "source_path": "results/dcsl_stage35_binary_dtp_acute_loco.json",
+      "git_blob_sha": "152872b02afd866554750d61591e36c41704fea0",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage35_binary_dtp_acute_loco.json"
+    },
+    {
+      "source_path": "results/binary_score_diagnostics.json",
+      "git_blob_sha": "38dc5056bea24f859b1ed843092ffcdf2c9a525b",
+      "destination": "archive/legacy_response_ml/results/binary_score_diagnostics.json"
+    },
+    {
+      "source_path": "results/binary_threshold_transfer_development.json",
+      "git_blob_sha": "b0388556f5f56ec7cd99cb2789ce95c6494d7bf6",
+      "destination": "archive/legacy_response_ml/results/binary_threshold_transfer_development.json"
+    },
+    {
+      "source_path": "results/cross_study_threshold_stress_test.json",
+      "git_blob_sha": "c02fa442a4988f751f60fa3725b80670a69f9a12",
+      "destination": "archive/legacy_response_ml/results/cross_study_threshold_stress_test.json"
+    }
+  ]
+}
