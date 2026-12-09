@@ -5,7 +5,15 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/verify-geo.yml'
-      - 'src/rankcert/models.py'
+      - 'src/rankcert/**'
+      - 'tools/reproduce.py'
+      - 'data/input_manifest.json'
+      - 'research/rank_completion/**'
+      - 'research/shared_shift/**'
+      - 'research/contribution_audit/**'
+      - 'research/base_study/**'
+      - 'requirements-replay.txt'
+      - 'pyproject.toml'
   workflow_dispatch:
 
 permissions:

@@ -11,6 +11,29 @@ permissions:
   contents: read
 
 jobs:
+  package:
+    name: NumPy-only wheel installation
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Build wheel
+        run: python -m pip wheel --no-deps . --wheel-dir "$RUNNER_TEMP/rankcert-wheel"
+      - name: Install in isolated environment
+        run: |
+          python -m venv "$RUNNER_TEMP/rankcert-core"
+          "$RUNNER_TEMP/rankcert-core/bin/python" -m pip install numpy==2.3.5
+          "$RUNNER_TEMP/rankcert-core/bin/python" -m pip install --no-deps "$RUNNER_TEMP"/rankcert-wheel/*.whl
+          "$RUNNER_TEMP/rankcert-core/bin/python" -m pip check
+      - name: Public API without optional dependencies
+        run: |
+          cd "$RUNNER_TEMP"
+          "$RUNNER_TEMP/rankcert-core/bin/python" -c 'import importlib.util; assert importlib.util.find_spec("scipy") is None; assert importlib.util.find_spec("sklearn") is None; import rankcert; print(rankcert.__file__)'
+          "$RUNNER_TEMP/rankcert-core/bin/python" "$GITHUB_WORKSPACE/tests/test_public_api.py" -v
+
   replay:
     name: ${{ matrix.mode }} replay
     runs-on: ubuntu-24.04

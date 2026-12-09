@@ -1,5 +1,5 @@
-# Candidate release replay environment, matching the installed audit environment
-# (Python 3.13.5). Fresh-install and full replay are still release gates.
+# Verified unified replay environment (Python 3.13.5).
+# See docs/REPRODUCIBILITY.md for exact tested commits and scope.
 # Preserve requirements.txt as the historical exploratory environment.
 numpy==2.3.5
 scipy==1.17.0

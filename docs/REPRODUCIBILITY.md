@@ -67,7 +67,7 @@ The Khan function was previously executed directly on retrieved data; the standa
 
 Paths in this table are relative to `research/`. The earlier rank-completion README reports historical mask-order results; use the contribution-audit snapshot for the later solver comparison, not the older counts.
 
-**Important API caveat:** `shared_shift.cutoff_interval` calculates the outer interval intersection, not an unconditional exact feasible set. The release-facing `checked_cutoff_interval(ref, source, gap_bounds)` reports `exact`, `outer_only`, or `infeasible` using the sufficient condition. Supply valid adjacent-exchange gap bounds for every reference. Before reporting sharp bounds, require exactness (or establish it separately), verify feasibility, and retain the independent-completion assumptions. The source shared-shift and external alias runners now explicitly check this condition; data-dependent replay after integration remains pending. Historical shared-shift runner output must be interpreted alongside the later contribution audit. Floating-point tolerance is not formally verified arithmetic.
+**Important API caveat:** `shared_shift.cutoff_interval` calculates the outer interval intersection, not an unconditional exact feasible set. The release-facing `checked_cutoff_interval(ref, source, gap_bounds)` reports `exact`, `outer_only`, or `infeasible` using the sufficient condition. Supply valid adjacent-exchange gap bounds for every reference. Before reporting sharp bounds, require exactness (or establish it separately), verify feasibility, and retain the independent-completion assumptions. The source shared-shift and external alias runners now explicitly check this condition; the source and target paths subsequently passed fresh-checkout replay (see dated records below). Historical shared-shift runner output must be interpreted alongside the later contribution audit. Floating-point tolerance is not formally verified arithmetic.
 
 ## Release gates
 
@@ -75,7 +75,7 @@ Paths in this table are relative to `research/`. The earlier rank-completion REA
 - [x] Run algorithmic and historical inference regression tests and record results.
 - [x] Retrieve and verify the public inputs for the four unified modes.
 - [x] Reproduce selected archived source model metrics, exact solver counts, shared-cutoff results, target score extrema and Khan benchmark using the unified runner.
-- [ ] Check exactness status and distinguish outer bounds from sharp bounds in public entry points.
+- [x] Implement and regression-test explicit exactness status and distinguish outer bounds from sharp bounds in public entry points. Scientific proof review remains separate.
 - [ ] Map final manuscript tables/figures to committed scripts and machine-readable artifacts.
 - [ ] Review dependencies, licensing and publication permissions before tagging a release.
 - [ ] Approve the release and update the default branch only after scientific review.
@@ -98,3 +98,7 @@ Tested commit: 7022d04cd268c02c82a1998efbdc861ae5652712. Python 3.13.5, NumPy 2.
 | target | source and target SHA-256 checked; archived score extrema and shared-threshold diagnostics matched | [target report](../results/replay/fresh-2026-12-09/target/verification.json) |
 
 Runs [48308904385](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48308904385) and [48308904580](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48308904580). Full derived JSON and logs were preserved at commit c84f41ed90a3425e73d7d67c720b6faf4b1262fd; see [provenance](../results/replay/fresh-2026-12-09/provenance.json). Historical raw data and the earlier reconstructed replay JSON files were not copied or fabricated. Current runner compares selected GEO quantities rather than a byte-identical original full output; historical timing is not reproduced by definition. The missing Table 5–8 outputs are a separate release gate.
+
+## Model-contract follow-up
+
+The model input guard changes at `35dfd3ced574c88bde85848dd39429add23b1d8d` passed [source/target GEO replay](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48320069789). After correcting the synthetic test fixture (without changing model code), `c4243be65f2cb19536f875fc5081a083a924dbc8` passed [core/Khan verification](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48320176072). The first core attempt failed; it is superseded by the successful corrected fixture run. Historical artifacts remain unchanged. The new NumPy-only wheel check is a package-installation test, not an additional scientific experiment. See [public API](PUBLIC_API.md).

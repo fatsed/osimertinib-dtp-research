@@ -34,7 +34,7 @@ Earlier Control/DTP and three-class endpoints are distinct from the principal DT
 
 ## Repository map
 
-The installable numerical core is in [src/rankcert/](src/rankcert/). Original module paths are compatibility entry points. Install with `python -m pip install -e .` (numerical core) or `python -m pip install -e ".[models]"` (model recipes). The public `rankcert.certify_cohort` workflow reports exact, outer-only or infeasible status; outer-only bounds need not be sharp.
+The installable numerical core is in [src/rankcert/](src/rankcert/). Original module paths are compatibility entry points. Install with `python -m pip install -e .` (numerical core) or `python -m pip install -e ".[models]"` (model recipes). The public `rankcert.certify_cohort` workflow reports exact, outer-only or infeasible status; outer-only bounds need not be sharp. See the [public API and synthetic example](docs/PUBLIC_API.md).
 
 | Path | Purpose |
 |---|---|
@@ -45,7 +45,7 @@ The installable numerical core is in [src/rankcert/](src/rankcert/). Original mo
 | [research/watermelon/](research/watermelon/) | Cross-platform stress test |
 | [scripts/](scripts/) | Historical staged analyses, data preparation and model experiments |
 | [archive/](archive/) | Stopped graph and robust-margin research directions, preserved separately |
-| [results/](results/) | Earlier consolidated exploratory results, not the final certification tables |
+| [results/](results/) | Historical exploratory outputs and separately identified verified certification replay artifacts |
 
 ## Archived computational evidence
 
