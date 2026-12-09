@@ -27,6 +27,7 @@ Run from the repository root with the pinned Python environment. The angle-brack
 ```bash
 python research/rank_completion/test_audit.py
 python research/shared_shift/test_unequal.py
+python research/shared_shift/test_cutoff_status.py
 python research/shared_shift/run_gate.py <source_rna> research/base_study/matrix_manifest.csv <new_shared_json>
 python research/contribution_audit/verify.py <source_rna> research/base_study/matrix_manifest.csv <new_shared_json> <new_solver_json>
 python research/base_study/representation_control.py <source_rna> research/base_study/matrix_manifest.csv
@@ -49,7 +50,7 @@ The Khan function was previously executed directly on retrieved data; the standa
 
 Paths in this table are relative to `research/`. The earlier rank-completion README reports historical mask-order results; use the contribution-audit snapshot for the later solver comparison, not the older counts.
 
-**Important API caveat:** `shared_shift.cutoff_interval` calculates the outer interval intersection, not an unconditional exact feasible set. Before reporting sharp bounds, check the sufficient adjacent-exchange gap condition for each reference (or otherwise establish exactness), verify feasibility, and retain the independent-completion assumptions. Historical shared-shift runner output must be interpreted alongside the later contribution audit. Floating-point tolerance is not formally verified arithmetic.
+**Important API caveat:** `shared_shift.cutoff_interval` calculates the outer interval intersection, not an unconditional exact feasible set. The release-facing `checked_cutoff_interval(ref, source, gap_bounds)` reports `exact`, `outer_only`, or `infeasible` using the sufficient condition. Supply valid adjacent-exchange gap bounds for every reference. Before reporting sharp bounds, require exactness (or establish it separately), verify feasibility, and retain the independent-completion assumptions. The historical API and runners remain unchanged; the new status API is not yet integrated into all runners. Historical shared-shift runner output must be interpreted alongside the later contribution audit. Floating-point tolerance is not formally verified arithmetic.
 
 ## Release gates
 
