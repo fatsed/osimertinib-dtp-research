@@ -1,0 +1,90 @@
+name: Preserve verified figures and inspect historical paths
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/preserve-figures.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: write
+jobs:
+  preserve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48309945987
+          name: verified-replay-figures
+          path: local_runs/preserve-figures
+      - name: Validate figure artifact and inspect public Git history
+        run: |
+          python - <<'PY'
+          import hashlib, json, subprocess, shutil
+          from pathlib import Path
+          def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+          def git(*args): return subprocess.check_output(["git", *args], text=True)
+          src = Path("local_runs/preserve-figures")
+          dest = Path("results/replay/fresh-2026-12-09/figures")
+          manifest = json.loads((src/"manifest.json").read_text())
+          provenance = json.loads(Path("results/replay/fresh-2026-12-09/provenance.json").read_text())
+          assert manifest["tested_commit"] == provenance["tested_commit"]
+          assert manifest["style_sha256"] == sha(Path("tools/publication.mplstyle"))
+          assert manifest["status"] == "diagnostic_replay_figures_not_final_manuscript"
+          names = {"rank_completion", "shared_threshold", "target_alias", "khan_benchmark"}
+          assert set(manifest["figures"]) == names
+          files = set()
+          for stem, item in manifest["figures"].items():
+              assert item["input_sha256"] == provenance["sha256"][item["input"]]
+              assert set(item["outputs"]) == {f"{stem}.{ext}" for ext in ("pdf","svg","png")}
+              for name, digest in item["outputs"].items():
+                  p = src/name
+                  assert p.is_file() and not p.is_symlink() and sha(p) == digest
+                  data = p.read_bytes()
+                  if name.endswith(".pdf"): assert data.startswith(b"%PDF-")
+                  if name.endswith(".png"): assert data.startswith(bytes.fromhex("89504e470d0a1a0a"))
+                  if name.endswith(".svg"): assert b"<svg" in data
+                  files.add(name)
+          assert not dest.exists(), "Refusing to overwrite existing evidence"
+          dest.mkdir()
+          for name in sorted(files | {"manifest.json"}):
+              shutil.copyfile(src/name, dest/name)
+          (dest/"artifact_provenance.json").write_text(json.dumps({
+              "render_commit":"fd2516dae86b38fe815d8dcea6cd87438efbc4cd",
+              "run_id":48309945987,"artifact_id":16287452838,
+              "manifest_sha256":sha(dest/"manifest.json"),
+              "status":"verified_render_diagnostics_not_final_manuscript"
+          },indent=2)+"\n")
+          # All reachable refs in this public checkout, not private repositories.
+          refs = git("for-each-ref","--format=%(refname) %(objectname)","refs/heads","refs/remotes/origin","refs/tags").splitlines()
+          paths = set(git("log","--all","--full-history","--name-only","--format=").splitlines())
+          expected = ["evaluation_protocol.json","geo_samples.csv","expression_alignment.csv","expression_manifest.json",
+                      "15_predictions.csv","15_summary.json","16_acute_vs_dtp_predictions.csv","16_acute_vs_dtp_summary.json",
+                      "16_washout_predictions.csv","16_washout_summary.json","16_three_class_predictions.csv",
+                      "17_pc9_excluded_predictions.csv","17_pc9_excluded_summary.json",
+                      "27_predictions.csv","27_selected_genes.csv","27_summary.json","28_predictions.csv","28_selected_genes.csv","28_summary.json",
+                      "31_predictions.csv","31_summary.json","34_predictions.csv","34_summary.json","35_predictions.csv","35_summary.json",
+                      "38_predictions.csv","39_predictions.csv","39_summary.json","47_source_scores.csv","47_source_oof_provenance.json",
+                      "48_predictions.csv","48_provenance.json","49_predictions.csv","49_provenance.json",
+                      "rankcert_uploaded_replay.json","rankcert_mask_replay.json","FatemeSedighizadeh.docx"]
+          inventory = {"scope":"reachable refs of canonical public repository only","head":git("rev-parse","HEAD").strip(),
+                       "refs":refs,"distinct_historical_paths":len(paths-{""}),
+                       "matches":{n:sorted(p for p in paths if Path(p).name==n) for n in expected}}
+          out=Path("results/replay/historical-path-inventory.json")
+          assert not out.exists()
+          out.write_text(json.dumps(inventory,indent=2)+"\n")
+          print(json.dumps(inventory,indent=2))
+          PY
+      - name: Preserve derived figures and public path inventory
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f results/replay/fresh-2026-12-09/figures results/replay/historical-path-inventory.json
+          git commit -m "Preserve verified diagnostic figures and audit reachable historical paths"
+          git push origin HEAD:main
