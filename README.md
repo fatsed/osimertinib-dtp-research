@@ -4,6 +4,10 @@ Research code for conditional robustness of fixed affine rank-based transcriptom
 
 **Status:** release preparation / research review. This repository does not establish clinical utility, independent DTP validation, biological specificity, or priority over classical optimization algorithms. A certificate concerns decision invariance, not predictive correctness.
 
+## Canonical working repository
+
+`main` is the intended single working branch for this manuscript. The historical research and release branches are retained for provenance, not parallel development. See [repository consolidation](docs/REPOSITORY_CONSOLIDATION.md) and [publication roadmap](docs/PUBLICATION_ROADMAP.md). This is a working research snapshot, not a publication-ready release.
+
 ## Core methods
 
 - Exact score extrema over admissible rank completions, preserving observed order and ties.
@@ -73,6 +77,6 @@ Earlier development code: [osimertinib-response-ml](https://github.com/fatsed/os
 
 ## Unified verification
 
-See [input provenance](data/input_manifest.json), [replay instructions](docs/REPRODUCIBILITY.md) and [latest verification evidence](docs/REPLAY_2026-12-09.md). The archived Khan benchmark was reproduced exactly by direct function execution. Source and external GEO replays and full fresh-clone validation remain open.
+See [input provenance](data/input_manifest.json), [replay instructions](docs/REPRODUCIBILITY.md) and [latest verification evidence](docs/REPLAY_2026-12-09.md). The archived Khan benchmark was reproduced exactly by direct function execution. Selected source and external GEO results were subsequently reproduced using retrieved code and checksum-matched uploaded data; see [replay evidence index](results/replay/README.md). Full fresh-clone validation, historical results recovery, and release review remain open.
 
 The [manuscript evidence map](docs/MANUSCRIPT_EVIDENCE.md) distinguishes tracked results, recovered benchmark evidence and missing historical outputs.
