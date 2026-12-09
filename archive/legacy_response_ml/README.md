@@ -12,3 +12,7 @@ Original public files from [osimertinib-response-ml at 3130b2051639ada5bbed82596
 These are original archived reports and selected scripts, not fresh runs, replacements for Tables 5–8, or active rankcert code. The copied scripts retain historical paths/imports; transitive dependencies, protocol reports and input matrices are not all included. For original execution use the full pinned upstream checkout and its original dependency/input checks. Do not add this namespace to the installable package or silently mix endpoints.
 
 No explicit project license was identified at the inspected tip. Author-directed preservation of already-public material is not a general third-party redistribution grant; publication license and dependency/input rights review remain open.
+
+## Stage-35 dependency retention
+
+The original binary benchmark modules for cohort/split validation, feature selection, baseline models and metrics, package initializers, and packaging metadata are preserved under this archive. They are not part of the canonical rankcert package. Other historical model modules, the Stage-32 runner, protocol reports and input matrices remain dependencies of the upstream checkout; this is not a standalone replay. No experiment was rerun.
