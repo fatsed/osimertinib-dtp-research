@@ -1,6 +1,6 @@
-# Selected public response-ML development evidence
+# Public response-ML historical snapshot
 
-Original public files from [osimertinib-response-ml at 3130b2051639ada5bbed82596a42c4e592966eac](https://github.com/fatsed/osimertinib-response-ml/tree/3130b2051639ada5bbed82596a42c4e592966eac). The upstream repository and all Git history are retained. No private repository material, raw data, or manuscript is imported. Exact original Git blob identities are recorded in manifest.json.
+All 144 tracked files from `fatsed/osimertinib-response-ml` at commit `3130b2051639ada5bbed82596a42c4e592966eac` are retained here. See [original README](ORIGINAL_README.md) and [manifest](manifest.json). The upstream repository and all Git history are retained. No private repository material, raw data, or manuscript is imported. Exact original Git blob identities are recorded in manifest.json.
 
 ## Scientific role
 
@@ -9,7 +9,7 @@ Original public files from [osimertinib-response-ml at 3130b2051639ada5bbed82596
 - Score and threshold diagnostics: ranking versus fixed decisions. Recorded fixed-zero and training-side threshold BA were 0.8333 and 0.7917; transductive median alignment reached 1.0 on balanced, previously inspected folds and is not inductive validation.
 - Cross-study stress test: previously inspected six Acute/DTP target observations and target-intersected gene space; distinct from the final nine-sample PC9 transfer.
 
-These are original archived reports and selected scripts, not fresh runs, replacements for Tables 5–8, or active rankcert code. The copied scripts retain historical paths/imports; selected transitive dependencies and protocol reports are included, but original input matrices and other dependencies are not all included. For original execution use the full pinned upstream checkout and its original dependency/input checks. Do not add this namespace to the installable package or silently mix endpoints.
+These are original archived reports and scripts, not fresh runs, replacements for Tables 5–8, or active rankcert code. The copied scripts retain historical paths/imports; all files tracked at the pinned commit are included, but original untracked inputs and the original execution environment are not supplied. Use the original dependency/input checks for any historical replay. Do not add this namespace to the installable package or silently mix endpoints.
 
 No explicit project license was identified at the inspected tip. Author-directed preservation of already-public material is not a general third-party redistribution grant; publication license and dependency/input rights review remain open.
 
@@ -25,4 +25,8 @@ Stage 32's locked-manifest verification requires the original Stage-30 GEO prove
 
 ## Exploratory failures and robustness evidence
 
-Original scripts, reports and selected tests for PC9 failures, cell-line generalization, cross-study transfer, washout, cell-cycle sensitivity, feature stability, pairwise and reference-conditioned development are preserved here to document the research path, including negative results. Their cohorts, feature universes, endpoints and validation status are not interchangeable with the final study. No historical experiment or test was rerun. The upstream pinned checkout remains the reference for uncopied dependencies and the original history; this is not a complete standalone replay.
+Original scripts, reports and selected tests for PC9 failures, cell-line generalization, cross-study transfer, washout, cell-cycle sensitivity, feature stability, pairwise and reference-conditioned development are preserved here to document the research path, including negative results. Their cohorts, feature universes, endpoints and validation status are not interchangeable with the final study. No historical experiment or test was rerun. The upstream pinned checkout remains the reference for the original Git history; this is not a standalone replay.
+
+## Complete tracked snapshot
+
+The final retention pass includes the remaining scripts, reports, tests, documentation, 14 original PNG figures, and the original cohort-audit workbook. All 144 source paths have byte-identical Git blobs in the manifest; the original README is renamed to `ORIGINAL_README.md` to preserve the separate archival guide. No raw expression files or private repository content were added. The original repository remains the authority for its full commit history. A complete tracked snapshot does not supply untracked historical inputs, validate the contents of every artifact, or establish publication rights. No experiment or historical test was rerun.

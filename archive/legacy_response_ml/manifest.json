@@ -1,44 +1,169 @@
 {
   "source_repository": "fatsed/osimertinib-response-ml",
   "source_commit": "3130b2051639ada5bbed82596a42c4e592966eac",
-  "archive_role": "selected public historical evidence; not active code, not a standalone replay",
-  "selection": "source-only feature universe correction, frozen Acute/DTP baseline, ranking and threshold diagnostics, cross-study stress test; not equivalent to current DTP-versus-rest; includes the original Stage-35 binary baseline package modules and packaging metadata.; retains the remaining historical model modules, Stage-32 runner, Stage-31 protocol, baseline and Stage-32/34 numerical reports, and selected tests.; retains selected GEO provenance, locked-protocol generation, data-preparation and baseline scripts, reports and tests.; retains exploratory cross-study transfer, washout, cell-cycle sensitivity, domain generalization, PC9 failure, feature stability and alternative-model evidence with selected tests.",
+  "archive_role": "complete tracked-file snapshot of the pinned public historical development commit; not active code or a standalone replay",
+  "selection": "All 144 tracked files from the pinned public response-ML commit; original README preserved as ORIGINAL_README.md, archive README and manifest added for provenance.",
   "license_status": "No explicit project license identified at inspected tip; author-directed preservation of already-public material, not a new general redistribution grant. Release licensing and third-party review remain open.",
   "files": [
+    {
+      "source_path": ".gitignore",
+      "git_blob_sha": "9e3611f89b3c620507a5219c64fa37b445bf6811",
+      "destination": "archive/legacy_response_ml/.gitignore"
+    },
+    {
+      "source_path": "README.md",
+      "git_blob_sha": "5983b0f1729103b827bac873811e559f619f644f",
+      "destination": "archive/legacy_response_ml/ORIGINAL_README.md"
+    },
+    {
+      "source_path": "configs/dataset_candidates.csv",
+      "git_blob_sha": "7067a0b43bcd3dd54c0d590104e5e3b466531d64",
+      "destination": "archive/legacy_response_ml/configs/dataset_candidates.csv"
+    },
+    {
+      "source_path": "data/metadata/README.md",
+      "git_blob_sha": "700be6e302345169a3bccb5292a1b233e1ecd133",
+      "destination": "archive/legacy_response_ml/data/metadata/README.md"
+    },
+    {
+      "source_path": "data/processed/.gitkeep",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "destination": "archive/legacy_response_ml/data/processed/.gitkeep"
+    },
+    {
+      "source_path": "data/raw/.gitkeep",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "destination": "archive/legacy_response_ml/data/raw/.gitkeep"
+    },
+    {
+      "source_path": "docs/DATA_DICTIONARY.md",
+      "git_blob_sha": "d62416684153f731e3fee698bfac576ffb3449b2",
+      "destination": "archive/legacy_response_ml/docs/DATA_DICTIONARY.md"
+    },
+    {
+      "source_path": "docs/Osimertinib_GEO_Cohort_Audit.xlsx",
+      "git_blob_sha": "d3bcef3a1b506a5fe0315d1a3406ef270d74511e",
+      "destination": "archive/legacy_response_ml/docs/Osimertinib_GEO_Cohort_Audit.xlsx"
+    },
+    {
+      "source_path": "docs/RESEARCH_DECISIONS.md",
+      "git_blob_sha": "6bd132683d14ddeafa9ca7f68b0df5c370818dc3",
+      "destination": "archive/legacy_response_ml/docs/RESEARCH_DECISIONS.md"
+    },
+    {
+      "source_path": "docs/literature_matrix.csv",
+      "git_blob_sha": "bdcad630ca495d93dcf9325f34a9dd5d51be2729",
+      "destination": "archive/legacy_response_ml/docs/literature_matrix.csv"
+    },
+    {
+      "source_path": "docs/stage30_geo_provenance_review.md",
+      "git_blob_sha": "b981e504967a5cdd90ed65fd811c050174a455ca",
+      "destination": "archive/legacy_response_ml/docs/stage30_geo_provenance_review.md"
+    },
+    {
+      "source_path": "docs/stage31_evaluation_protocol.md",
+      "git_blob_sha": "acb3b9d017aa6a18ca6b46905029d84478d01c1b",
+      "destination": "archive/legacy_response_ml/docs/stage31_evaluation_protocol.md"
+    },
     {
       "source_path": "docs/stage34_research_direction.md",
       "git_blob_sha": "e31cc955fdb210d7f5ea57c820c3f12baf49b4f2",
       "destination": "archive/legacy_response_ml/docs/stage34_research_direction.md"
     },
     {
-      "source_path": "scripts/34_source_only_rebaseline.py",
-      "git_blob_sha": "75f991b146b9a161c2b4c9ab10be857f5af08637",
-      "destination": "archive/legacy_response_ml/scripts/34_source_only_rebaseline.py"
+      "source_path": "experiments/README.md",
+      "git_blob_sha": "50bb0bfe9affd1f0127b9507e3ad982301bc8b43",
+      "destination": "archive/legacy_response_ml/experiments/README.md"
     },
     {
-      "source_path": "scripts/35_dtp_vs_acute_benchmark.py",
-      "git_blob_sha": "fd751dfd5dd329d48662a2816a258783e2760723",
-      "destination": "archive/legacy_response_ml/scripts/35_dtp_vs_acute_benchmark.py"
+      "source_path": "figures/README.md",
+      "git_blob_sha": "246f53ec21f11fff0920429f5fadbe5d4a0bc8ae",
+      "destination": "archive/legacy_response_ml/figures/README.md"
     },
     {
-      "source_path": "scripts/binary_score_diagnostics.py",
-      "git_blob_sha": "f00c15e299070280392e1221d4479b1c96c54c29",
-      "destination": "archive/legacy_response_ml/scripts/binary_score_diagnostics.py"
+      "source_path": "figures/dcsl_stage24_pc9_margins.png",
+      "git_blob_sha": "80d2497c00cb23e84f8ceead95da96fa55ad7054",
+      "destination": "archive/legacy_response_ml/figures/dcsl_stage24_pc9_margins.png"
     },
     {
-      "source_path": "scripts/binary_threshold_transfer.py",
-      "git_blob_sha": "b3e850c593956eac96cb92cf0fb99ad5a3eb8f73",
-      "destination": "archive/legacy_response_ml/scripts/binary_threshold_transfer.py"
+      "source_path": "figures/dcsl_stage26_feature_overlap.png",
+      "git_blob_sha": "e1afdb3291ed2fb984d00a7b8a7b968594c03516",
+      "destination": "archive/legacy_response_ml/figures/dcsl_stage26_feature_overlap.png"
     },
     {
-      "source_path": "scripts/cross_study_threshold_stress_test.py",
-      "git_blob_sha": "af73977a82354571dce9b76bfce4687e937448bd",
-      "destination": "archive/legacy_response_ml/scripts/cross_study_threshold_stress_test.py"
+      "source_path": "figures/dcsl_stage27_failure_audit.png",
+      "git_blob_sha": "856e55288bbd13822fd054b14b60dcf52e765570",
+      "destination": "archive/legacy_response_ml/figures/dcsl_stage27_failure_audit.png"
     },
     {
-      "source_path": "results/dcsl_stage35_binary_dtp_acute_loco.json",
-      "git_blob_sha": "152872b02afd866554750d61591e36c41704fea0",
-      "destination": "archive/legacy_response_ml/results/dcsl_stage35_binary_dtp_acute_loco.json"
+      "source_path": "figures/dcsl_stage28_domain_generalization.png",
+      "git_blob_sha": "e9a70b83dc5aa52560da06a82f3c29c5456c7958",
+      "destination": "archive/legacy_response_ml/figures/dcsl_stage28_domain_generalization.png"
+    },
+    {
+      "source_path": "figures/dcsl_stage29_scale_audit.png",
+      "git_blob_sha": "a63b39f0d5f594274a2754442a2460e712f08493",
+      "destination": "archive/legacy_response_ml/figures/dcsl_stage29_scale_audit.png"
+    },
+    {
+      "source_path": "figures/dcsl_stage32_nested_loco_dtp_recall.png",
+      "git_blob_sha": "e7f8719ba1dc2bd77cb44ca0b97d1dfc82e7b392",
+      "destination": "archive/legacy_response_ml/figures/dcsl_stage32_nested_loco_dtp_recall.png"
+    },
+    {
+      "source_path": "figures/dcsl_stage33_pc9_dtp_logit_margins.png",
+      "git_blob_sha": "e743df54d2742adcdd8d7a0a39b2668062ca31a1",
+      "destination": "archive/legacy_response_ml/figures/dcsl_stage33_pc9_dtp_logit_margins.png"
+    },
+    {
+      "source_path": "figures/dcsl_stage34_source_only_nested_loco_dtp_recall.png",
+      "git_blob_sha": "4eafe89828fc337ff1df961d05466705e11bcc64",
+      "destination": "archive/legacy_response_ml/figures/dcsl_stage34_source_only_nested_loco_dtp_recall.png"
+    },
+    {
+      "source_path": "figures/gse254485_timecourse_distances.png",
+      "git_blob_sha": "f5f5d7f6be39b51cd3e9621349ad71ddcf16d448",
+      "destination": "archive/legacy_response_ml/figures/gse254485_timecourse_distances.png"
+    },
+    {
+      "source_path": "figures/gse335846_expression_distributions.png",
+      "git_blob_sha": "4929e9d2b21877be7920242fc748ff8f05548ed0",
+      "destination": "archive/legacy_response_ml/figures/gse335846_expression_distributions.png"
+    },
+    {
+      "source_path": "figures/pca_gse193258_cell_line.png",
+      "git_blob_sha": "c29f54dbe2ac99f159b59cd6b2bb7c9df2a2e291",
+      "destination": "archive/legacy_response_ml/figures/pca_gse193258_cell_line.png"
+    },
+    {
+      "source_path": "figures/pca_gse193258_state.png",
+      "git_blob_sha": "6f1bc573cc573386140b9dbc9c9d1a55b3b25182",
+      "destination": "archive/legacy_response_ml/figures/pca_gse193258_state.png"
+    },
+    {
+      "source_path": "figures/pca_gse254485_timecourse.png",
+      "git_blob_sha": "6cddab973a9f91ec079815dec0778df653c1337e",
+      "destination": "archive/legacy_response_ml/figures/pca_gse254485_timecourse.png"
+    },
+    {
+      "source_path": "figures/qc_gse254485_library_sizes.png",
+      "git_blob_sha": "cc0e5a8726816e96c6bf13ff1f4dc0fee02ebd34",
+      "destination": "archive/legacy_response_ml/figures/qc_gse254485_library_sizes.png"
+    },
+    {
+      "source_path": "pyproject.toml",
+      "git_blob_sha": "5456d57571b6cc1c679eaa7d16fff413ec20f5dd",
+      "destination": "archive/legacy_response_ml/pyproject.toml"
+    },
+    {
+      "source_path": "results/README.md",
+      "git_blob_sha": "b341ad0b1ffd33e8f1b3412c3716cf58c4e635cb",
+      "destination": "archive/legacy_response_ml/results/README.md"
+    },
+    {
+      "source_path": "results/baseline_gse193258_loco.json",
+      "git_blob_sha": "020510642b82b83e6d6a50bc7464581f60f8a05e",
+      "destination": "archive/legacy_response_ml/results/baseline_gse193258_loco.json"
     },
     {
       "source_path": "results/binary_score_diagnostics.json",
@@ -51,244 +176,14 @@
       "destination": "archive/legacy_response_ml/results/binary_threshold_transfer_development.json"
     },
     {
-      "source_path": "results/cross_study_threshold_stress_test.json",
-      "git_blob_sha": "c02fa442a4988f751f60fa3725b80670a69f9a12",
-      "destination": "archive/legacy_response_ml/results/cross_study_threshold_stress_test.json"
-    },
-    {
-      "source_path": "src/osimertinib_ml/__init__.py",
-      "git_blob_sha": "2145aff1c9133667aebae753e859907aef79ec33",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/__init__.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/data/cohorts.py",
-      "git_blob_sha": "0bf384d46995d6525b9dfa01f4d2bfedf4ee64fa",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/data/cohorts.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/features/selection.py",
-      "git_blob_sha": "f5d8f66b6b919a23a881871d656a190ec8d20531",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/features/selection.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/models/baselines.py",
-      "git_blob_sha": "7b0f1c964c7ded7d79453cf5a2801d0be7b30627",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/baselines.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/evaluation/metrics.py",
-      "git_blob_sha": "a7a7b9aea55ab47faee4855bfe976b900f0af9b6",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/evaluation/metrics.py"
-    },
-    {
-      "source_path": "pyproject.toml",
-      "git_blob_sha": "5456d57571b6cc1c679eaa7d16fff413ec20f5dd",
-      "destination": "archive/legacy_response_ml/pyproject.toml"
-    },
-    {
-      "source_path": "src/osimertinib_ml/data/__init__.py",
-      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/data/__init__.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/features/__init__.py",
-      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/features/__init__.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/models/__init__.py",
-      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/__init__.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/evaluation/__init__.py",
-      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/evaluation/__init__.py"
-    },
-    {
-      "source_path": "docs/stage31_evaluation_protocol.md",
-      "git_blob_sha": "acb3b9d017aa6a18ca6b46905029d84478d01c1b",
-      "destination": "archive/legacy_response_ml/docs/stage31_evaluation_protocol.md"
-    },
-    {
-      "source_path": "results/baseline_gse193258_loco.json",
-      "git_blob_sha": "020510642b82b83e6d6a50bc7464581f60f8a05e",
-      "destination": "archive/legacy_response_ml/results/baseline_gse193258_loco.json"
-    },
-    {
-      "source_path": "results/dcsl_stage31_evaluation_protocol.json",
-      "git_blob_sha": "96c2d8ff9c2678cc8b17aa53abc2d8309380ee64",
-      "destination": "archive/legacy_response_ml/results/dcsl_stage31_evaluation_protocol.json"
-    },
-    {
-      "source_path": "results/dcsl_stage32_nested_loco.json",
-      "git_blob_sha": "d62246d7a6fb1cc53d014dc62f7b46cbfcf00469",
-      "destination": "archive/legacy_response_ml/results/dcsl_stage32_nested_loco.json"
-    },
-    {
-      "source_path": "results/dcsl_stage34_source_only_nested_loco.json",
-      "git_blob_sha": "171b59722bba71f692fa45d177daedfde5ff3648",
-      "destination": "archive/legacy_response_ml/results/dcsl_stage34_source_only_nested_loco.json"
-    },
-    {
-      "source_path": "scripts/32_run_nested_loco.py",
-      "git_blob_sha": "a977cae8fd8823ca545f28ecd1e94a709f7f548d",
-      "destination": "archive/legacy_response_ml/scripts/32_run_nested_loco.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/contrast_pairwise.py",
-      "git_blob_sha": "b645251b3e3cef878f16fb965635c03e3baeadae",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/contrast_pairwise.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/contrast_stability.py",
-      "git_blob_sha": "c90c3e99ef5a4dc9dfa59bd2ff049b6c1eec2d27",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/contrast_stability.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/group_robust_contrast.py",
-      "git_blob_sha": "490ce062fa06f4218c78dd1e4f47d9c35ae6e56c",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/group_robust_contrast.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/models/contrast_pairwise.py",
-      "git_blob_sha": "654344c929aaf412db35ecd1768f0917649749b7",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/contrast_pairwise.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/models/contrast_stability.py",
-      "git_blob_sha": "a16d2fca71fcbec35e71d490504aeb3122274905",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/contrast_stability.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/models/group_robust_contrast.py",
-      "git_blob_sha": "5c0623946fc65e43bffd8f358c5e88a87f499a3a",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/group_robust_contrast.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/models/vrex_domain_generalization.py",
-      "git_blob_sha": "e9a118b25d240f3c451427109426748e93cf046c",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/vrex_domain_generalization.py"
-    },
-    {
-      "source_path": "src/osimertinib_ml/vrex_domain_generalization.py",
-      "git_blob_sha": "1374165338c4746b9a1ee80adba66b8947490211",
-      "destination": "archive/legacy_response_ml/src/osimertinib_ml/vrex_domain_generalization.py"
-    },
-    {
-      "source_path": "tests/test_binary_core.py",
-      "git_blob_sha": "627e19c13e337fa04d6d454e62318301f124fc89",
-      "destination": "archive/legacy_response_ml/tests/test_binary_core.py"
-    },
-    {
-      "source_path": "tests/test_dtp_vs_acute_benchmark.py",
-      "git_blob_sha": "77347cc93366aae21e308bcfa2bf0259b0998069",
-      "destination": "archive/legacy_response_ml/tests/test_dtp_vs_acute_benchmark.py"
-    },
-    {
-      "source_path": "tests/test_evaluation_protocol.py",
-      "git_blob_sha": "75185f4717b1721b4e5a75f3615e3b424e72ab11",
-      "destination": "archive/legacy_response_ml/tests/test_evaluation_protocol.py"
-    },
-    {
-      "source_path": "tests/test_nested_loco.py",
-      "git_blob_sha": "355cec24ac6840a7e49d34586d940f97f441a893",
-      "destination": "archive/legacy_response_ml/tests/test_nested_loco.py"
-    },
-    {
-      "source_path": "tests/test_source_only_rebaseline.py",
-      "git_blob_sha": "fcdcdd6ff587e5d48fc91366518b4f21b2af0c77",
-      "destination": "archive/legacy_response_ml/tests/test_source_only_rebaseline.py"
-    },
-    {
-      "source_path": "configs/dataset_candidates.csv",
-      "git_blob_sha": "7067a0b43bcd3dd54c0d590104e5e3b466531d64",
-      "destination": "archive/legacy_response_ml/configs/dataset_candidates.csv"
-    },
-    {
-      "source_path": "docs/stage30_geo_provenance_review.md",
-      "git_blob_sha": "b981e504967a5cdd90ed65fd811c050174a455ca",
-      "destination": "archive/legacy_response_ml/docs/stage30_geo_provenance_review.md"
-    },
-    {
-      "source_path": "results/dcsl_stage29_provenance_scale_audit.json",
-      "git_blob_sha": "2e87e8bb7e3de3ff445b950912796d0002b2fb5a",
-      "destination": "archive/legacy_response_ml/results/dcsl_stage29_provenance_scale_audit.json"
-    },
-    {
-      "source_path": "results/dcsl_stage30_geo_provenance.json",
-      "git_blob_sha": "4af21ce56c9500b0c2373a34389abbd62bd55ebd",
-      "destination": "archive/legacy_response_ml/results/dcsl_stage30_geo_provenance.json"
-    },
-    {
-      "source_path": "results/gse255958_compatibility.json",
-      "git_blob_sha": "bd9ffe56db3a00588ab06fdd8ad8a29b36f8edb9",
-      "destination": "archive/legacy_response_ml/results/gse255958_compatibility.json"
-    },
-    {
-      "source_path": "scripts/01_download_geo.py",
-      "git_blob_sha": "9bef42b09cf326de7773ba534ed139236abd9f03",
-      "destination": "archive/legacy_response_ml/scripts/01_download_geo.py"
-    },
-    {
-      "source_path": "scripts/02_audit_datasets.py",
-      "git_blob_sha": "0f6921d250823e982b637a7682845c9d3f583843",
-      "destination": "archive/legacy_response_ml/scripts/02_audit_datasets.py"
-    },
-    {
-      "source_path": "scripts/03_review_cohorts.py",
-      "git_blob_sha": "c7f34c6c30edc8fead195295fca0288ce5c09e48",
-      "destination": "archive/legacy_response_ml/scripts/03_review_cohorts.py"
-    },
-    {
-      "source_path": "scripts/04_validate_sample_mapping.py",
-      "git_blob_sha": "87f905874ddde82b9eaa089ea9fc19989cda2c39",
-      "destination": "archive/legacy_response_ml/scripts/04_validate_sample_mapping.py"
-    },
-    {
-      "source_path": "scripts/05_prepare_gse193258.py",
-      "git_blob_sha": "312c8af0068e899d8acd0f347b5cea564cf5faa8",
-      "destination": "archive/legacy_response_ml/scripts/05_prepare_gse193258.py"
-    },
-    {
-      "source_path": "scripts/08_harmonize_cross_study.py",
-      "git_blob_sha": "3bd2ed3f28cd69ea0b030fbdc840f810c831d5ba",
-      "destination": "archive/legacy_response_ml/scripts/08_harmonize_cross_study.py"
-    },
-    {
-      "source_path": "scripts/09_train_baselines.py",
-      "git_blob_sha": "656e8e749e8963c30ab5197f3af281f1049b8cc3",
-      "destination": "archive/legacy_response_ml/scripts/09_train_baselines.py"
-    },
-    {
-      "source_path": "scripts/29_provenance_scale_audit.py",
-      "git_blob_sha": "0365d19503b6874c5ba500c44ffdc3755efc8e2d",
-      "destination": "archive/legacy_response_ml/scripts/29_provenance_scale_audit.py"
-    },
-    {
-      "source_path": "scripts/30_geo_provenance_review.py",
-      "git_blob_sha": "75881f808a0aa66ea576ffc0fcbf68e7449661ba",
-      "destination": "archive/legacy_response_ml/scripts/30_geo_provenance_review.py"
-    },
-    {
-      "source_path": "scripts/31_lock_evaluation_protocol.py",
-      "git_blob_sha": "cdd9b3736b4265ac6ee2ccc011d906a66a71f7c5",
-      "destination": "archive/legacy_response_ml/scripts/31_lock_evaluation_protocol.py"
-    },
-    {
-      "source_path": "tests/test_geo_provenance_review.py",
-      "git_blob_sha": "1b258d75186148b82a85b28cab95f18e28026d62",
-      "destination": "archive/legacy_response_ml/tests/test_geo_provenance_review.py"
-    },
-    {
-      "source_path": "tests/test_provenance_scale_audit.py",
-      "git_blob_sha": "ce74178df0127b0ef2bde45afd2c97512200e207",
-      "destination": "archive/legacy_response_ml/tests/test_provenance_scale_audit.py"
-    },
-    {
       "source_path": "results/contrast_pairwise_development.json",
       "git_blob_sha": "023a22326fa4abc2c32ccb11d8a5ab3da5e612d7",
       "destination": "archive/legacy_response_ml/results/contrast_pairwise_development.json"
+    },
+    {
+      "source_path": "results/cross_study_threshold_stress_test.json",
+      "git_blob_sha": "c02fa442a4988f751f60fa3725b80670a69f9a12",
+      "destination": "archive/legacy_response_ml/results/cross_study_threshold_stress_test.json"
     },
     {
       "source_path": "results/dcsl_stage23_exploratory.json",
@@ -321,9 +216,44 @@
       "destination": "archive/legacy_response_ml/results/dcsl_stage28_domain_generalization.json"
     },
     {
+      "source_path": "results/dcsl_stage29_provenance_scale_audit.json",
+      "git_blob_sha": "2e87e8bb7e3de3ff445b950912796d0002b2fb5a",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage29_provenance_scale_audit.json"
+    },
+    {
+      "source_path": "results/dcsl_stage30_geo_provenance.json",
+      "git_blob_sha": "4af21ce56c9500b0c2373a34389abbd62bd55ebd",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage30_geo_provenance.json"
+    },
+    {
+      "source_path": "results/dcsl_stage31_evaluation_protocol.json",
+      "git_blob_sha": "96c2d8ff9c2678cc8b17aa53abc2d8309380ee64",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage31_evaluation_protocol.json"
+    },
+    {
+      "source_path": "results/dcsl_stage32_nested_loco.json",
+      "git_blob_sha": "d62246d7a6fb1cc53d014dc62f7b46cbfcf00469",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage32_nested_loco.json"
+    },
+    {
       "source_path": "results/dcsl_stage33_dcsl_vs_logistic_diagnostics.json",
       "git_blob_sha": "91a6c8cac5ad75b938cb9033593ed095c12903d4",
       "destination": "archive/legacy_response_ml/results/dcsl_stage33_dcsl_vs_logistic_diagnostics.json"
+    },
+    {
+      "source_path": "results/dcsl_stage34_source_only_nested_loco.json",
+      "git_blob_sha": "171b59722bba71f692fa45d177daedfde5ff3648",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage34_source_only_nested_loco.json"
+    },
+    {
+      "source_path": "results/dcsl_stage35_binary_dtp_acute_loco.json",
+      "git_blob_sha": "152872b02afd866554750d61591e36c41704fea0",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage35_binary_dtp_acute_loco.json"
+    },
+    {
+      "source_path": "results/eda_gse193258_summary.json",
+      "git_blob_sha": "07504dc3f674545101f56fc8c3fee063bd2af7fe",
+      "destination": "archive/legacy_response_ml/results/eda_gse193258_summary.json"
     },
     {
       "source_path": "results/gse193258_cell_cycle_sensitivity.json",
@@ -336,9 +266,34 @@
       "destination": "archive/legacy_response_ml/results/gse193258_full_cell_cycle_sets.json"
     },
     {
+      "source_path": "results/gse193258_robustness.json",
+      "git_blob_sha": "fcc62bda516f3770561deb1d990805a5c7816a04",
+      "destination": "archive/legacy_response_ml/results/gse193258_robustness.json"
+    },
+    {
       "source_path": "results/gse193258_washout_challenge.json",
       "git_blob_sha": "5b9d023e8a61791b1ad8c933c8a54d8ac1973af1",
       "destination": "archive/legacy_response_ml/results/gse193258_washout_challenge.json"
+    },
+    {
+      "source_path": "results/gse254485_timecourse_eda.json",
+      "git_blob_sha": "f83a0295e9def4d1c0396cf57c94eb35ac79b96b",
+      "destination": "archive/legacy_response_ml/results/gse254485_timecourse_eda.json"
+    },
+    {
+      "source_path": "results/gse254485_timecourse_trends.json",
+      "git_blob_sha": "b4f71342ffcf267d3efa3a2fcb8190498aadd349",
+      "destination": "archive/legacy_response_ml/results/gse254485_timecourse_trends.json"
+    },
+    {
+      "source_path": "results/gse254485_timecourse_validation.json",
+      "git_blob_sha": "3d5087f9af6a4f6e825bc1b4e1c8a7331cfc0ec1",
+      "destination": "archive/legacy_response_ml/results/gse254485_timecourse_validation.json"
+    },
+    {
+      "source_path": "results/gse255958_compatibility.json",
+      "git_blob_sha": "bd9ffe56db3a00588ab06fdd8ad8a29b36f8edb9",
+      "destination": "archive/legacy_response_ml/results/gse255958_compatibility.json"
     },
     {
       "source_path": "results/gse255958_external_diagnostics.json",
@@ -349,6 +304,26 @@
       "source_path": "results/gse255958_pc9_excluded_transfer.json",
       "git_blob_sha": "ef8688530076296760c383c7cd1d0725a1058f44",
       "destination": "archive/legacy_response_ml/results/gse255958_pc9_excluded_transfer.json"
+    },
+    {
+      "source_path": "results/gse335846_phase_preparation.json",
+      "git_blob_sha": "455c983579fb45c3c27831e5d92795055c6e298d",
+      "destination": "archive/legacy_response_ml/results/gse335846_phase_preparation.json"
+    },
+    {
+      "source_path": "results/gse335846_scale_audit.json",
+      "git_blob_sha": "0aca582f59658af147a4834771ce32ee3beb2e95",
+      "destination": "archive/legacy_response_ml/results/gse335846_scale_audit.json"
+    },
+    {
+      "source_path": "results/gse335846_single_probe_reference.json",
+      "git_blob_sha": "4f38b0e2a445e9339889e2bd3b0e743bb40aa1a2",
+      "destination": "archive/legacy_response_ml/results/gse335846_single_probe_reference.json"
+    },
+    {
+      "source_path": "results/gse_remaining_screening.json",
+      "git_blob_sha": "bdd2ceefe90e0dcf87e09a38da10e22c722d6e10",
+      "destination": "archive/legacy_response_ml/results/gse_remaining_screening.json"
     },
     {
       "source_path": "results/reference_conditioned_development.json",
@@ -364,6 +339,56 @@
       "source_path": "results/washout_geometry_sensitivity.json",
       "git_blob_sha": "fada7aaea952f7eabb5c26c81459c42e920c6de7",
       "destination": "archive/legacy_response_ml/results/washout_geometry_sensitivity.json"
+    },
+    {
+      "source_path": "scripts/01_download_geo.py",
+      "git_blob_sha": "9bef42b09cf326de7773ba534ed139236abd9f03",
+      "destination": "archive/legacy_response_ml/scripts/01_download_geo.py"
+    },
+    {
+      "source_path": "scripts/02_audit_datasets.py",
+      "git_blob_sha": "0f6921d250823e982b637a7682845c9d3f583843",
+      "destination": "archive/legacy_response_ml/scripts/02_audit_datasets.py"
+    },
+    {
+      "source_path": "scripts/03_review_cohorts.py",
+      "git_blob_sha": "c7f34c6c30edc8fead195295fca0288ce5c09e48",
+      "destination": "archive/legacy_response_ml/scripts/03_review_cohorts.py"
+    },
+    {
+      "source_path": "scripts/04_validate_sample_mapping.py",
+      "git_blob_sha": "87f905874ddde82b9eaa089ea9fc19989cda2c39",
+      "destination": "archive/legacy_response_ml/scripts/04_validate_sample_mapping.py"
+    },
+    {
+      "source_path": "scripts/05_prepare_gse193258.py",
+      "git_blob_sha": "312c8af0068e899d8acd0f347b5cea564cf5faa8",
+      "destination": "archive/legacy_response_ml/scripts/05_prepare_gse193258.py"
+    },
+    {
+      "source_path": "scripts/06_exploratory_analysis.py",
+      "git_blob_sha": "d821f33d28e8876896689fb1b851e9cce0702e27",
+      "destination": "archive/legacy_response_ml/scripts/06_exploratory_analysis.py"
+    },
+    {
+      "source_path": "scripts/07_check_cross_study.py",
+      "git_blob_sha": "a0acc10f34b11dd095da9446d6ab9f220a4eca0c",
+      "destination": "archive/legacy_response_ml/scripts/07_check_cross_study.py"
+    },
+    {
+      "source_path": "scripts/08_harmonize_cross_study.py",
+      "git_blob_sha": "3bd2ed3f28cd69ea0b030fbdc840f810c831d5ba",
+      "destination": "archive/legacy_response_ml/scripts/08_harmonize_cross_study.py"
+    },
+    {
+      "source_path": "scripts/09_train_baselines.py",
+      "git_blob_sha": "656e8e749e8963c30ab5197f3af281f1049b8cc3",
+      "destination": "archive/legacy_response_ml/scripts/09_train_baselines.py"
+    },
+    {
+      "source_path": "scripts/10_analyze_model_robustness.py",
+      "git_blob_sha": "fc98ea547c261064416b133b0a5f78edb5a45f28",
+      "destination": "archive/legacy_response_ml/scripts/10_analyze_model_robustness.py"
     },
     {
       "source_path": "scripts/11_washout_challenge.py",
@@ -384,6 +409,41 @@
       "source_path": "scripts/14_external_validation.py",
       "git_blob_sha": "ec0c49735a4011e48aa8edbdb6abb271eb45aeed",
       "destination": "archive/legacy_response_ml/scripts/14_external_validation.py"
+    },
+    {
+      "source_path": "scripts/15_screen_remaining_datasets.py",
+      "git_blob_sha": "0f8dcb121234da8cbe121813116891af6b10ac95",
+      "destination": "archive/legacy_response_ml/scripts/15_screen_remaining_datasets.py"
+    },
+    {
+      "source_path": "scripts/16_prepare_gse254485.py",
+      "git_blob_sha": "9c838bc5a5470a9bbf9750a965301c9afa623811",
+      "destination": "archive/legacy_response_ml/scripts/16_prepare_gse254485.py"
+    },
+    {
+      "source_path": "scripts/17_gse254485_timecourse_eda.py",
+      "git_blob_sha": "ac97e99d31dca4dad92807da642d724a5eca528b",
+      "destination": "archive/legacy_response_ml/scripts/17_gse254485_timecourse_eda.py"
+    },
+    {
+      "source_path": "scripts/18_gse254485_timecourse_trends.py",
+      "git_blob_sha": "c36f80b3111ef507336f670646484734c4e2794a",
+      "destination": "archive/legacy_response_ml/scripts/18_gse254485_timecourse_trends.py"
+    },
+    {
+      "source_path": "scripts/19_prepare_gse335846.py",
+      "git_blob_sha": "e9c43b38956dee9d41900dea683c822ea83e62f6",
+      "destination": "archive/legacy_response_ml/scripts/19_prepare_gse335846.py"
+    },
+    {
+      "source_path": "scripts/20_gse335846_scale_audit.py",
+      "git_blob_sha": "598c8b0c6a003c66e6dc75a69afbebfaa295d1a9",
+      "destination": "archive/legacy_response_ml/scripts/20_gse335846_scale_audit.py"
+    },
+    {
+      "source_path": "scripts/21_gse335846_single_probe_reference.py",
+      "git_blob_sha": "6061306600616e818475d5db3a6ff5b30f53cfe9",
+      "destination": "archive/legacy_response_ml/scripts/21_gse335846_single_probe_reference.py"
     },
     {
       "source_path": "scripts/22_pc9_excluded_transfer.py",
@@ -421,9 +481,44 @@
       "destination": "archive/legacy_response_ml/scripts/28_domain_generalization_benchmark.py"
     },
     {
+      "source_path": "scripts/29_provenance_scale_audit.py",
+      "git_blob_sha": "0365d19503b6874c5ba500c44ffdc3755efc8e2d",
+      "destination": "archive/legacy_response_ml/scripts/29_provenance_scale_audit.py"
+    },
+    {
+      "source_path": "scripts/30_geo_provenance_review.py",
+      "git_blob_sha": "75881f808a0aa66ea576ffc0fcbf68e7449661ba",
+      "destination": "archive/legacy_response_ml/scripts/30_geo_provenance_review.py"
+    },
+    {
+      "source_path": "scripts/31_lock_evaluation_protocol.py",
+      "git_blob_sha": "cdd9b3736b4265ac6ee2ccc011d906a66a71f7c5",
+      "destination": "archive/legacy_response_ml/scripts/31_lock_evaluation_protocol.py"
+    },
+    {
+      "source_path": "scripts/32_run_nested_loco.py",
+      "git_blob_sha": "a977cae8fd8823ca545f28ecd1e94a709f7f548d",
+      "destination": "archive/legacy_response_ml/scripts/32_run_nested_loco.py"
+    },
+    {
       "source_path": "scripts/33_diagnose_dcsl_vs_logistic.py",
       "git_blob_sha": "41776e36c78dc24bd99ca19c0a69a654c19c12e0",
       "destination": "archive/legacy_response_ml/scripts/33_diagnose_dcsl_vs_logistic.py"
+    },
+    {
+      "source_path": "scripts/34_source_only_rebaseline.py",
+      "git_blob_sha": "75f991b146b9a161c2b4c9ab10be857f5af08637",
+      "destination": "archive/legacy_response_ml/scripts/34_source_only_rebaseline.py"
+    },
+    {
+      "source_path": "scripts/35_dtp_vs_acute_benchmark.py",
+      "git_blob_sha": "fd751dfd5dd329d48662a2816a258783e2760723",
+      "destination": "archive/legacy_response_ml/scripts/35_dtp_vs_acute_benchmark.py"
+    },
+    {
+      "source_path": "scripts/37_gse243565_preflight.py",
+      "git_blob_sha": "4b992aa6e25297fa98f11210f7b312fa8d7ef6ad",
+      "destination": "archive/legacy_response_ml/scripts/37_gse243565_preflight.py"
     },
     {
       "source_path": "scripts/38_pairwise_development.py",
@@ -436,6 +531,26 @@
       "destination": "archive/legacy_response_ml/scripts/39_washout_contrast_audit.py"
     },
     {
+      "source_path": "scripts/binary_score_diagnostics.py",
+      "git_blob_sha": "f00c15e299070280392e1221d4479b1c96c54c29",
+      "destination": "archive/legacy_response_ml/scripts/binary_score_diagnostics.py"
+    },
+    {
+      "source_path": "scripts/binary_threshold_transfer.py",
+      "git_blob_sha": "b3e850c593956eac96cb92cf0fb99ad5a3eb8f73",
+      "destination": "archive/legacy_response_ml/scripts/binary_threshold_transfer.py"
+    },
+    {
+      "source_path": "scripts/check_environment.py",
+      "git_blob_sha": "5f0c9a9cd87dc3255dafeb033b9d1c669020c0d4",
+      "destination": "archive/legacy_response_ml/scripts/check_environment.py"
+    },
+    {
+      "source_path": "scripts/cross_study_threshold_stress_test.py",
+      "git_blob_sha": "af73977a82354571dce9b76bfce4687e937448bd",
+      "destination": "archive/legacy_response_ml/scripts/cross_study_threshold_stress_test.py"
+    },
+    {
       "source_path": "scripts/reference_conditioned_development.py",
       "git_blob_sha": "25a15dc261487d9015257c5824a300feb63413fe",
       "destination": "archive/legacy_response_ml/scripts/reference_conditioned_development.py"
@@ -444,6 +559,106 @@
       "source_path": "scripts/washout_geometry_sensitivity.py",
       "git_blob_sha": "3366779f44da67d83c25e5485caf79882777d955",
       "destination": "archive/legacy_response_ml/scripts/washout_geometry_sensitivity.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/__init__.py",
+      "git_blob_sha": "2145aff1c9133667aebae753e859907aef79ec33",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/__init__.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/contrast_pairwise.py",
+      "git_blob_sha": "b645251b3e3cef878f16fb965635c03e3baeadae",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/contrast_pairwise.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/contrast_stability.py",
+      "git_blob_sha": "c90c3e99ef5a4dc9dfa59bd2ff049b6c1eec2d27",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/contrast_stability.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/data/__init__.py",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/data/__init__.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/data/cohorts.py",
+      "git_blob_sha": "0bf384d46995d6525b9dfa01f4d2bfedf4ee64fa",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/data/cohorts.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/evaluation/__init__.py",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/evaluation/__init__.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/evaluation/metrics.py",
+      "git_blob_sha": "a7a7b9aea55ab47faee4855bfe976b900f0af9b6",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/evaluation/metrics.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/features/__init__.py",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/features/__init__.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/features/selection.py",
+      "git_blob_sha": "f5d8f66b6b919a23a881871d656a190ec8d20531",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/features/selection.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/group_robust_contrast.py",
+      "git_blob_sha": "490ce062fa06f4218c78dd1e4f47d9c35ae6e56c",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/group_robust_contrast.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/models/__init__.py",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/__init__.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/models/baselines.py",
+      "git_blob_sha": "7b0f1c964c7ded7d79453cf5a2801d0be7b30627",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/baselines.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/models/contrast_pairwise.py",
+      "git_blob_sha": "654344c929aaf412db35ecd1768f0917649749b7",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/contrast_pairwise.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/models/contrast_stability.py",
+      "git_blob_sha": "a16d2fca71fcbec35e71d490504aeb3122274905",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/contrast_stability.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/models/group_robust_contrast.py",
+      "git_blob_sha": "5c0623946fc65e43bffd8f358c5e88a87f499a3a",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/group_robust_contrast.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/models/vrex_domain_generalization.py",
+      "git_blob_sha": "e9a118b25d240f3c451427109426748e93cf046c",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/vrex_domain_generalization.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/vrex_domain_generalization.py",
+      "git_blob_sha": "1374165338c4746b9a1ee80adba66b8947490211",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/vrex_domain_generalization.py"
+    },
+    {
+      "source_path": "tests/test_binary_core.py",
+      "git_blob_sha": "627e19c13e337fa04d6d454e62318301f124fc89",
+      "destination": "archive/legacy_response_ml/tests/test_binary_core.py"
+    },
+    {
+      "source_path": "tests/test_contrast_pairwise.py",
+      "git_blob_sha": "33ce6472f8044af35cd87a60ca21e0544b534865",
+      "destination": "archive/legacy_response_ml/tests/test_contrast_pairwise.py"
+    },
+    {
+      "source_path": "tests/test_contrast_stability.py",
+      "git_blob_sha": "02e4e7abee8db40b079697b3d370c1077e07788d",
+      "destination": "archive/legacy_response_ml/tests/test_contrast_stability.py"
     },
     {
       "source_path": "tests/test_cross_line_failure_audit.py",
@@ -456,9 +671,54 @@
       "destination": "archive/legacy_response_ml/tests/test_dcsl_logistic_diagnostics.py"
     },
     {
+      "source_path": "tests/test_dtp_vs_acute_benchmark.py",
+      "git_blob_sha": "77347cc93366aae21e308bcfa2bf0259b0998069",
+      "destination": "archive/legacy_response_ml/tests/test_dtp_vs_acute_benchmark.py"
+    },
+    {
+      "source_path": "tests/test_evaluation_protocol.py",
+      "git_blob_sha": "75185f4717b1721b4e5a75f3615e3b424e72ab11",
+      "destination": "archive/legacy_response_ml/tests/test_evaluation_protocol.py"
+    },
+    {
       "source_path": "tests/test_feature_stability_audit.py",
       "git_blob_sha": "9c31e14e34ee2e12955b61f15d81c5dfc7b845ed",
       "destination": "archive/legacy_response_ml/tests/test_feature_stability_audit.py"
+    },
+    {
+      "source_path": "tests/test_geo_provenance_review.py",
+      "git_blob_sha": "1b258d75186148b82a85b28cab95f18e28026d62",
+      "destination": "archive/legacy_response_ml/tests/test_geo_provenance_review.py"
+    },
+    {
+      "source_path": "tests/test_group_robust_contrast.py",
+      "git_blob_sha": "ece4d78a596338cb647ab8a6de5fbdfe386025b2",
+      "destination": "archive/legacy_response_ml/tests/test_group_robust_contrast.py"
+    },
+    {
+      "source_path": "tests/test_nested_loco.py",
+      "git_blob_sha": "355cec24ac6840a7e49d34586d940f97f441a893",
+      "destination": "archive/legacy_response_ml/tests/test_nested_loco.py"
+    },
+    {
+      "source_path": "tests/test_package.py",
+      "git_blob_sha": "cea0544bca0d3cd396071812ddc6574755c049b9",
+      "destination": "archive/legacy_response_ml/tests/test_package.py"
+    },
+    {
+      "source_path": "tests/test_provenance_scale_audit.py",
+      "git_blob_sha": "ce74178df0127b0ef2bde45afd2c97512200e207",
+      "destination": "archive/legacy_response_ml/tests/test_provenance_scale_audit.py"
+    },
+    {
+      "source_path": "tests/test_source_only_rebaseline.py",
+      "git_blob_sha": "fcdcdd6ff587e5d48fc91366518b4f21b2af0c77",
+      "destination": "archive/legacy_response_ml/tests/test_source_only_rebaseline.py"
+    },
+    {
+      "source_path": "tests/test_vrex_domain_generalization.py",
+      "git_blob_sha": "843f7b494d65cd71b3ea70d9689eab15b1243469",
+      "destination": "archive/legacy_response_ml/tests/test_vrex_domain_generalization.py"
     },
     {
       "source_path": "tests/test_washout_contrast_audit.py",
