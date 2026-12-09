@@ -76,7 +76,7 @@ These checks are computational tests, not biological validation. See [release ve
 
 The archived research snapshot is commit [2648863b6f393c0be7b9c3b91b100a9c3d0d5681](https://github.com/fatsed/osimertinib-dtp-research/tree/2648863b6f393c0be7b9c3b91b100a9c3d0d5681). Raw expression files and some historical local outputs are not tracked. All four unified replay modes passed from fresh GitHub Actions checkouts of commit 7022d04cd268c02c82a1998efbdc861ae5652712. This covers the unified certification workflow, not all historical scripts or the entire manuscript.
 
-Earlier development code: [osimertinib-response-ml](https://github.com/fatsed/osimertinib-response-ml). All historical branches and files remain intact during release preparation.
+Earlier development code: [historical response-ML snapshot](archive/legacy_response_ml/README.md). All historical branches and files remain intact during release preparation.
 
 ## Unified verification
 
@@ -95,4 +95,4 @@ The full replay JSON files and logs from the successful runs are committed separ
 
 ## Selectively preserved development evidence
 
-The earlier public response-ML development scripts and numerical reports are now retained under [archive/legacy_response_ml](archive/legacy_response_ml/README.md), with source commit and exact original blob identities recorded. See [historical script checks](docs/STAGE1_FOLLOWUP_2026-12-09.md) and [release rights review](docs/RELEASE_RIGHTS_REVIEW.md). This is a partial historical archive, not another installable package or a new experiment. Stage 1 remains open.
+The earlier public response-ML development scripts and numerical reports are now retained under [archive/legacy_response_ml](archive/legacy_response_ml/README.md), with source commit and exact original blob identities recorded. See [historical script checks](docs/STAGE1_FOLLOWUP_2026-12-09.md) and [release rights review](docs/RELEASE_RIGHTS_REVIEW.md). This preserves the tracked files of the pinned historical commit, not its full Git history or untracked inputs, and is not another active package or a new experiment. Stage 1 remains open.
