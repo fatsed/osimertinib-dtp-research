@@ -1,0 +1,26 @@
+# Provisional journal-neutral defaults; adapt to the selected venue later.
+font.family: sans-serif
+font.sans-serif: DejaVu Sans, Arial, Liberation Sans
+font.size: 9
+axes.labelsize: 9
+axes.titlesize: 10
+axes.titleweight: normal
+axes.linewidth: 0.8
+axes.spines.top: False
+axes.spines.right: False
+xtick.labelsize: 8
+ytick.labelsize: 8
+xtick.major.width: 0.8
+ytick.major.width: 0.8
+legend.fontsize: 8
+legend.frameon: False
+lines.linewidth: 1.4
+lines.markersize: 4
+figure.facecolor: white
+axes.facecolor: white
+savefig.facecolor: white
+savefig.dpi: 600
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
+axes.prop_cycle: cycler('color', ['0072B2', 'D55E00', '009E73', 'CC79A7', '555555'])

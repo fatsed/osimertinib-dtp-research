@@ -1,0 +1,10 @@
+# Candidate release replay environment, matching the installed audit environment
+# (Python 3.13.5). Fresh-install and full replay are still release gates.
+# Preserve requirements.txt as the historical exploratory environment.
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+pandas==2.2.3
+matplotlib==3.10.8
