@@ -1,6 +1,6 @@
 # Release verification and reproducibility
 
-This is a release-preparation checklist, not a claim of a completed fresh-clone reproduction. Historical outputs remain unchanged.
+The unified four-mode replay passed from fresh GitHub Actions checkouts on 2026-12-09. The full historical manuscript pipeline remains unverified. Historical records below are retained in context; see the dated update at the end.
 
 ## Evidence baseline
 
@@ -25,15 +25,15 @@ Raw data are not distributed here. Record the exact filenames, checksums, enviro
 Install the archived dependencies and package, then run each mode into a new output directory. Input filenames and expected hashes are recorded in [data/input_manifest.json](../data/input_manifest.json).
 
 ```bash
-python -m pip install -r requirements.txt
-python -m pip install -e .
+python -m pip install -r requirements-replay.txt
+python -m pip install --no-deps -e .
 python tools/reproduce.py core --out local_runs/core
 python tools/reproduce.py source --source /path/source.tsv.gz --out local_runs/source
 python tools/reproduce.py target --source /path/source.tsv.gz --target /path/target.tar --out local_runs/target
 python tools/reproduce.py khan --khan-dir /path/Khan --out local_runs/khan
 ```
 
-The replay tool checks archived quantities (not historical wall-clock timings), logs each command and fails on mismatches. See [latest replay evidence](REPLAY_2026-12-09.md). Source/target CLI and the full fresh environment remain unverified.
+The replay tool checks archived quantities (not historical wall-clock timings), logs each command and fails on mismatches. See [latest replay evidence](REPLAY_2026-12-09.md). At the time of the earlier record, source/target CLI and the fresh environment remained unverified; both are now verified for the unified modes (dated update below).
 
 ## Reproduction commands to verify
 
@@ -71,10 +71,10 @@ Paths in this table are relative to `research/`. The earlier rank-completion REA
 
 ## Release gates
 
-- [ ] Install dependencies in a fresh environment and record Python/Node versions.
-- [ ] Run algorithmic tests and record results.
-- [ ] Retrieve and verify input data and provenance.
-- [ ] Reproduce source models, exact solver comparison, shared-cutoff results, target alias audit and Khan benchmark.
+- [x] Install replay dependencies in a fresh checkout and record Python/Node versions.
+- [x] Run algorithmic and historical inference regression tests and record results.
+- [x] Retrieve and verify the public inputs for the four unified modes.
+- [x] Reproduce selected archived source model metrics, exact solver counts, shared-cutoff results, target score extrema and Khan benchmark using the unified runner.
 - [ ] Check exactness status and distinguish outer bounds from sharp bounds in public entry points.
 - [ ] Map final manuscript tables/figures to committed scripts and machine-readable artifacts.
 - [ ] Review dependencies, licensing and publication permissions before tagging a release.
@@ -85,3 +85,16 @@ No historical experiment is deleted or silently relabeled. Do not claim independ
 ## Release core regression (2026-12-09)
 
 Six tests passed locally (NumPy 2.3.5, SciPy 1.17.0), including 500 solver comparisons, 80 small exhaustive rank problems and 200 shared-BA enumerations. The six numerical-package files and regression test were verified by matching their Git blob hashes to commit `4f82483d42f37cff3103eb1fdb1c02f02b332677`. This does not certify later model relocation or data-dependent runner replay.
+
+## Verified fresh checkout — 2026-12-09
+
+Tested commit: 7022d04cd268c02c82a1998efbdc861ae5652712. Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, pandas 2.2.3, scikit-learn 1.8.0, Node v22.16.0 for Khan. The candidate environment is now fresh-install tested. pip check passed.
+
+| Mode | Result | Durable evidence |
+|---|---|---|
+| core | 15 unittest tests plus rank audit, unequal-class, cutoff and model-algebra checks passed | [core report](../results/replay/fresh-2026-12-09/core/verification.json) |
+| khan | four input Git blobs checked; complete CLI output matched within runner tolerance | [Khan report](../results/replay/fresh-2026-12-09/khan/verification.json) |
+| source | source and manifest SHA-256 checked; selected archived metrics, 2,880 solver cases and 604 shared cases matched | [source report](../results/replay/fresh-2026-12-09/source/verification.json) |
+| target | source and target SHA-256 checked; archived score extrema and shared-threshold diagnostics matched | [target report](../results/replay/fresh-2026-12-09/target/verification.json) |
+
+Runs [48308904385](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48308904385) and [48308904580](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48308904580). Full derived JSON and logs were preserved at commit c84f41ed90a3425e73d7d67c720b6faf4b1262fd; see [provenance](../results/replay/fresh-2026-12-09/provenance.json). Historical raw data and the earlier reconstructed replay JSON files were not copied or fabricated. Current runner compares selected GEO quantities rather than a byte-identical original full output; historical timing is not reproduced by definition. The missing Table 5–8 outputs are a separate release gate.

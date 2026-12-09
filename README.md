@@ -54,29 +54,37 @@ Mask repetitions are not independent biological observations. Conditional bounds
 
 ## Environment and checks
 
-The historical Python environment targets Python 3.12 and uses pinned [requirements](requirements.txt). The Khan benchmark is a separate Node.js ES module.
+The historical exploratory environment is retained in [requirements.txt](requirements.txt). The verified fresh-checkout replay environment is Python 3.13.5 and [requirements-replay.txt](requirements-replay.txt); Khan uses Node 22.16.0.
 
 From the repository root:
 
 ```bash
 python -m venv .venv
 # Activate the environment for your operating system.
-python -m pip install -r requirements.txt
-python research/rank_completion/test_audit.py
-python research/shared_shift/test_unequal.py
-python -m unittest discover -s tests -p test_rankcert_core.py -v
+python -m pip install -r requirements-replay.txt
+python -m pip install --no-deps -e .
+python tools/reproduce.py core --out local_runs/core
 ```
 
 These checks are computational tests, not biological validation. See [release verification notes](docs/REPRODUCIBILITY.md) for provenance, input requirements and the distinction between archived and newly reproduced outputs.
 
 ## Reproducibility status
 
-The archived research snapshot is commit [2648863b6f393c0be7b9c3b91b100a9c3d0d5681](https://github.com/fatsed/osimertinib-dtp-research/tree/2648863b6f393c0be7b9c3b91b100a9c3d0d5681). Raw expression files and some historical local outputs are not tracked. End-to-end execution from a fresh clone has not yet been independently verified. Do not treat a historical summary or successful synthetic test as a fresh reproduction.
+The archived research snapshot is commit [2648863b6f393c0be7b9c3b91b100a9c3d0d5681](https://github.com/fatsed/osimertinib-dtp-research/tree/2648863b6f393c0be7b9c3b91b100a9c3d0d5681). Raw expression files and some historical local outputs are not tracked. All four unified replay modes passed from fresh GitHub Actions checkouts of commit 7022d04cd268c02c82a1998efbdc861ae5652712. This covers the unified certification workflow, not all historical scripts or the entire manuscript.
 
 Earlier development code: [osimertinib-response-ml](https://github.com/fatsed/osimertinib-response-ml). All historical branches and files remain intact during release preparation.
 
 ## Unified verification
 
-See [input provenance](data/input_manifest.json), [replay instructions](docs/REPRODUCIBILITY.md) and [latest verification evidence](docs/REPLAY_2026-12-09.md). The archived Khan benchmark was reproduced exactly by direct function execution. Selected source and external GEO results were subsequently reproduced using retrieved code and checksum-matched uploaded data; see [replay evidence index](results/replay/README.md). Full fresh-clone validation, historical results recovery, and release review remain open.
+See [input provenance](data/input_manifest.json), [replay instructions](docs/REPRODUCIBILITY.md) and [latest verification evidence](docs/REPLAY_2026-12-09.md). The archived Khan benchmark was reproduced exactly by direct function execution. Selected source and external GEO results were subsequently reproduced using retrieved code and checksum-matched uploaded data; see [replay evidence index](results/replay/README.md). Fresh checkout of the unified modes is verified; missing historical outputs, legacy retention review and formal release review remain open.
 
 The [manuscript evidence map](docs/MANUSCRIPT_EVIDENCE.md) distinguishes tracked results, recovered benchmark evidence and missing historical outputs.
+
+## Fresh-checkout evidence (2026-12-09)
+
+- [Core and Khan run](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48308904385)
+- [Public GEO source and target run](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48308904580)
+- [Immutable replay snapshot and file digests](results/replay/fresh-2026-12-09/provenance.json)
+- [Stage 1 audit](docs/STAGE1_AUDIT.md), [remaining historical dependencies](docs/HISTORICAL_OUTPUT_DEPENDENCIES.md), [figure standard](docs/FIGURE_STANDARD.md)
+
+The full replay JSON files and logs from the successful runs are committed separately from original historical evidence. No private data source is used by these workflows. Stage 1 remains open pending the historical evidence chain and retention/licensing review.

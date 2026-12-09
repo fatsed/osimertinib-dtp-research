@@ -18,3 +18,7 @@ Table 10: exact vs box accepted counts for 7, 10, 20, 30 masks: 225/161, 151/89,
 Shared-threshold summary: all 604 recorded cases exact under the sufficient condition. At 7 and 10 missing genes, mean lower shared BA bounds 0.214375 and 0.062291666666666655 vs independent 0.01875 and 0.003125. These are conditional bounds, not accuracy or independent biological replication.
 
 Open: commit full replay artifacts and reconstruction provenance; run the standalone source/target/Khan modes in a fresh environment; recover missing historical evidence. No independent DTP validation or novelty claim follows from this replay.
+
+## Subsequent fresh-checkout replay
+
+All four standalone modes subsequently passed on commit 7022d04cd268c02c82a1998efbdc861ae5652712. See [fresh-2026-12-09/provenance.json](fresh-2026-12-09/provenance.json) for exact output hashes, [core/Khan run](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48308904385) and [source/target run](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48308904580). The full JSON and log outputs from those runs are versioned here. These are newly executed standalone outputs, not the earlier rankcert_uploaded_replay.json or rankcert_mask_replay.json. The old artifacts remain unrecovered.
