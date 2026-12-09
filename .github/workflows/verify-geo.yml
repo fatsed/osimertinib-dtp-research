@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/verify-geo.yml'
+      - 'src/rankcert/models.py'
   workflow_dispatch:
 
 permissions:
