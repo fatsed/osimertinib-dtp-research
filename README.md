@@ -1,4 +1,4 @@
-# Exact rank-completion and shared-threshold certification
+# Exact Rank-Completion and Shared-Threshold Certification for Transcriptomic Classifiers: An Osimertinib Case Study
 
 Research code for conditional robustness of fixed affine rank-based transcriptomic classifiers, with osimertinib-associated treatment states as a case study.
 
@@ -6,7 +6,7 @@ Research code for conditional robustness of fixed affine rank-based transcriptom
 
 ## Canonical working repository
 
-`main` is the intended single working branch for this manuscript. The historical research and release branches are retained for provenance, not parallel development. See [repository consolidation](docs/REPOSITORY_CONSOLIDATION.md) and [publication roadmap](docs/PUBLICATION_ROADMAP.md). This is a working research snapshot, not a publication-ready release.
+`main` is the single active working branch for this manuscript. Start with [`src/rankcert/`](src/rankcert/) for the final algorithms, [`tools/reproduce.py`](tools/reproduce.py) for the verified experimental entry point, and [`tests/`](tests/) for regression checks. Earlier research and archived code are evidence, not alternative active implementations. The historical research and release branches are retained for provenance, not parallel development. See [repository consolidation](docs/REPOSITORY_CONSOLIDATION.md) and [publication roadmap](docs/PUBLICATION_ROADMAP.md). This is a working research snapshot, not a publication-ready release.
 
 ## Research journey
 
