@@ -2,7 +2,7 @@
   "source_repository": "fatsed/osimertinib-response-ml",
   "source_commit": "3130b2051639ada5bbed82596a42c4e592966eac",
   "archive_role": "selected public historical evidence; not active code, not a standalone replay",
-  "selection": "source-only feature universe correction, frozen Acute/DTP baseline, ranking and threshold diagnostics, cross-study stress test; not equivalent to current DTP-versus-rest; includes the original Stage-35 binary baseline package modules and packaging metadata.; retains the remaining historical model modules, Stage-32 runner, Stage-31 protocol, baseline and Stage-32/34 numerical reports, and selected tests.; retains selected GEO provenance, locked-protocol generation, data-preparation and baseline scripts, reports and tests.",
+  "selection": "source-only feature universe correction, frozen Acute/DTP baseline, ranking and threshold diagnostics, cross-study stress test; not equivalent to current DTP-versus-rest; includes the original Stage-35 binary baseline package modules and packaging metadata.; retains the remaining historical model modules, Stage-32 runner, Stage-31 protocol, baseline and Stage-32/34 numerical reports, and selected tests.; retains selected GEO provenance, locked-protocol generation, data-preparation and baseline scripts, reports and tests.; retains exploratory cross-study transfer, washout, cell-cycle sensitivity, domain generalization, PC9 failure, feature stability and alternative-model evidence with selected tests.",
   "license_status": "No explicit project license identified at inspected tip; author-directed preservation of already-public material, not a new general redistribution grant. Release licensing and third-party review remain open.",
   "files": [
     {
@@ -284,6 +284,186 @@
       "source_path": "tests/test_provenance_scale_audit.py",
       "git_blob_sha": "ce74178df0127b0ef2bde45afd2c97512200e207",
       "destination": "archive/legacy_response_ml/tests/test_provenance_scale_audit.py"
+    },
+    {
+      "source_path": "results/contrast_pairwise_development.json",
+      "git_blob_sha": "023a22326fa4abc2c32ccb11d8a5ab3da5e612d7",
+      "destination": "archive/legacy_response_ml/results/contrast_pairwise_development.json"
+    },
+    {
+      "source_path": "results/dcsl_stage23_exploratory.json",
+      "git_blob_sha": "925f95d32316e3e4f63cb0a7ee131afe973f79ef",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage23_exploratory.json"
+    },
+    {
+      "source_path": "results/dcsl_stage24_pc9_diagnostics.json",
+      "git_blob_sha": "1eca19cab4cdb452d27d151ffa6e84b7893eeed3",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage24_pc9_diagnostics.json"
+    },
+    {
+      "source_path": "results/dcsl_stage25_group_robust_exploratory.json",
+      "git_blob_sha": "cde4d52983d5947c88dea5c86e748b7439bce81f",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage25_group_robust_exploratory.json"
+    },
+    {
+      "source_path": "results/dcsl_stage26_feature_stability.json",
+      "git_blob_sha": "0d442b6357c492bb2c6d1580fd6deef948450aab",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage26_feature_stability.json"
+    },
+    {
+      "source_path": "results/dcsl_stage27_failure_audit.json",
+      "git_blob_sha": "74b60f8848d5f5bee7f95afba969c8028cd3dc8e",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage27_failure_audit.json"
+    },
+    {
+      "source_path": "results/dcsl_stage28_domain_generalization.json",
+      "git_blob_sha": "b3ca4d2c11ea59646750220a16514a066860e7e9",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage28_domain_generalization.json"
+    },
+    {
+      "source_path": "results/dcsl_stage33_dcsl_vs_logistic_diagnostics.json",
+      "git_blob_sha": "91a6c8cac5ad75b938cb9033593ed095c12903d4",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage33_dcsl_vs_logistic_diagnostics.json"
+    },
+    {
+      "source_path": "results/gse193258_cell_cycle_sensitivity.json",
+      "git_blob_sha": "c8b30edcc2e25573417813f19ac83f160ec41084",
+      "destination": "archive/legacy_response_ml/results/gse193258_cell_cycle_sensitivity.json"
+    },
+    {
+      "source_path": "results/gse193258_full_cell_cycle_sets.json",
+      "git_blob_sha": "9ca4b56ae0f9a1f21fad219d56124f90c35aac75",
+      "destination": "archive/legacy_response_ml/results/gse193258_full_cell_cycle_sets.json"
+    },
+    {
+      "source_path": "results/gse193258_washout_challenge.json",
+      "git_blob_sha": "5b9d023e8a61791b1ad8c933c8a54d8ac1973af1",
+      "destination": "archive/legacy_response_ml/results/gse193258_washout_challenge.json"
+    },
+    {
+      "source_path": "results/gse255958_external_diagnostics.json",
+      "git_blob_sha": "327a4b37a76214a377f4cd1fc83b5a3c8e247929",
+      "destination": "archive/legacy_response_ml/results/gse255958_external_diagnostics.json"
+    },
+    {
+      "source_path": "results/gse255958_pc9_excluded_transfer.json",
+      "git_blob_sha": "ef8688530076296760c383c7cd1d0725a1058f44",
+      "destination": "archive/legacy_response_ml/results/gse255958_pc9_excluded_transfer.json"
+    },
+    {
+      "source_path": "results/reference_conditioned_development.json",
+      "git_blob_sha": "916b7ecd0a0a043f30246d1a071062c7daba71a0",
+      "destination": "archive/legacy_response_ml/results/reference_conditioned_development.json"
+    },
+    {
+      "source_path": "results/washout_contrast_audit.json",
+      "git_blob_sha": "13b00501da82e5aa105ab27b196b35f17d575cea",
+      "destination": "archive/legacy_response_ml/results/washout_contrast_audit.json"
+    },
+    {
+      "source_path": "results/washout_geometry_sensitivity.json",
+      "git_blob_sha": "fada7aaea952f7eabb5c26c81459c42e920c6de7",
+      "destination": "archive/legacy_response_ml/results/washout_geometry_sensitivity.json"
+    },
+    {
+      "source_path": "scripts/11_washout_challenge.py",
+      "git_blob_sha": "82ae0fc8b9316a3004d1d03a4f1c049d2a201b5f",
+      "destination": "archive/legacy_response_ml/scripts/11_washout_challenge.py"
+    },
+    {
+      "source_path": "scripts/12_cell_cycle_sensitivity.py",
+      "git_blob_sha": "674e955ce50bdee3987360daa2b4720f036575f1",
+      "destination": "archive/legacy_response_ml/scripts/12_cell_cycle_sensitivity.py"
+    },
+    {
+      "source_path": "scripts/13_full_cell_cycle_sets.py",
+      "git_blob_sha": "a6f9bcc2cd1851bb0adeb9778e24e8ddc7603524",
+      "destination": "archive/legacy_response_ml/scripts/13_full_cell_cycle_sets.py"
+    },
+    {
+      "source_path": "scripts/14_external_validation.py",
+      "git_blob_sha": "ec0c49735a4011e48aa8edbdb6abb271eb45aeed",
+      "destination": "archive/legacy_response_ml/scripts/14_external_validation.py"
+    },
+    {
+      "source_path": "scripts/22_pc9_excluded_transfer.py",
+      "git_blob_sha": "24d8a59d732f7cce56633de4b5b0d69d4e0f3912",
+      "destination": "archive/legacy_response_ml/scripts/22_pc9_excluded_transfer.py"
+    },
+    {
+      "source_path": "scripts/23_run_dcsl_experiments.py",
+      "git_blob_sha": "46965ead445fe075b319c171a1aae36e2d7e8c6d",
+      "destination": "archive/legacy_response_ml/scripts/23_run_dcsl_experiments.py"
+    },
+    {
+      "source_path": "scripts/24_diagnose_pc9_failure.py",
+      "git_blob_sha": "20d71c234addfaaacbb4f4894d1fe8241d66538b",
+      "destination": "archive/legacy_response_ml/scripts/24_diagnose_pc9_failure.py"
+    },
+    {
+      "source_path": "scripts/25_group_robust_contrast_experiment.py",
+      "git_blob_sha": "688343056a1aae191dca1c819fd82fd63435ad62",
+      "destination": "archive/legacy_response_ml/scripts/25_group_robust_contrast_experiment.py"
+    },
+    {
+      "source_path": "scripts/26_feature_stability_audit.py",
+      "git_blob_sha": "cf2552310fb058e18208593012b9c59e6846e964",
+      "destination": "archive/legacy_response_ml/scripts/26_feature_stability_audit.py"
+    },
+    {
+      "source_path": "scripts/27_cross_line_failure_audit.py",
+      "git_blob_sha": "686a02f6d0a5c7ec221fd73b6da41e7eef8db0b9",
+      "destination": "archive/legacy_response_ml/scripts/27_cross_line_failure_audit.py"
+    },
+    {
+      "source_path": "scripts/28_domain_generalization_benchmark.py",
+      "git_blob_sha": "ea016db5499c1090e9c411e0551593b89b538b34",
+      "destination": "archive/legacy_response_ml/scripts/28_domain_generalization_benchmark.py"
+    },
+    {
+      "source_path": "scripts/33_diagnose_dcsl_vs_logistic.py",
+      "git_blob_sha": "41776e36c78dc24bd99ca19c0a69a654c19c12e0",
+      "destination": "archive/legacy_response_ml/scripts/33_diagnose_dcsl_vs_logistic.py"
+    },
+    {
+      "source_path": "scripts/38_pairwise_development.py",
+      "git_blob_sha": "4bd1f245ce935de4227837861c13c3b0adba66eb",
+      "destination": "archive/legacy_response_ml/scripts/38_pairwise_development.py"
+    },
+    {
+      "source_path": "scripts/39_washout_contrast_audit.py",
+      "git_blob_sha": "fe89bc849ef826b0030f3d708691666adc2ec551",
+      "destination": "archive/legacy_response_ml/scripts/39_washout_contrast_audit.py"
+    },
+    {
+      "source_path": "scripts/reference_conditioned_development.py",
+      "git_blob_sha": "25a15dc261487d9015257c5824a300feb63413fe",
+      "destination": "archive/legacy_response_ml/scripts/reference_conditioned_development.py"
+    },
+    {
+      "source_path": "scripts/washout_geometry_sensitivity.py",
+      "git_blob_sha": "3366779f44da67d83c25e5485caf79882777d955",
+      "destination": "archive/legacy_response_ml/scripts/washout_geometry_sensitivity.py"
+    },
+    {
+      "source_path": "tests/test_cross_line_failure_audit.py",
+      "git_blob_sha": "2b7a867767fae850adb0fc222f4cb536860c6130",
+      "destination": "archive/legacy_response_ml/tests/test_cross_line_failure_audit.py"
+    },
+    {
+      "source_path": "tests/test_dcsl_logistic_diagnostics.py",
+      "git_blob_sha": "1518b56b9124995d7e5491ceb523eb099cc81c92",
+      "destination": "archive/legacy_response_ml/tests/test_dcsl_logistic_diagnostics.py"
+    },
+    {
+      "source_path": "tests/test_feature_stability_audit.py",
+      "git_blob_sha": "9c31e14e34ee2e12955b61f15d81c5dfc7b845ed",
+      "destination": "archive/legacy_response_ml/tests/test_feature_stability_audit.py"
+    },
+    {
+      "source_path": "tests/test_washout_contrast_audit.py",
+      "git_blob_sha": "41f089e9a0e70aa0f23b0e730bfa4d749e0c37c9",
+      "destination": "archive/legacy_response_ml/tests/test_washout_contrast_audit.py"
     }
   ]
 }

@@ -22,3 +22,7 @@ The Stage-31 protocol and Stage-32/34 reports preserve original split membership
 ## GEO provenance and input preparation
 
 Stage 32's locked-manifest verification requires the original Stage-30 GEO provenance report, alongside the historical source matrix and metadata. The report, Stage-29 scale audit, compatibility report, Stage-30/31 code and selected preparation scripts and tests are now retained byte-for-byte. These are public historical records and do not independently establish biological labels, cross-study measurement equivalence or validation. The historical input matrices, metadata and remaining dependencies are not all present; the archive is not a standalone replay. No results were regenerated.
+
+## Exploratory failures and robustness evidence
+
+Original scripts, reports and selected tests for PC9 failures, cell-line generalization, cross-study transfer, washout, cell-cycle sensitivity, feature stability, pairwise and reference-conditioned development are preserved here to document the research path, including negative results. Their cohorts, feature universes, endpoints and validation status are not interchangeable with the final study. No historical experiment or test was rerun. The upstream pinned checkout remains the reference for uncopied dependencies and the original history; this is not a complete standalone replay.
