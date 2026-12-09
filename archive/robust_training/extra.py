@@ -7,7 +7,7 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import balanced_accuracy_score,roc_auc_score
 import gate as q
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'rank_completion'))
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'research'/'rank_completion'))
 from fast_rank_certificate import bounds
 from external_gate import read_target,IDS
 from alias_transfer_audit import ALIASES

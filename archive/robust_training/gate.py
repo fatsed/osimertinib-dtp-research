@@ -6,7 +6,7 @@ from scipy.optimize import linprog
 from scipy.stats import rankdata
 from scipy.sparse import csr_matrix
 from sklearn.metrics import balanced_accuracy_score,roc_auc_score
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'base_study'))
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'research'/'base_study'))
 import washout_gate as base
 class Oracle:
     def __init__(self,x,mask):

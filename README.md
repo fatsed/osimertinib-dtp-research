@@ -26,6 +26,8 @@ Earlier Control/DTP and three-class endpoints are distinct from the principal DT
 
 ## Repository map
 
+The installable numerical core is in [src/rankcert/](src/rankcert/). Original module paths are compatibility entry points. Install with `python -m pip install -e .`. The public `rankcert.certify_cohort` workflow reports exact, outer-only or infeasible status; outer-only bounds need not be sharp.
+
 | Path | Purpose |
 |---|---|
 | [research/rank_completion/](research/rank_completion/) | Exact hull and DP solvers, box comparison, missing-gene and alias audits |
@@ -34,7 +36,7 @@ Earlier Control/DTP and three-class endpoints are distinct from the principal DT
 | [research/base_study/](research/base_study/) | Source manifests, classifier reconstruction and auxiliary experiments |
 | [research/watermelon/](research/watermelon/) | Cross-platform stress test |
 | [scripts/](scripts/) | Historical staged analyses, data preparation and model experiments |
-| [research/graph_certifiable/](research/graph_certifiable/) and [research/robust_training/](research/robust_training/) | Exploratory methods and negative results retained for provenance |
+| [archive/](archive/) | Stopped graph and robust-margin research directions, preserved separately |
 | [results/](results/) | Earlier consolidated exploratory results, not the final certification tables |
 
 ## Archived computational evidence
