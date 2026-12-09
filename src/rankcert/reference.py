@@ -16,9 +16,14 @@ def lower(w,x):
         dp=nxt
     return float(dp[k]/len(w))
 
-def bounds(w,x,b=0.): return b+lower(w,x), b-lower(-np.asarray(w, dtype=float),x)
+def bounds(w,x,b=0.):
+    if not np.isfinite(b): raise ValueError('invalid bias')
+    return b+lower(w,x), b-lower(-np.asarray(w, dtype=float),x)
 
 def box(w,x,b=0.):
     # Pairwise comparison relaxation, exact on complete observed data, including ties.
-    w=np.asarray(w);x=np.asarray(x); n=len(w); c=b+w.sum()*(n+1)/(2*n); r=0.
+    w=np.asarray(w,float); x=np.asarray(x,float)
+    if w.ndim!=1 or x.shape!=w.shape or not len(w) or not np.isfinite(w).all() or np.isinf(x).any() or not np.isfinite(b):
+        raise ValueError('invalid input')
+    n=len(w); c=b+w.sum()*(n+1)/(2*n); r=0.
     i,j=np.triu_indices(n,1); a=(w[i]-w[j])/(2*n); known=np.isfinite(x[i])&np.isfinite(x[j]); c+=np.dot(a[known],np.sign(x[i[known]]-x[j[known]]));r=np.abs(a[~known]).sum();return c-r,c+r

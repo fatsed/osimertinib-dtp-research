@@ -10,7 +10,9 @@ def cutoff_interval(ref, source):
     return float(max(ref[:,0]-b)),float(min(ref[:,1]-a))
 
 def ba_bounds(y,intervals,cut):
-    y=np.asarray(y,bool); z=np.asarray(intervals,float); a,b=map(float,cut)
+    y=np.asarray(y)
+    if y.ndim!=1 or not np.isin(y,[0,1]).all(): raise ValueError('labels must be binary 0/1')
+    y=y.astype(bool); z=np.asarray(intervals,float); a,b=map(float,cut)
     if z.shape!=(len(y),2) or not np.isfinite(z).all() or np.any(z[:,0]>z[:,1]) or not np.isfinite([a,b]).all() or a>b or not y.any() or y.all(): raise ValueError('invalid inputs')
     p=int(y.sum()); n=len(y)-p; l,u=z.T; den=2*p*n
     low=int((l[y]>a).sum())*n+int((u[~y]<=a).sum())*p
@@ -27,8 +29,10 @@ def ba_bounds(y,intervals,cut):
     return (mi/den,ma/den),independent
 
 def calls(intervals,cut,tol=1e-9):
-    l,u=np.asarray(intervals).T;a,b=cut
-    if a>b: raise ValueError('empty cutoff set')
+    z=np.asarray(intervals,float); a,b=map(float,cut)
+    if z.ndim!=2 or z.shape[1]!=2 or not np.isfinite(z).all() or np.any(z[:,0]>z[:,1]) or not np.isfinite([a,b,tol]).all() or a>b or tol<0:
+        raise ValueError('invalid interval, cutoff or tolerance')
+    l,u=z.T
     return np.where(l>b+tol,1,np.where(u<a-tol,-1,0))
 
 
