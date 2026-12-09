@@ -74,3 +74,5 @@ Earlier development code: [osimertinib-response-ml](https://github.com/fatsed/os
 ## Unified verification
 
 See [input provenance](data/input_manifest.json), [replay instructions](docs/REPRODUCIBILITY.md) and [latest verification evidence](docs/REPLAY_2026-12-09.md). The archived Khan benchmark was reproduced exactly by direct function execution. Source and external GEO replays and full fresh-clone validation remain open.
+
+The [manuscript evidence map](docs/MANUSCRIPT_EVIDENCE.md) distinguishes tracked results, recovered benchmark evidence and missing historical outputs.
