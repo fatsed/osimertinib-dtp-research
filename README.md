@@ -70,3 +70,7 @@ These checks are computational tests, not biological validation. See [release ve
 The archived research snapshot is commit [2648863b6f393c0be7b9c3b91b100a9c3d0d5681](https://github.com/fatsed/osimertinib-dtp-research/tree/2648863b6f393c0be7b9c3b91b100a9c3d0d5681). Raw expression files and some historical local outputs are not tracked. End-to-end execution from a fresh clone has not yet been independently verified. Do not treat a historical summary or successful synthetic test as a fresh reproduction.
 
 Earlier development code: [osimertinib-response-ml](https://github.com/fatsed/osimertinib-response-ml). All historical branches and files remain intact during release preparation.
+
+## Unified verification
+
+See [input provenance](data/input_manifest.json), [replay instructions](docs/REPRODUCIBILITY.md) and [latest verification evidence](docs/REPLAY_2026-12-09.md). The archived Khan benchmark was reproduced exactly by direct function execution. Source and external GEO replays and full fresh-clone validation remain open.

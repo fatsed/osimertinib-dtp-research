@@ -229,3 +229,7 @@ __marimo__/
 /data/metadata/
 figures/candidates/
 /local_archive/
+
+# Local verification runs
+/local_runs/
+*.egg-info/

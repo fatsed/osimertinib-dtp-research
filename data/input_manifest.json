@@ -1,0 +1,31 @@
+{
+  "source": {
+    "accession": "GSE193258",
+    "filename": "GSE193258_RNAseq_log2TPM_abundance.tsv.gz",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193258",
+    "sha256": "c4bd1b3d7e158783347a7b678df70bec2c590728a59486d67fcb3a8e21750949",
+    "role": "retrospective source, 36 primary profiles; 60 including washout"
+  },
+  "target": {
+    "accession": "GSE255958",
+    "filename": "GSE255958_RAW.tar",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255958",
+    "sha256": "c6d27dc5afcfd8b55aba3ed8bc632c6d4a82521da0bb5229aed0fd859b3d82da",
+    "role": "nine previously inspected PC9 profiles; retrospective transfer only"
+  },
+  "sample_manifest": {
+    "path": "research/base_study/matrix_manifest.csv",
+    "sha256": "4de006d4bd2f39316de70a90ad55b8f9a127d5826014b21edd02256c4c567f15"
+  },
+  "khan": {
+    "url": "https://intro-stat-learning.github.io/ISLP/datasets/Khan.html",
+    "repository": "https://github.com/intro-stat-learning/ISLP/tree/main/ISLP/data",
+    "git_blobs": {
+      "xtrain": "40a4618e0f6709fb27624a77e4562d23f6194d79",
+      "xtest": "677e7b4294fd45dcaf2f590bae58dabac6a57da8",
+      "ytrain": "a4ecdef80a8b108bc9a84ebb13bd91141adc5ee6",
+      "ytest": "fcf7715e9d31e67bd5bc38131d8b49a5d3c31d31"
+    },
+    "role": "63 training, 20 test; separate computational benchmark; not independent biological validation"
+  }
+}

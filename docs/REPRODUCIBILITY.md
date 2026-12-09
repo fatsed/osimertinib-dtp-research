@@ -20,6 +20,21 @@ This is a release-preparation checklist, not a claim of a completed fresh-clone 
 
 Raw data are not distributed here. Record the exact filenames, checksums, environment and commit before any fresh run.
 
+## Unified replay entry point
+
+Install the archived dependencies and package, then run each mode into a new output directory. Input filenames and expected hashes are recorded in [data/input_manifest.json](../data/input_manifest.json).
+
+```bash
+python -m pip install -r requirements.txt
+python -m pip install -e .
+python tools/reproduce.py core --out local_runs/core
+python tools/reproduce.py source --source /path/source.tsv.gz --out local_runs/source
+python tools/reproduce.py target --source /path/source.tsv.gz --target /path/target.tar --out local_runs/target
+python tools/reproduce.py khan --khan-dir /path/Khan --out local_runs/khan
+```
+
+The replay tool checks archived quantities (not historical wall-clock timings), logs each command and fails on mismatches. See [latest replay evidence](REPLAY_2026-12-09.md). Source/target CLI and the full fresh environment remain unverified.
+
 ## Reproduction commands to verify
 
 Run from the repository root with the pinned Python environment. The angle-bracket placeholders must be replaced by actual paths. These commands were derived from the archived CLI definitions; they have not been executed as part of release preparation.
