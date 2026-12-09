@@ -1,0 +1,44 @@
+{
+  "status": "diagnostic_replay_figures_not_final_manuscript",
+  "tested_commit": "7022d04cd268c02c82a1998efbdc861ae5652712",
+  "matplotlib": "3.10.8",
+  "style_sha256": "7e32a22061b78184f97b94cc2b859664bed7b70881cc247cbe1a4dbbe918498c",
+  "figures": {
+    "rank_completion": {
+      "input": "source/solvers.json",
+      "input_sha256": "76df33dd8a7330238645c47e9b88e9c16e80cd7094c16f70de6162c2538ce9d2",
+      "outputs": {
+        "rank_completion.pdf": "5508aef37847bb7063936823d3449f8d497f27bddf36078d09fee51fd63af4b4",
+        "rank_completion.svg": "87324c04ae8f9488210132112ceec5332c9760b0a5722ea17c7cd65331c5540f",
+        "rank_completion.png": "6cb71efa28bb40903f923ea945ef0a661dd2d34c6396ccb662b9e01a0f2f4818"
+      }
+    },
+    "shared_threshold": {
+      "input": "source/shared.json",
+      "input_sha256": "42cc1cad4c911e23dbf3327878e782c9f1ad7304922b97d9a443529419dad9c2",
+      "outputs": {
+        "shared_threshold.pdf": "6eb7a8625391f23efe37ad399ec1cde0c8b4f1ef45813e5cd9548771f3e4a208",
+        "shared_threshold.svg": "7c93460a008371c4ba01811e68420a08cf67a479a712f4eeb2335de62b02a42e",
+        "shared_threshold.png": "16f63ae35ced26a2dcdf1ad9e8654be99c09976fd954bacc3169115f7690a047"
+      }
+    },
+    "target_alias": {
+      "input": "target/external_alias.json",
+      "input_sha256": "c7ccfc7369a47f5d46d9cecf8b14fb80e1614b4738ada349f287f33c1ff9a5bf",
+      "outputs": {
+        "target_alias.pdf": "76936e41e68f4e27116281fc52e76291ba15e23900d857efde73824149734a40",
+        "target_alias.svg": "8c65fda1e4f1fc8bee0b995a61a64bf84c588412df8ff9782dd98fe3493578ce",
+        "target_alias.png": "8216087062363b5dfee19ca7d007b4136567bd9cd5dd8c6615c89cab8df1452c"
+      }
+    },
+    "khan_benchmark": {
+      "input": "khan/khan.json",
+      "input_sha256": "22bcfde296b4a5ee922b55d18c7bc20d34e135270b600bcd1932fb8439487511",
+      "outputs": {
+        "khan_benchmark.pdf": "c6e344af73040503b8c794aa6960e64baa01240ee26b91a2263bf8add40a6abd",
+        "khan_benchmark.svg": "31dfcf2f8de6bbe5dd78ca3c3add7cacf84290ac1e88399426c8343e9a11c60b",
+        "khan_benchmark.png": "f7f9191383c5dab1756259d625078e2ec8e6e329945afd80d43ee71c3b5a39e7"
+      }
+    }
+  }
+}
