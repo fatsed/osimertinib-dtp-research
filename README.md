@@ -92,3 +92,7 @@ The [manuscript evidence map](docs/MANUSCRIPT_EVIDENCE.md) distinguishes tracked
 - [Stage 1 audit](docs/STAGE1_AUDIT.md), [remaining historical dependencies](docs/HISTORICAL_OUTPUT_DEPENDENCIES.md), [figure standard](docs/FIGURE_STANDARD.md)
 
 The full replay JSON files and logs from the successful runs are committed separately from original historical evidence. No private data source is used by these workflows. Stage 1 remains open pending the historical evidence chain and retention/licensing review.
+
+## Selectively preserved development evidence
+
+The earlier public response-ML development scripts and numerical reports are now retained under [archive/legacy_response_ml](archive/legacy_response_ml/README.md), with source commit and exact original blob identities recorded. See [historical script checks](docs/STAGE1_FOLLOWUP_2026-12-09.md) and [release rights review](docs/RELEASE_RIGHTS_REVIEW.md). This is a partial historical archive, not another installable package or a new experiment. Stage 1 remains open.

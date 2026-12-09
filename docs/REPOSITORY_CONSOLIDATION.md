@@ -31,3 +31,7 @@ See [research evolution](RESEARCH_EVOLUTION.md) for the scientific roles of earl
 - Historical per-sample outputs recovered; preserve originals in authorized storage, verify remaining dependencies, and reconcile final figures. Diagnostic plotting is verified but is not final manuscript artwork.
 - Review license and dependencies before a formal release.
 - Scientific audit, independent novelty review, supervisor review and journal selection.
+
+## Follow-up retention status
+
+Selected public development scripts and reports are now present in [archive/legacy_response_ml](../archive/legacy_response_ml/README.md), with identical Git blob IDs to the pinned public originals. The historical script lineage is documented in [Stage 1 follow-up](STAGE1_FOLLOWUP_2026-12-09.md). Private retention has started at the original access level and is incomplete. No repository, branch, tag or prior commit has been deleted or archived. Only canonical main is designated for active manuscript development; the original legacy repositories must remain available until the remaining dependency and rights gates close. See [rights review](RELEASE_RIGHTS_REVIEW.md).

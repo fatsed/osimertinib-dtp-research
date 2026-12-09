@@ -25,3 +25,7 @@ The following is a conceptual progression of the scientific questions, not a cla
 - The independent sensitivity-tail learning project remains outside this manuscript.
 
 No legacy repository is archived or deleted by this documentation change. The full historical dependency audit, private evidence retention, licensing and release review remain open. Stage 1 is not closed.
+
+## Selective evidence retention — 2026-12-09
+
+See [archived original public response-ML code and reports](../archive/legacy_response_ml/README.md), [source blob manifest](../archive/legacy_response_ml/manifest.json), and [Stage 1 follow-up audit](STAGE1_FOLLOWUP_2026-12-09.md). This subset is historical evidence, not a second active pipeline. Additional legacy evidence is retained at its original private access level; no private material was moved here.
