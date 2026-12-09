@@ -2,7 +2,7 @@
   "source_repository": "fatsed/osimertinib-response-ml",
   "source_commit": "3130b2051639ada5bbed82596a42c4e592966eac",
   "archive_role": "selected public historical evidence; not active code, not a standalone replay",
-  "selection": "source-only feature universe correction, frozen Acute/DTP baseline, ranking and threshold diagnostics, cross-study stress test; not equivalent to current DTP-versus-rest; includes the original Stage-35 binary baseline package modules and packaging metadata.",
+  "selection": "source-only feature universe correction, frozen Acute/DTP baseline, ranking and threshold diagnostics, cross-study stress test; not equivalent to current DTP-versus-rest; includes the original Stage-35 binary baseline package modules and packaging metadata.; retains the remaining historical model modules, Stage-32 runner, Stage-31 protocol, baseline and Stage-32/34 numerical reports, and selected tests.",
   "license_status": "No explicit project license identified at inspected tip; author-directed preservation of already-public material, not a new general redistribution grant. Release licensing and third-party review remain open.",
   "files": [
     {
@@ -104,6 +104,101 @@
       "source_path": "src/osimertinib_ml/evaluation/__init__.py",
       "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
       "destination": "archive/legacy_response_ml/src/osimertinib_ml/evaluation/__init__.py"
+    },
+    {
+      "source_path": "docs/stage31_evaluation_protocol.md",
+      "git_blob_sha": "acb3b9d017aa6a18ca6b46905029d84478d01c1b",
+      "destination": "archive/legacy_response_ml/docs/stage31_evaluation_protocol.md"
+    },
+    {
+      "source_path": "results/baseline_gse193258_loco.json",
+      "git_blob_sha": "020510642b82b83e6d6a50bc7464581f60f8a05e",
+      "destination": "archive/legacy_response_ml/results/baseline_gse193258_loco.json"
+    },
+    {
+      "source_path": "results/dcsl_stage31_evaluation_protocol.json",
+      "git_blob_sha": "96c2d8ff9c2678cc8b17aa53abc2d8309380ee64",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage31_evaluation_protocol.json"
+    },
+    {
+      "source_path": "results/dcsl_stage32_nested_loco.json",
+      "git_blob_sha": "d62246d7a6fb1cc53d014dc62f7b46cbfcf00469",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage32_nested_loco.json"
+    },
+    {
+      "source_path": "results/dcsl_stage34_source_only_nested_loco.json",
+      "git_blob_sha": "171b59722bba71f692fa45d177daedfde5ff3648",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage34_source_only_nested_loco.json"
+    },
+    {
+      "source_path": "scripts/32_run_nested_loco.py",
+      "git_blob_sha": "a977cae8fd8823ca545f28ecd1e94a709f7f548d",
+      "destination": "archive/legacy_response_ml/scripts/32_run_nested_loco.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/contrast_pairwise.py",
+      "git_blob_sha": "b645251b3e3cef878f16fb965635c03e3baeadae",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/contrast_pairwise.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/contrast_stability.py",
+      "git_blob_sha": "c90c3e99ef5a4dc9dfa59bd2ff049b6c1eec2d27",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/contrast_stability.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/group_robust_contrast.py",
+      "git_blob_sha": "490ce062fa06f4218c78dd1e4f47d9c35ae6e56c",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/group_robust_contrast.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/models/contrast_pairwise.py",
+      "git_blob_sha": "654344c929aaf412db35ecd1768f0917649749b7",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/contrast_pairwise.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/models/contrast_stability.py",
+      "git_blob_sha": "a16d2fca71fcbec35e71d490504aeb3122274905",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/contrast_stability.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/models/group_robust_contrast.py",
+      "git_blob_sha": "5c0623946fc65e43bffd8f358c5e88a87f499a3a",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/group_robust_contrast.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/models/vrex_domain_generalization.py",
+      "git_blob_sha": "e9a118b25d240f3c451427109426748e93cf046c",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/models/vrex_domain_generalization.py"
+    },
+    {
+      "source_path": "src/osimertinib_ml/vrex_domain_generalization.py",
+      "git_blob_sha": "1374165338c4746b9a1ee80adba66b8947490211",
+      "destination": "archive/legacy_response_ml/src/osimertinib_ml/vrex_domain_generalization.py"
+    },
+    {
+      "source_path": "tests/test_binary_core.py",
+      "git_blob_sha": "627e19c13e337fa04d6d454e62318301f124fc89",
+      "destination": "archive/legacy_response_ml/tests/test_binary_core.py"
+    },
+    {
+      "source_path": "tests/test_dtp_vs_acute_benchmark.py",
+      "git_blob_sha": "77347cc93366aae21e308bcfa2bf0259b0998069",
+      "destination": "archive/legacy_response_ml/tests/test_dtp_vs_acute_benchmark.py"
+    },
+    {
+      "source_path": "tests/test_evaluation_protocol.py",
+      "git_blob_sha": "75185f4717b1721b4e5a75f3615e3b424e72ab11",
+      "destination": "archive/legacy_response_ml/tests/test_evaluation_protocol.py"
+    },
+    {
+      "source_path": "tests/test_nested_loco.py",
+      "git_blob_sha": "355cec24ac6840a7e49d34586d940f97f441a893",
+      "destination": "archive/legacy_response_ml/tests/test_nested_loco.py"
+    },
+    {
+      "source_path": "tests/test_source_only_rebaseline.py",
+      "git_blob_sha": "fcdcdd6ff587e5d48fc91366518b4f21b2af0c77",
+      "destination": "archive/legacy_response_ml/tests/test_source_only_rebaseline.py"
     }
   ]
 }
