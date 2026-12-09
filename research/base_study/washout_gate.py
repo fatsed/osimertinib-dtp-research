@@ -1,6 +1,7 @@
 """Exploratory, locked RNA-only gate; no causal or independent-validation claim."""
-import argparse, hashlib, json
+import argparse, hashlib, json, sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'src'))
 import numpy as np
 import pandas as pd
 from scipy.stats import rankdata
@@ -29,33 +30,8 @@ def read_inputs(path,manifest):
     assert np.isfinite(X).all()
     return X,m.state.to_numpy(),m.cell_line.to_numpy(),d.gene.to_numpy(),m.gene_matrix_column.to_numpy()
 
-def panel(X,y,g,method):
-    if method=='base_ols':
-        # Base-inspired fixed-effect DTP-vs-Acute OLS t-statistic on log2TPM;
-        # NOT limma/voom, not a reproduction of Criscione's biological endpoint.
-        t=(y!='Control'); x=X[t]; yy=(y[t]=='DTP').astype(float); gg=g[t]
-        design=np.column_stack([yy,*[(gg==a).astype(float) for a in sorted(set(gg))]])
-        inv=np.linalg.inv(design.T@design); beta=inv@design.T@x
-        resid=x-design@beta; var=(resid**2).sum(0)/(len(x)-design.shape[1]); score=np.abs(beta[0])/np.sqrt(np.maximum(var,1e-12)*inv[0,0])
-        score[np.var(x,axis=0)<=1e-12]=-np.inf
-    else:
-        r=rankdata(X,axis=1)/X.shape[1]; usable=np.flatnonzero(r.var(0)>1e-12)
-        f=f_classif(r[:,usable],y=='DTP')[0]
-        effects=np.array([r[(g==l)&(y=='DTP')][:,usable].mean(0)-r[(g==l)&(y==c)][:,usable].mean(0) for l in sorted(set(g)) for c in ('Control','Acute')])
-        st=np.maximum(effects.min(0),(-effects).min(0)); score=np.full(X.shape[1],-np.inf)
-        score[usable]=np.where((st>0)&np.isfinite(f)&(f>=0),st*np.log1p(np.maximum(f,0)),-np.inf)
-    ix=np.lexsort((np.arange(len(score)),-score))[:100]; assert np.isfinite(score[ix]).all()
-    return ix
-
-def root_inverse(K):
-    ev,Q=np.linalg.eigh(K); return (Q*(1/np.sqrt(1+np.maximum(ev,0))))@Q.T
-
-def geometry(z,y,g):
-    lines=sorted(set(g)); means={c:z[y==c].mean(0) for c in STATES[:3]}
-    V=np.stack([means['DTP']-means[c] for c in ('Control','Acute')],1)
-    U,s,_=np.linalg.svd(V,full_matrices=False); B=U[:,s>max(s[0]*1e-9,1e-12)]; H=np.eye(z.shape[1])-B@B.T
-    D=np.vstack([a-a.mean(0) for a in [np.stack([z[(g==l)&(y==c)].mean(0) for l in lines]) for c in STATES[:3]]])/len(lines)
-    return B,H,(D@H).T@(D@H)
+# Preserve the historical import names for all experiment runners.
+from rankcert.models import panel, root_inverse, geometry
 
 def auxiliary(z,y,g,H):
     # Only source ShortWashout (all 24h), not heterogeneous LongWashout.

@@ -28,6 +28,8 @@ Run from the repository root with the pinned Python environment. The angle-brack
 python research/rank_completion/test_audit.py
 python research/shared_shift/test_unequal.py
 python research/shared_shift/test_cutoff_status.py
+python -m pip install -e .
+python -m unittest discover -s tests -p test_rankcert_core.py -v
 python research/shared_shift/run_gate.py <source_rna> research/base_study/matrix_manifest.csv <new_shared_json>
 python research/contribution_audit/verify.py <source_rna> research/base_study/matrix_manifest.csv <new_shared_json> <new_solver_json>
 python research/base_study/representation_control.py <source_rna> research/base_study/matrix_manifest.csv
@@ -50,7 +52,7 @@ The Khan function was previously executed directly on retrieved data; the standa
 
 Paths in this table are relative to `research/`. The earlier rank-completion README reports historical mask-order results; use the contribution-audit snapshot for the later solver comparison, not the older counts.
 
-**Important API caveat:** `shared_shift.cutoff_interval` calculates the outer interval intersection, not an unconditional exact feasible set. The release-facing `checked_cutoff_interval(ref, source, gap_bounds)` reports `exact`, `outer_only`, or `infeasible` using the sufficient condition. Supply valid adjacent-exchange gap bounds for every reference. Before reporting sharp bounds, require exactness (or establish it separately), verify feasibility, and retain the independent-completion assumptions. The historical API and runners remain unchanged; the new status API is not yet integrated into all runners. Historical shared-shift runner output must be interpreted alongside the later contribution audit. Floating-point tolerance is not formally verified arithmetic.
+**Important API caveat:** `shared_shift.cutoff_interval` calculates the outer interval intersection, not an unconditional exact feasible set. The release-facing `checked_cutoff_interval(ref, source, gap_bounds)` reports `exact`, `outer_only`, or `infeasible` using the sufficient condition. Supply valid adjacent-exchange gap bounds for every reference. Before reporting sharp bounds, require exactness (or establish it separately), verify feasibility, and retain the independent-completion assumptions. The source shared-shift and external alias runners now explicitly check this condition; data-dependent replay after integration remains pending. Historical shared-shift runner output must be interpreted alongside the later contribution audit. Floating-point tolerance is not formally verified arithmetic.
 
 ## Release gates
 
@@ -64,3 +66,7 @@ Paths in this table are relative to `research/`. The earlier rank-completion REA
 - [ ] Approve the release and update the default branch only after scientific review.
 
 No historical experiment is deleted or silently relabeled. Do not claim independent biological validation or improved predictive accuracy from a deterministic certificate.
+
+## Release core regression (2026-12-09)
+
+Six tests passed locally (NumPy 2.3.5, SciPy 1.17.0), including 500 solver comparisons, 80 small exhaustive rank problems and 200 shared-BA enumerations. The six numerical-package files and regression test were verified by matching their Git blob hashes to commit `4f82483d42f37cff3103eb1fdb1c02f02b332677`. This does not certify later model relocation or data-dependent runner replay.

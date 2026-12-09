@@ -9,11 +9,12 @@ from scipy.stats import rankdata
 from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import balanced_accuracy_score
-from shared_shift import cutoff_interval,ba_bounds,calls
+from shared_shift import checked_cutoff_interval,ba_bounds,calls
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'base_study'))
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'rank_completion'))
 import washout_gate as w
 from fast_rank_certificate import bounds
+from rankcert import gap_bound
 
 def test():
     rng=np.random.default_rng(42)
@@ -37,9 +38,10 @@ def run(rna,manifest):
             for rep in range(1 if k==0 else 50):
                 mask=rng.choice(len(p),k,False); V=X[np.r_[ref,ev]][:,p].copy();V[:,mask]=np.nan
                 z=np.array([bounds(weight,v,bias) for v in V]); actual=clean[np.r_[ref,ev]]; assert np.all(z[:,0]<=actual+1e-8) and np.all(actual<=z[:,1]+1e-8)
-                refz,z=z[:2],z[2:]; cut=cutoff_interval(refz,envelope); raw=calls(z,(0,0)); row=dict(line=held,k=k,rep=rep,mask=mask.tolist(),cut=cut,feasible=cut[0]<=cut[1],raw_accepted=int(sum(raw!=0)),raw_wrong=int(sum((raw!=0)&(raw!=yy))),raw_dtp_correct=int(sum((raw==1)&truth)))
+                refz,z=z[:2],z[2:]; gaps=[gap_bound(weight,v) for v in V[:2]]; cut,status=checked_cutoff_interval(refz,envelope,gaps); raw=calls(z,(0,0)); row=dict(cutoff_status=status,gap_bounds=gaps,line=held,k=k,rep=rep,mask=mask.tolist(),cut=cut,feasible=cut[0]<=cut[1],raw_accepted=int(sum(raw!=0)),raw_wrong=int(sum((raw!=0)&(raw!=yy))),raw_dtp_correct=int(sum((raw==1)&truth)))
                 if row['feasible']:
-                    exact,outer=ba_bounds(truth,z,cut); cc=calls(z,cut); row.update(exact=exact,outer=outer,accepted=int(sum(cc!=0)),wrong=int(sum((cc!=0)&(cc!=yy))),dtp_correct=int(sum((cc==1)&truth)))
+                    exact,outer=ba_bounds(truth,z,cut); cc=calls(z,cut); row.update(outer=outer,accepted=int(sum(cc!=0)),wrong=int(sum((cc!=0)&(cc!=yy))),dtp_correct=int(sum((cc==1)&truth)))
+                    row['exact' if status=='exact' else 'conservative_shared_bounds']=exact
                     assert outer[0]<=exact[0]<=exact[1]<=outer[1]
                 rows.append(row)
     return dict(status='retrospective_LOCO_common_mask_stress_not_cross_study',checks=test(),source_sha256=hashlib.sha256(rna.read_bytes()).hexdigest(),manifest_sha256=hashlib.sha256(manifest.read_bytes()).hexdigest(),folds=folds,rows=rows)
@@ -47,4 +49,4 @@ if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('rna',type=Path);p.add_argument('manifest',type=Path);p.add_argument('out',type=Path);a=p.parse_args();r=run(a.rna,a.manifest)
     with a.out.open('x') as f: json.dump(r,f,indent=2,allow_nan=False)
     for k in (0,7,10,20):
-        a=[r for r in r['rows'] if r['k']==k];b=[r for r in a if r['feasible']];print(k,len(a),len(b),'raw accept/wrong/dtp',sum(r['raw_accepted'] for r in a),sum(r['raw_wrong'] for r in a),sum(r['raw_dtp_correct'] for r in a),'shift accept/wrong/dtp',sum(r['accepted'] for r in b),sum(r['wrong'] for r in b),sum(r['dtp_correct'] for r in b),'tight',sum(r['exact']!=r['outer'] for r in b),'mean bounds',np.mean([r['exact'] for r in b],0),np.mean([r['outer'] for r in b],0))
+        a=[r for r in r['rows'] if r['k']==k];b=[r for r in a if r['cutoff_status']=='exact'];print(k,len(a),len(b),'raw accept/wrong/dtp',sum(r['raw_accepted'] for r in a),sum(r['raw_wrong'] for r in a),sum(r['raw_dtp_correct'] for r in a),'shift accept/wrong/dtp',sum(r['accepted'] for r in b),sum(r['wrong'] for r in b),sum(r['dtp_correct'] for r in b),'tight',sum(r['exact']!=r['outer'] for r in b),'mean bounds',np.mean([r['exact'] for r in b],0),np.mean([r['outer'] for r in b],0))

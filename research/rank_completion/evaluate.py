@@ -17,13 +17,8 @@ def verify():
         assert np.allclose(bounds(w,x),[min(vals),max(vals)])
     return 120
 
-def fit(X,y,g):
-    r=rankdata(X,axis=1)/X.shape[1]; usable=np.flatnonzero(r.var(0)>1e-12); f=f_classif(r[:,usable],y==2)[0];good=np.isfinite(f)&(f>=0)
-    ef=np.array([r[(g==l)&(y==2)][:,usable].mean(0)-r[(g==l)&(y==c)][:,usable].mean(0) for l in sorted(set(g)) for c in (0,1)])
-    st=np.maximum(ef.min(0),(-ef).min(0)); score=np.where((st>0)&good,st*np.log1p(np.maximum(f,0)),-np.inf); ix=np.lexsort((usable,-score))[:100]; assert np.isfinite(score[ix]).all(); panel=usable[ix]
-    ranks=rankdata(X[:,panel],axis=1)/100; sc=StandardScaler().fit(ranks);z=sc.transform(ranks);means=[z[y==c].mean(0) for c in (0,1,2)];V=np.stack([means[2]-means[0],means[2]-means[1]],1);U,s,_=np.linalg.svd(V,full_matrices=False);B=U[:,s>max(s[0]*1e-9,1e-12)]
-    D=np.vstack([a-a.mean(0) for a in [np.stack([z[(g==l)&(y==c)].mean(0) for l in sorted(set(g))]) for c in (0,1,2)]])/3;D=D-(D@B)@B.T;ev,Q=np.linalg.eigh(D.T@D);P=(Q*(1/np.sqrt(1+np.maximum(ev,0))))@Q.T;P=(P+P.T)/2
-    lr=LogisticRegression(C=.01,solver='liblinear',class_weight='balanced',max_iter=3000,random_state=42).fit(z@P,y==2); w=(P@lr.coef_[0])/sc.scale_;b=float(lr.intercept_[0]-w@sc.mean_);assert np.allclose(ranks@w+b,lr.decision_function(z@P));return panel,w,b,ranks.mean(0)
+# The fitting recipe is canonical in the installable package.
+from rankcert.models import fit_protected_rank as fit
 
 def run(path):
     d=pd.read_csv(path,sep='\t'); assert d.shape==(19712,61) and d.gene.is_unique and np.isfinite(d.iloc[:,1:].to_numpy()).all(); g=[];y=[];cols=[]

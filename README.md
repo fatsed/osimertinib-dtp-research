@@ -26,7 +26,7 @@ Earlier Control/DTP and three-class endpoints are distinct from the principal DT
 
 ## Repository map
 
-The installable numerical core is in [src/rankcert/](src/rankcert/). Original module paths are compatibility entry points. Install with `python -m pip install -e .`. The public `rankcert.certify_cohort` workflow reports exact, outer-only or infeasible status; outer-only bounds need not be sharp.
+The installable numerical core is in [src/rankcert/](src/rankcert/). Original module paths are compatibility entry points. Install with `python -m pip install -e .` (numerical core) or `python -m pip install -e ".[models]"` (model recipes). The public `rankcert.certify_cohort` workflow reports exact, outer-only or infeasible status; outer-only bounds need not be sharp.
 
 | Path | Purpose |
 |---|---|
@@ -60,6 +60,7 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 python research/rank_completion/test_audit.py
 python research/shared_shift/test_unequal.py
+python -m unittest discover -s tests -p test_rankcert_core.py -v
 ```
 
 These checks are computational tests, not biological validation. See [release verification notes](docs/REPRODUCIBILITY.md) for provenance, input requirements and the distinction between archived and newly reproduced outputs.
