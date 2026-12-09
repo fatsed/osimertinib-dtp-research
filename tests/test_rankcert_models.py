@@ -12,6 +12,8 @@ class ModelContractTests(unittest.TestCase):
         self.y = np.tile(np.repeat([0, 1, 2], 3), 3)
         self.states = np.array(["Control", "Acute", "DTP"])[self.y]
         self.X = rng.normal(0, .1, (27, 120))
+        self.X[self.y != 2, :60] -= 4
+        self.X[self.y != 2, 60:] += 4
         self.X[self.y == 2, :60] += 4
         self.X[self.y == 2, 60:] -= 4
 
