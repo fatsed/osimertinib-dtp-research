@@ -1,0 +1,33 @@
+{
+  "status": "algorithmic_checks_only_not_biological_validation",
+  "dp_comparisons": 1230,
+  "exhaustive_rank_cases": 80,
+  "exhaustive_metric_cases": 250,
+  "max_abs_error": 1.2789769243681803e-13,
+  "timings": {
+    "6": {
+      "cases": 500,
+      "dp_seconds": 0.02562859900001513,
+      "hull_seconds": 0.02701345000002675,
+      "max_abs_error": 8.881784197001252e-16
+    },
+    "25": {
+      "cases": 400,
+      "dp_seconds": 0.05756128300004093,
+      "hull_seconds": 0.027351807999934863,
+      "max_abs_error": 5.329070518200751e-15
+    },
+    "100": {
+      "cases": 300,
+      "dp_seconds": 0.26489873399998487,
+      "hull_seconds": 0.031431742999984635,
+      "max_abs_error": 2.842170943040401e-14
+    },
+    "500": {
+      "cases": 30,
+      "dp_seconds": 0.5052553200000602,
+      "hull_seconds": 0.009853386000031605,
+      "max_abs_error": 1.2789769243681803e-13
+    }
+  }
+}

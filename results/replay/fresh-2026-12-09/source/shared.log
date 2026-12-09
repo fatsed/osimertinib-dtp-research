@@ -1,0 +1,4 @@
+0 4 4 raw accept/wrong/dtp 28 3 12 shift accept/wrong/dtp 23 1 6 tight 0 mean bounds [0.75       0.95833333] [0.75       0.95833333]
+7 200 200 raw accept/wrong/dtp 546 1 502 shift accept/wrong/dtp 30 0 0 tight 122 mean bounds [0.214375 1.      ] [0.01875 1.     ]
+10 200 200 raw accept/wrong/dtp 377 0 373 shift accept/wrong/dtp 5 0 0 tight 64 mean bounds [0.06229167 1.        ] [0.003125 1.      ]
+20 200 200 raw accept/wrong/dtp 43 0 43 shift accept/wrong/dtp 0 0 0 tight 0 mean bounds [0. 1.] [0. 1.]

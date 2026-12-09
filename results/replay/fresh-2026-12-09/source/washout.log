@@ -1,0 +1,162 @@
+[
+  {
+    "method": "base_ols",
+    "pooled_ba": 0.6875,
+    "macro_line_auc": 0.9722222222222222,
+    "dtp_correct": 7,
+    "folds": [
+      {
+        "line": "H1975",
+        "ba": 0.5833333333333334,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      },
+      {
+        "line": "HCC2935",
+        "ba": 1.0,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      },
+      {
+        "line": "HCC827",
+        "ba": 0.6666666666666666,
+        "auc": 1.0,
+        "dtp_recall": 0.3333333333333333
+      },
+      {
+        "line": "PC9",
+        "ba": 0.5,
+        "auc": 0.888888888888889,
+        "dtp_recall": 0.0
+      }
+    ]
+  },
+  {
+    "method": "dual_plain",
+    "pooled_ba": 0.8958333333333333,
+    "macro_line_auc": 1.0,
+    "dtp_correct": 12,
+    "folds": [
+      {
+        "line": "H1975",
+        "ba": 0.75,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      },
+      {
+        "line": "HCC2935",
+        "ba": 1.0,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      },
+      {
+        "line": "HCC827",
+        "ba": 0.8333333333333333,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      },
+      {
+        "line": "PC9",
+        "ba": 1.0,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      }
+    ]
+  },
+  {
+    "method": "protected",
+    "pooled_ba": 0.9375,
+    "macro_line_auc": 1.0,
+    "dtp_correct": 12,
+    "folds": [
+      {
+        "line": "H1975",
+        "ba": 0.9166666666666667,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      },
+      {
+        "line": "HCC2935",
+        "ba": 1.0,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      },
+      {
+        "line": "HCC827",
+        "ba": 0.8333333333333333,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      },
+      {
+        "line": "PC9",
+        "ba": 1.0,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      }
+    ]
+  },
+  {
+    "method": "washout_protected",
+    "pooled_ba": 0.9375,
+    "macro_line_auc": 1.0,
+    "dtp_correct": 12,
+    "folds": [
+      {
+        "line": "H1975",
+        "ba": 0.9166666666666667,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      },
+      {
+        "line": "HCC2935",
+        "ba": 1.0,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      },
+      {
+        "line": "HCC827",
+        "ba": 0.8333333333333333,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      },
+      {
+        "line": "PC9",
+        "ba": 1.0,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      }
+    ]
+  },
+  {
+    "method": "sham_protected",
+    "pooled_ba": 0.9375,
+    "macro_line_auc": 1.0,
+    "dtp_correct": 12,
+    "folds": [
+      {
+        "line": "H1975",
+        "ba": 0.9166666666666667,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      },
+      {
+        "line": "HCC2935",
+        "ba": 1.0,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      },
+      {
+        "line": "HCC827",
+        "ba": 0.8333333333333333,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      },
+      {
+        "line": "PC9",
+        "ba": 1.0,
+        "auc": 1.0,
+        "dtp_recall": 1.0
+      }
+    ]
+  }
+]

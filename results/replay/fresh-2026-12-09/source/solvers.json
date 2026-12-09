@@ -1,0 +1,5012 @@
+{
+  "synthetic_cases": 800,
+  "synthetic_max_abs_error": 3.410605131648481e-13,
+  "real_cases": 2880,
+  "real_max_abs_error": {
+    "dp": 3.552713678800501e-15,
+    "hull": 0.0,
+    "chain": 3.552713678800501e-15
+  },
+  "timings": {
+    "dp": [
+      5.635871001000055,
+      5.490757071999951,
+      5.481792599000073
+    ],
+    "hull": [
+      0.3785660870000811,
+      0.37473714899999777,
+      0.3751342749999367
+    ],
+    "chain": [
+      0.548440160000041,
+      0.5482225400000971,
+      0.5496528429999898
+    ],
+    "box": [
+      0.267463343999907,
+      0.26461145899997973,
+      0.26712021900004856
+    ]
+  },
+  "summary": [
+    {
+      "k": 7,
+      "method": "dp",
+      "n": 720,
+      "accepted": 225,
+      "wrong": 0,
+      "dtp_correct": 196,
+      "mean_width": 1.3237653016010769
+    },
+    {
+      "k": 7,
+      "method": "hull",
+      "n": 720,
+      "accepted": 225,
+      "wrong": 0,
+      "dtp_correct": 196,
+      "mean_width": 1.3237653016010769
+    },
+    {
+      "k": 7,
+      "method": "chain",
+      "n": 720,
+      "accepted": 225,
+      "wrong": 0,
+      "dtp_correct": 196,
+      "mean_width": 1.3237653016010769
+    },
+    {
+      "k": 7,
+      "method": "box",
+      "n": 720,
+      "accepted": 161,
+      "wrong": 0,
+      "dtp_correct": 161,
+      "mean_width": 1.7198459646910287
+    },
+    {
+      "k": 10,
+      "method": "dp",
+      "n": 720,
+      "accepted": 151,
+      "wrong": 0,
+      "dtp_correct": 148,
+      "mean_width": 1.8838855227385767
+    },
+    {
+      "k": 10,
+      "method": "hull",
+      "n": 720,
+      "accepted": 151,
+      "wrong": 0,
+      "dtp_correct": 148,
+      "mean_width": 1.8838855227385767
+    },
+    {
+      "k": 10,
+      "method": "chain",
+      "n": 720,
+      "accepted": 151,
+      "wrong": 0,
+      "dtp_correct": 148,
+      "mean_width": 1.8838855227385767
+    },
+    {
+      "k": 10,
+      "method": "box",
+      "n": 720,
+      "accepted": 89,
+      "wrong": 0,
+      "dtp_correct": 89,
+      "mean_width": 2.426540740479335
+    },
+    {
+      "k": 20,
+      "method": "dp",
+      "n": 720,
+      "accepted": 13,
+      "wrong": 0,
+      "dtp_correct": 13,
+      "mean_width": 3.6315479476595
+    },
+    {
+      "k": 20,
+      "method": "hull",
+      "n": 720,
+      "accepted": 13,
+      "wrong": 0,
+      "dtp_correct": 13,
+      "mean_width": 3.6315479476595
+    },
+    {
+      "k": 20,
+      "method": "chain",
+      "n": 720,
+      "accepted": 13,
+      "wrong": 0,
+      "dtp_correct": 13,
+      "mean_width": 3.6315479476595
+    },
+    {
+      "k": 20,
+      "method": "box",
+      "n": 720,
+      "accepted": 0,
+      "wrong": 0,
+      "dtp_correct": 0,
+      "mean_width": 4.596556463071987
+    },
+    {
+      "k": 30,
+      "method": "dp",
+      "n": 720,
+      "accepted": 0,
+      "wrong": 0,
+      "dtp_correct": 0,
+      "mean_width": 5.277580218319566
+    },
+    {
+      "k": 30,
+      "method": "hull",
+      "n": 720,
+      "accepted": 0,
+      "wrong": 0,
+      "dtp_correct": 0,
+      "mean_width": 5.277580218319566
+    },
+    {
+      "k": 30,
+      "method": "chain",
+      "n": 720,
+      "accepted": 0,
+      "wrong": 0,
+      "dtp_correct": 0,
+      "mean_width": 5.277580218319566
+    },
+    {
+      "k": 30,
+      "method": "box",
+      "n": 720,
+      "accepted": 0,
+      "wrong": 0,
+      "dtp_correct": 0,
+      "mean_width": 6.527093521697195
+    }
+  ],
+  "reference_checks": [
+    {
+      "line": "H1975",
+      "k": 0,
+      "rep": 0,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.0,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 0,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02041959539344261,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 1,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 2,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01741046502606462,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 3,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 4,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01757238917371942,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 5,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01886404455548851,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 6,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.017002806834008736,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 7,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.016559668766814157,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 8,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01598717621940392,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 9,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.0176896346006048,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 10,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.022137323125603136,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 11,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 12,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.019324614291964057,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 13,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01741046502606462,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 14,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.017233192982729767,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 15,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.023656278697368017,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 16,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 17,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.018810210870847006,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 18,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01790589897429666,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 19,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.012589837710411333,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 20,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01886404455548851,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 21,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.022973408309823168,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 22,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.013462242370620561,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 23,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 24,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.027341319924323336,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 25,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 26,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.026439091927122682,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 27,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.015624417043733862,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 28,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.026439091927122682,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 29,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 30,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.0168814215019667,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 31,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 32,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.023036814739875632,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 33,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.014426000646500523,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 34,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 35,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.021040818259550464,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 36,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.028589384536788325,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 37,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.015846781774240898,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 38,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 39,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 40,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.013105890862500087,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 41,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.022828797609422517,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 42,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.018670889534464802,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 43,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.007829986156353757,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 44,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.018670889534464802,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 45,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.010641940689374262,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 46,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.024874006482121812,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 47,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.018944246277068196,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 48,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.010746329300217364,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 7,
+      "rep": 49,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.012520648942509132,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 0,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.024874006482121812,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 1,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01476704975388761,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 2,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.014593353438437633,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 3,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.024874006482121812,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 4,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01741046502606462,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 5,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.024874006482121812,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 6,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.020371042018732795,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 7,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02099955755606195,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 8,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.015392655481525474,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 9,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.018944246277068196,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 10,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.028407739238783657,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 11,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.014448345355180785,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 12,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.018944246277068196,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 13,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 14,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.013970323629994152,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 15,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.014371699970424917,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 16,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.026439091927122682,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 17,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.011925813852690138,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 18,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.024348905228794113,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 19,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01558696445871124,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 20,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.026439091927122682,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 21,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.024874006482121812,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 22,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.020421354302058076,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 23,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02730968135943593,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 24,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01359988600535159,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 25,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.015859017461621994,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 26,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.015846781774240898,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 27,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01359988600535159,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 28,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.022137323125603136,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 29,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.017397185985350738,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 30,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.015003647935409424,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 31,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.014605489571937863,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 32,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 33,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.014008919337954435,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 34,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.014752639767097474,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 35,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.016905164891605692,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 36,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02041959539344261,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 37,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.014448345355180785,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 38,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.018129802827288037,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 39,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.016905164891605692,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 40,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 41,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.015624417043733862,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 42,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.018670889534464802,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 43,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.026439091927122682,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 44,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.027341319924323336,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 45,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01537210372458986,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 46,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.019324614291964057,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 47,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.024874006482121812,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 48,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.017622270791501124,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 10,
+      "rep": 49,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.028589384536788325,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 0,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.021785468230477285,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 1,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.022137323125603136,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 2,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.0176896346006048,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 3,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.023036814739875632,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 4,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02041959539344261,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 5,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.015120096151386254,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 6,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.022137323125603136,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 7,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.027341319924323336,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 8,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.021166004272984894,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 9,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.016418310587611697,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 10,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.026439091927122682,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 11,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.019324614291964057,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 12,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.021166004272984894,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 13,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02041959539344261,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 14,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01562862464828032,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 15,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.019510857917930502,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 16,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.016905164891605692,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 17,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.023036814739875632,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 18,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02317594171996441,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 19,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.016563573128470784,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 20,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02907941178618224,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 21,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.020707586410119706,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 22,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.015930368909377293,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 23,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.021753829665589884,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 24,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.012140485381353363,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 25,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.020361484167220993,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 26,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01537210372458986,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 27,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.023491921527448785,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 28,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.013117660075738216,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 29,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.014849123918590456,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 30,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01928651622338836,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 31,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.0228724575699564,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 32,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.022583543239363832,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 33,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02317594171996441,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 34,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.017136950916834145,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 35,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.022137323125603136,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 36,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.023945193027960582,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 37,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.02939539159366662,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 38,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.022583543239363832,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 39,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.014500632193893866,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 40,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.021064885200971696,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 41,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01900361192237907,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 42,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01750661740965233,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 43,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.021064885200971696,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 44,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.020421354302058076,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 45,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.024874006482121812,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 46,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.019811617476716066,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 47,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.01900361192237907,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 48,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.015071344165804296,
+      "passes": true
+    },
+    {
+      "line": "H1975",
+      "k": 20,
+      "rep": 49,
+      "envelope_width": 0.6788456574762811,
+      "max_gap_bound": 0.017622270791501124,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 0,
+      "rep": 0,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.0,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 0,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.019737934059984516,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 1,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020963638981770352,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 2,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.028780355841220465,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 3,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.028780355841220465,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 4,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020963638981770352,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 5,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.019737934059984516,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 6,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.019444799800812276,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 7,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.016840063742679184,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 8,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01913659227435354,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 9,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.016006794518848386,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 10,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.016545423321281994,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 11,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020963638981770352,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 12,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.03412497210160519,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 13,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.016545423321281994,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 14,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.017307856950122533,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 15,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.05797590572110772,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 16,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020975830518830327,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 17,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.03412497210160519,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 18,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.03412497210160519,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 19,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.0166455926790942,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 20,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01893290824747373,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 21,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.016787896246278397,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 22,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.019737934059984516,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 23,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02275278580776802,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 24,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01893290824747373,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 25,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.017731890895255967,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 26,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.017731890895255967,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 27,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.03412497210160519,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 28,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020294339783094167,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 29,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.03412497210160519,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 30,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.015577013557548307,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 31,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.017137541127670568,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 32,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01616232263725093,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 33,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.017883390531758483,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 34,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.017615253420390574,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 35,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01913659227435354,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 36,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.016787896246278397,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 37,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.017883390531758483,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 38,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.03412497210160519,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 39,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018096709961248375,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 40,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.05797590572110772,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 41,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.016110020365094527,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 42,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020963638981770352,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 43,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.039863087533737795,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 44,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.017883390531758483,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 45,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.028780355841220465,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 46,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.016787453292079767,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 47,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01893290824747373,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 48,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.03412497210160519,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 7,
+      "rep": 49,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.03412497210160519,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 0,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.0465445053157379,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 1,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02275278580776802,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 2,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.017883390531758483,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 3,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01893290824747373,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 4,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01935517638048,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 5,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01935517638048,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 6,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.05797590572110772,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 7,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.016260842285954737,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 8,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.017731890895255967,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 9,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02275278580776802,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 10,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02275278580776802,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 11,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.05797590572110772,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 12,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01973488617571952,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 13,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01893290824747373,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 14,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018096709961248375,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 15,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01913659227435354,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 16,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018673985251415007,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 17,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.022959155996344825,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 18,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02275278580776802,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 19,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020294339783094167,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 20,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.028780355841220465,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 21,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.016285908599327003,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 22,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01722852647159234,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 23,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.016642135317686785,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 24,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018673985251415007,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 25,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.0202247463227513,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 26,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02275278580776802,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 27,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.017883390531758483,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 28,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020294339783094167,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 29,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018042489125737946,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 30,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01690319066896541,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 31,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.05797590572110772,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 32,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01893290824747373,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 33,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.019737934059984516,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 34,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.017566989955420147,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 35,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02302521945567823,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 36,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01973488617571952,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 37,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.03412497210160519,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 38,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020294339783094167,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 39,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.04539871558118074,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 40,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.03412497210160519,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 41,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018673985251415007,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 42,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01913659227435354,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 43,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018112818187369935,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 44,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.022959155996344825,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 45,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018112818187369935,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 46,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018112818187369935,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 47,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01722852647159234,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 48,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.019444799800812276,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 10,
+      "rep": 49,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020281943022165724,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 0,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01913659227435354,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 1,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02464784290582245,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 2,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020963638981770352,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 3,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.05797590572110772,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 4,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.027285897393810807,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 5,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.019737934059984516,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 6,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.0202247463227513,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 7,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.019737934059984516,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 8,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020281943022165724,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 9,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02367694278585395,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 10,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.016979536149608572,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 11,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.022959155996344825,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 12,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018673985251415007,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 13,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020975830518830327,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 14,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.05797590572110772,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 15,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018112818187369935,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 16,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02367694278585395,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 17,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.023502053171265292,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 18,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01935517638048,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 19,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.028431687128367966,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 20,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01768741427014397,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 21,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020294339783094167,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 22,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02464784290582245,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 23,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.05797590572110772,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 24,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.042121408732666746,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 25,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.019737934059984516,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 26,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02302521945567823,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 27,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.05797590572110772,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 28,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.042121408732666746,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 29,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01973488617571952,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 30,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018042489125737946,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 31,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.022959155996344825,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 32,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01935517638048,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 33,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.020294339783094167,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 34,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01935517638048,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 35,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02275278580776802,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 36,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.05797590572110772,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 37,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018112818187369935,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 38,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.05797590572110772,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 39,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.03412497210160519,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 40,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.019737934059984516,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 41,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02302521945567823,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 42,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.024008590545296814,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 43,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.01913659227435354,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 44,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.029212570833296897,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 45,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.019136153287608565,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 46,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018673985251415007,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 47,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.05797590572110772,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 48,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.02302521945567823,
+      "passes": true
+    },
+    {
+      "line": "HCC2935",
+      "k": 20,
+      "rep": 49,
+      "envelope_width": 0.829664809886296,
+      "max_gap_bound": 0.018112818187369935,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 0,
+      "rep": 0,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.0,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 0,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.023789789011438786,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 1,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.022740703605454025,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 2,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.055468595633342666,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 3,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.033913710525736905,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 4,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.027941498313672212,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 5,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03815430528198119,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 6,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.055468595633342666,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 7,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.027064206759811534,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 8,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.033913710525736905,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 9,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.037105380986330684,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 10,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03146195255124208,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 11,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.031279828278829,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 12,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.022503208412495153,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 13,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.026615927085492316,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 14,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.020939120668459807,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 15,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.05060592688505668,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 16,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.030161081124750883,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 17,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.023944636011839836,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 18,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.037105380986330684,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 19,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03646996492513835,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 20,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.04465827235562889,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 21,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.025902922229418576,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 22,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.01660544603617686,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 23,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.028150986298443342,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 24,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.027622419557914432,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 25,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.025956261680341357,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 26,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.031013990588367547,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 27,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.02424000784034273,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 28,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.020278043348499537,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 29,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.04146034005565535,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 30,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.020083454890476277,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 31,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.04060767056249628,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 32,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.0346854718875783,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 33,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.02708839306739202,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 34,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.02033761829582475,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 35,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03815430528198119,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 36,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.037105380986330684,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 37,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.018166796949356807,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 38,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.055468595633342666,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 39,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.020939120668459807,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 40,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.043274930212627336,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 41,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.050702058748554706,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 42,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.04701151076759839,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 43,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.032975224927658246,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 44,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.024154710899022658,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 45,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.02577487457793443,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 46,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.021165448852749336,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 47,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.031013990588367547,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 48,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03583132709405072,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 7,
+      "rep": 49,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.030161081124750883,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 0,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.02708839306739202,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 1,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.029473667849012567,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 2,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03815430528198119,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 3,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.029724658406490446,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 4,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.055468595633342666,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 5,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.020219189167542582,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 6,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.022269964464258437,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 7,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.030056783122005815,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 8,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03165496291863829,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 9,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.013492323945966368,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 10,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03583132709405072,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 11,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.034526455930386966,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 12,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.023616723309084837,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 13,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.027486887826802295,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 14,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.04060767056249628,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 15,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.02491606144008684,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 16,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03499034869054274,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 17,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.030813162848158427,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 18,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.01963542690325832,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 19,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.030813162848158427,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 20,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.04275667561284815,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 21,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.04060767056249628,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 22,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03555205469111341,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 23,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.037105380986330684,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 24,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.034890188520389775,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 25,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.027064206759811534,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 26,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03815430528198119,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 27,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03524146094112159,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 28,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.030161081124750883,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 29,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03269595252472092,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 30,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.034890188520389775,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 31,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.04060767056249628,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 32,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.037105380986330684,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 33,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.01931247126165848,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 34,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.021857344930313126,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 35,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.02321229687086193,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 36,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.025429162566131546,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 37,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.024970204195441742,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 38,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.045947604537505994,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 39,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.037698749311564105,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 40,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.023133603514885106,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 41,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.030652354231782586,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 42,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03646996492513835,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 43,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.031013990588367547,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 44,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.04275667561284815,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 45,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03646996492513835,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 46,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.031013990588367547,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 47,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03555205469111341,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 48,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.02652668706682136,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 10,
+      "rep": 49,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.02848154914058532,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 0,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.0329442951005154,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 1,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.025789259164649376,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 2,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.027064206759811534,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 3,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03140411523498015,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 4,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03109928007967562,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 5,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.025031393297758477,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 6,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.045653088266133394,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 7,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.029323802667827213,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 8,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.023451456071490108,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 9,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.05014035274798404,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 10,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.031013990588367547,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 11,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.024823707470480044,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 12,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.026398596888519258,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 13,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.02296876546676717,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 14,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.017615056839013467,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 15,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03911622692137511,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 16,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.023978680574731702,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 17,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.030219282931418723,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 18,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03646996492513835,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 19,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03180359702074088,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 20,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.05060592688505668,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 21,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03855452092080445,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 22,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.04537381586319607,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 23,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03620118748988461,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 24,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03830596432026647,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 25,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.031013990588367547,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 26,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03797802171450142,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 27,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.027371419994520953,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 28,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03815430528198119,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 29,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03907268050163329,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 30,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.027064206759811534,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 31,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.024710968347842036,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 32,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.02458589558343407,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 33,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.04598103087189845,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 34,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.01726324997297126,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 35,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.050702058748554706,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 36,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.028142497576618873,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 37,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03517070759418467,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 38,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.02522414756112927,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 39,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03192641581783148,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 40,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.028142497576618873,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 41,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.04465827235562889,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 42,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.023296708072532223,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 43,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.029473667849012567,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 44,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.045947604537505994,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 45,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03491351833535654,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 46,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.030642588858285604,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 47,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.02353811872530922,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 48,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03237976130993627,
+      "passes": true
+    },
+    {
+      "line": "HCC827",
+      "k": 20,
+      "rep": 49,
+      "envelope_width": 0.6993586848012809,
+      "max_gap_bound": 0.03146195255124208,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 0,
+      "rep": 0,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.0,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 0,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.043484566506155516,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 1,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03921741655778797,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 2,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.036056111205097705,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 3,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.07360184486291246,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 4,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03793341654083675,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 5,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.06960469451598195,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 6,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.036430746705069586,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 7,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04561463691814078,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 8,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03616092084238765,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 9,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03793341654083675,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 10,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.046372463907202975,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 11,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04561463691814078,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 12,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04570445341803131,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 13,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.033503407165278824,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 14,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.07930637121971058,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 15,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.043160206531836255,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 16,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.020584063850887725,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 17,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.05317875511698536,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 18,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.043484566506155516,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 19,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04302950399660765,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 20,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.032569908987485956,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 21,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.043781689307770134,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 22,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04353429280072603,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 23,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.032569908987485956,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 24,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.06937254325770809,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 25,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.033103182568490375,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 26,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.043781689307770134,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 27,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03464472914707973,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 28,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.039983500153972396,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 29,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03595223580990396,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 30,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.05856383945181954,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 31,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.041521788746407565,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 32,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04109233605178968,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 33,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04740710210695271,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 34,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04323022178242812,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 35,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.027870476358574443,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 36,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03955785349389414,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 37,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.06937254325770809,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 38,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04165462055246247,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 39,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.022985934697080976,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 40,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04344671816299234,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 41,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.038876143223498416,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 42,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.0411870373120046,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 43,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.040631997617612756,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 44,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04561463691814078,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 45,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.035687561441512174,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 46,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.0376314888348315,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 47,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.036056111205097705,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 48,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.043160206531836255,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 7,
+      "rep": 49,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03202936371808339,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 0,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03845847525865015,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 1,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.046372463907202975,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 2,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04761529787857739,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 3,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03876658315746581,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 4,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03958700683551727,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 5,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.05856383945181954,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 6,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.0343170096874021,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 7,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04776222729423088,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 8,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03859396041582763,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 9,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03443196459631012,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 10,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04235095760480512,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 11,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.06960469451598195,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 12,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.05856383945181954,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 13,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.07930637121971058,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 14,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.042471024541530615,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 15,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.043781689307770134,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 16,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04570445341803131,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 17,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04894945351178099,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 18,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.014842147664495384,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 19,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.033010038548041624,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 20,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04561463691814078,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 21,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04353429280072603,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 22,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.031310943422926105,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 23,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03968734473624266,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 24,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03949561771559026,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 25,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04761529787857739,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 26,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04561463691814078,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 27,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.0529466038587115,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 28,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.06936356250800695,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 29,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04467968123440255,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 30,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.039801714982914745,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 31,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.041677333614527606,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 32,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04761529787857739,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 33,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.06133031252161137,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 34,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.040631997617612756,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 35,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04761529787857739,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 36,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03716646749913904,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 37,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.043781689307770134,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 38,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04188657712349157,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 39,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03567901639846714,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 40,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03845070851585596,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 41,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04894945351178099,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 42,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04282314729335026,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 43,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03464472914707973,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 44,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.0411870373120046,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 45,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03768009945772894,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 46,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04570445341803131,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 47,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04740710210695271,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 48,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.0529466038587115,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 10,
+      "rep": 49,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04188657712349157,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 0,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04084990195265711,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 1,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.06936356250800695,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 2,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.040998970580813074,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 3,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.044960143902295295,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 4,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03852117832305967,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 5,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03387492163250777,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 6,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04761529787857739,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 7,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.0529466038587115,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 8,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04263142027269785,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 9,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04147066027460424,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 10,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.042471024541530615,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 11,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04254268462545752,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 12,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.043343683332992884,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 13,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.043733473483641996,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 14,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.046372463907202975,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 15,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.039032353649677144,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 16,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.0670348388784095,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 17,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04751226304857793,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 18,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.041677333614527606,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 19,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.06936356250800695,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 20,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.044960143902295295,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 21,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.06917183548735453,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 22,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04800335930220589,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 23,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.059670866553979456,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 24,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.07930637121971058,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 25,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.05856383945181954,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 26,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.05560532166839385,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 27,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.042471024541530615,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 28,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04739035346297721,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 29,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.028147018519204613,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 30,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04894945351178099,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 31,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.043455698912693484,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 32,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03491650112079852,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 33,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.05318773586668651,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 34,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04239028826472284,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 35,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.036313711906910934,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 36,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.05551645949628394,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 37,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.044955979346670304,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 38,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03163822210075349,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 39,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.040662447758435825,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 40,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.03833345678453346,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 41,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.040239773870406115,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 42,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.035057817591904065,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 43,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04751226304857793,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 44,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04591539060432148,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 45,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.05318773586668651,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 46,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.044960143902295295,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 47,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.046372463907202975,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 48,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.06960469451598195,
+      "passes": true
+    },
+    {
+      "line": "PC9",
+      "k": 20,
+      "rep": 49,
+      "envelope_width": 1.4188859817133588,
+      "max_gap_bound": 0.04186906063518002,
+      "passes": true
+    }
+  ]
+}

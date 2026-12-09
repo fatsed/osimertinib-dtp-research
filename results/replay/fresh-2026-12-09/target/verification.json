@@ -1,0 +1,13 @@
+{
+  "mode": "target",
+  "python": "3.13.5",
+  "commit": "7022d04cd268c02c82a1998efbdc861ae5652712",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0"
+  },
+  "status": "passed",
+  "detail": "archived target score extrema and shared-threshold diagnostics matched"
+}

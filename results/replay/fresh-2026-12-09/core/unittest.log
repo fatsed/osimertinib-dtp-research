@@ -1,0 +1,20 @@
+test_exhaustive_small_rank_completions (test_rankcert_core.NumericalCoreTests.test_exhaustive_small_rank_completions) ... ok
+test_gap_status_and_cohort (test_rankcert_core.NumericalCoreTests.test_gap_status_and_cohort) ... ok
+test_invalid_inputs_and_boundary (test_rankcert_core.NumericalCoreTests.test_invalid_inputs_and_boundary) ... ok
+test_shared_sweep_against_enumeration (test_rankcert_core.NumericalCoreTests.test_shared_sweep_against_enumeration) ... ok
+test_solvers_agree_and_box_contains (test_rankcert_core.NumericalCoreTests.test_solvers_agree_and_box_contains) ... ok
+test_unsigned_weights_and_ties (test_rankcert_core.NumericalCoreTests.test_unsigned_weights_and_ties) ... ok
+test_full_cli_predicts_four_models_times_two_samples (test_research_inference.Stage40IndependentTest.test_full_cli_predicts_four_models_times_two_samples) ... ok
+test_immutable_existing_output_not_overwritten (test_research_inference.Stage40IndependentTest.test_immutable_existing_output_not_overwritten) ... ok
+test_missing_eleven_genes_fails_closed (test_research_inference.Stage40IndependentTest.test_missing_eleven_genes_fails_closed) ... ok
+test_missing_ten_genes_allowed_and_means_are_used (test_research_inference.Stage40IndependentTest.test_missing_ten_genes_allowed_and_means_are_used) ... ok
+test_order_of_gene_rows_does_not_change_scores (test_research_inference.Stage40IndependentTest.test_order_of_gene_rows_does_not_change_scores) ... ok
+test_rejects_bad_expression_values (test_research_inference.Stage40IndependentTest.test_rejects_bad_expression_values) ... ok
+test_rejects_corrupted_package_shapes (test_research_inference.Stage40IndependentTest.test_rejects_corrupted_package_shapes) ... ok
+test_rejects_duplicate_gene_and_duplicate_sample (test_research_inference.Stage40IndependentTest.test_rejects_duplicate_gene_and_duplicate_sample) ... ok
+test_research_only_status_is_explicit (test_research_inference.Stage40IndependentTest.test_research_only_status_is_explicit) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 7.196s
+
+OK
