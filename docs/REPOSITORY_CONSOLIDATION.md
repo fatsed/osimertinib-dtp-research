@@ -21,9 +21,13 @@ Original contribution snapshot: 2648863b6f393c0be7b9c3b91b100a9c3d0d5681.
 
 No private files are copied into this public repository. Legacy repositories should be archived via GitHub settings after checking their dependencies; nothing is deleted. Historical scripts supporting manuscript Tables 5–8 must remain until their output and dependencies have been recovered. See [evidence map](MANUSCRIPT_EVIDENCE.md).
 
+## Research lineage and preservation
+
+See [research evolution](RESEARCH_EVOLUTION.md) for the scientific roles of earlier work and the consolidation policy. Archival is read-only preservation, not deletion. Do not merge private or unrelated histories into the public repository. The author-supplied historical archive has been recovered and inspected; see [recovery report](HISTORICAL_EVIDENCE_RECOVERY.md). Original bytes still require authorized durable storage.
+
 ## Open gates
 
-- Full fresh-clone replay in a documented environment, including source and target CLI.
-- Recover historical per-sample outputs and final figure-generation scripts.
+- Completed: unified core, Khan, source and target fresh-checkout replay (commit 7022d04cd268c02c82a1998efbdc861ae5652712); full historical pipeline still unverified.
+- Historical per-sample outputs recovered; preserve originals in authorized storage, verify remaining dependencies, and reconcile final figures. Diagnostic plotting is verified but is not final manuscript artwork.
 - Review license and dependencies before a formal release.
 - Scientific audit, independent novelty review, supervisor review and journal selection.

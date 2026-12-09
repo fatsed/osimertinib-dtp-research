@@ -8,6 +8,10 @@ Research code for conditional robustness of fixed affine rank-based transcriptom
 
 `main` is the intended single working branch for this manuscript. The historical research and release branches are retained for provenance, not parallel development. See [repository consolidation](docs/REPOSITORY_CONSOLIDATION.md) and [publication roadmap](docs/PUBLICATION_ROADMAP.md). This is a working research snapshot, not a publication-ready release.
 
+## Research journey
+
+The final codebase is the entry point to the full scientific development record. Earlier feasibility studies, predictive experiments, failed transfer attempts and stopped directions are retained as historical evidence, not competing active versions. See [research evolution and retention policy](docs/RESEARCH_EVOLUTION.md) for the links, scientific roles and boundaries between earlier work and the final certification framework.
+
 ## Core methods
 
 - Exact score extrema over admissible rank completions, preserving observed order and ties.
@@ -76,9 +80,9 @@ Earlier development code: [osimertinib-response-ml](https://github.com/fatsed/os
 
 ## Unified verification
 
-See [input provenance](data/input_manifest.json), [replay instructions](docs/REPRODUCIBILITY.md) and [latest verification evidence](docs/REPLAY_2026-12-09.md). The archived Khan benchmark was reproduced exactly by direct function execution. Selected source and external GEO results were subsequently reproduced using retrieved code and checksum-matched uploaded data; see [replay evidence index](results/replay/README.md). Fresh checkout of the unified modes is verified; missing historical outputs, legacy retention review and formal release review remain open.
+See [input provenance](data/input_manifest.json), [replay instructions](docs/REPRODUCIBILITY.md) and [latest verification evidence](docs/REPLAY_2026-12-09.md). The archived Khan benchmark was reproduced exactly by direct function execution. Selected source and external GEO results were subsequently reproduced using retrieved code and checksum-matched uploaded data; see [replay evidence index](results/replay/README.md). Fresh checkout of the unified modes is verified. Historical outputs for Tables 5–8 have been recovered from the author's local archive, with selected checks recorded; durable authorized retention, full dependency review and formal release review remain open.
 
-The [manuscript evidence map](docs/MANUSCRIPT_EVIDENCE.md) distinguishes tracked results, recovered benchmark evidence and missing historical outputs.
+The [manuscript evidence map](docs/MANUSCRIPT_EVIDENCE.md) distinguishes tracked results, recovered historical evidence and remaining verification gaps.
 
 ## Fresh-checkout evidence (2026-12-09)
 
