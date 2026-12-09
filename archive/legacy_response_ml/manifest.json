@@ -2,7 +2,7 @@
   "source_repository": "fatsed/osimertinib-response-ml",
   "source_commit": "3130b2051639ada5bbed82596a42c4e592966eac",
   "archive_role": "selected public historical evidence; not active code, not a standalone replay",
-  "selection": "source-only feature universe correction, frozen Acute/DTP baseline, ranking and threshold diagnostics, cross-study stress test; not equivalent to current DTP-versus-rest; includes the original Stage-35 binary baseline package modules and packaging metadata.; retains the remaining historical model modules, Stage-32 runner, Stage-31 protocol, baseline and Stage-32/34 numerical reports, and selected tests.",
+  "selection": "source-only feature universe correction, frozen Acute/DTP baseline, ranking and threshold diagnostics, cross-study stress test; not equivalent to current DTP-versus-rest; includes the original Stage-35 binary baseline package modules and packaging metadata.; retains the remaining historical model modules, Stage-32 runner, Stage-31 protocol, baseline and Stage-32/34 numerical reports, and selected tests.; retains selected GEO provenance, locked-protocol generation, data-preparation and baseline scripts, reports and tests.",
   "license_status": "No explicit project license identified at inspected tip; author-directed preservation of already-public material, not a new general redistribution grant. Release licensing and third-party review remain open.",
   "files": [
     {
@@ -199,6 +199,91 @@
       "source_path": "tests/test_source_only_rebaseline.py",
       "git_blob_sha": "fcdcdd6ff587e5d48fc91366518b4f21b2af0c77",
       "destination": "archive/legacy_response_ml/tests/test_source_only_rebaseline.py"
+    },
+    {
+      "source_path": "configs/dataset_candidates.csv",
+      "git_blob_sha": "7067a0b43bcd3dd54c0d590104e5e3b466531d64",
+      "destination": "archive/legacy_response_ml/configs/dataset_candidates.csv"
+    },
+    {
+      "source_path": "docs/stage30_geo_provenance_review.md",
+      "git_blob_sha": "b981e504967a5cdd90ed65fd811c050174a455ca",
+      "destination": "archive/legacy_response_ml/docs/stage30_geo_provenance_review.md"
+    },
+    {
+      "source_path": "results/dcsl_stage29_provenance_scale_audit.json",
+      "git_blob_sha": "2e87e8bb7e3de3ff445b950912796d0002b2fb5a",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage29_provenance_scale_audit.json"
+    },
+    {
+      "source_path": "results/dcsl_stage30_geo_provenance.json",
+      "git_blob_sha": "4af21ce56c9500b0c2373a34389abbd62bd55ebd",
+      "destination": "archive/legacy_response_ml/results/dcsl_stage30_geo_provenance.json"
+    },
+    {
+      "source_path": "results/gse255958_compatibility.json",
+      "git_blob_sha": "bd9ffe56db3a00588ab06fdd8ad8a29b36f8edb9",
+      "destination": "archive/legacy_response_ml/results/gse255958_compatibility.json"
+    },
+    {
+      "source_path": "scripts/01_download_geo.py",
+      "git_blob_sha": "9bef42b09cf326de7773ba534ed139236abd9f03",
+      "destination": "archive/legacy_response_ml/scripts/01_download_geo.py"
+    },
+    {
+      "source_path": "scripts/02_audit_datasets.py",
+      "git_blob_sha": "0f6921d250823e982b637a7682845c9d3f583843",
+      "destination": "archive/legacy_response_ml/scripts/02_audit_datasets.py"
+    },
+    {
+      "source_path": "scripts/03_review_cohorts.py",
+      "git_blob_sha": "c7f34c6c30edc8fead195295fca0288ce5c09e48",
+      "destination": "archive/legacy_response_ml/scripts/03_review_cohorts.py"
+    },
+    {
+      "source_path": "scripts/04_validate_sample_mapping.py",
+      "git_blob_sha": "87f905874ddde82b9eaa089ea9fc19989cda2c39",
+      "destination": "archive/legacy_response_ml/scripts/04_validate_sample_mapping.py"
+    },
+    {
+      "source_path": "scripts/05_prepare_gse193258.py",
+      "git_blob_sha": "312c8af0068e899d8acd0f347b5cea564cf5faa8",
+      "destination": "archive/legacy_response_ml/scripts/05_prepare_gse193258.py"
+    },
+    {
+      "source_path": "scripts/08_harmonize_cross_study.py",
+      "git_blob_sha": "3bd2ed3f28cd69ea0b030fbdc840f810c831d5ba",
+      "destination": "archive/legacy_response_ml/scripts/08_harmonize_cross_study.py"
+    },
+    {
+      "source_path": "scripts/09_train_baselines.py",
+      "git_blob_sha": "656e8e749e8963c30ab5197f3af281f1049b8cc3",
+      "destination": "archive/legacy_response_ml/scripts/09_train_baselines.py"
+    },
+    {
+      "source_path": "scripts/29_provenance_scale_audit.py",
+      "git_blob_sha": "0365d19503b6874c5ba500c44ffdc3755efc8e2d",
+      "destination": "archive/legacy_response_ml/scripts/29_provenance_scale_audit.py"
+    },
+    {
+      "source_path": "scripts/30_geo_provenance_review.py",
+      "git_blob_sha": "75881f808a0aa66ea576ffc0fcbf68e7449661ba",
+      "destination": "archive/legacy_response_ml/scripts/30_geo_provenance_review.py"
+    },
+    {
+      "source_path": "scripts/31_lock_evaluation_protocol.py",
+      "git_blob_sha": "cdd9b3736b4265ac6ee2ccc011d906a66a71f7c5",
+      "destination": "archive/legacy_response_ml/scripts/31_lock_evaluation_protocol.py"
+    },
+    {
+      "source_path": "tests/test_geo_provenance_review.py",
+      "git_blob_sha": "1b258d75186148b82a85b28cab95f18e28026d62",
+      "destination": "archive/legacy_response_ml/tests/test_geo_provenance_review.py"
+    },
+    {
+      "source_path": "tests/test_provenance_scale_audit.py",
+      "git_blob_sha": "ce74178df0127b0ef2bde45afd2c97512200e207",
+      "destination": "archive/legacy_response_ml/tests/test_provenance_scale_audit.py"
     }
   ]
 }

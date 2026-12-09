@@ -1,0 +1,10 @@
+geo_accession,source_url,status,review_note
+GSE193258,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193258,candidate,Verify sample groups and expression scale
+GSE255958,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255958,candidate,Select and verify relevant osimertinib groups
+GSE254485,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE254485,candidate,Audit temporal groups and independent replicates
+GSE202859,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202859,candidate,Exclude unrelated perturbations or conditions
+GSE335846,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE335846,candidate,Audit cell-cycle labels and time points
+GSE282074,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE282074,candidate,Check cell-level versus sample-level independence
+GSE150949,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150949,candidate,Audit cell-level metadata and sample replication
+GSE243565,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243565,candidate,Stage 37 expression matrix already local; ASCL1 perturbation and expression-scale mismatch; metadata only
+GSE341996,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE341996,candidate,OmicsDI TPM file listed; sample groups and replicates not yet verified; metadata only
