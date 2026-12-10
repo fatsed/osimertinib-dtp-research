@@ -1,0 +1,181 @@
+{
+  "series": [
+    {
+      "accession": "GSE13159",
+      "profiles": 2096,
+      "platform": "GPL570",
+      "distinct_titles": 2096,
+      "characteristics": {
+        "leukemia class": {
+          "nonempty": 2096,
+          "conflicting": 0,
+          "distinct_single_values": 18,
+          "repeated_single_value_groups": 18,
+          "counts": {
+            "ALL with hyperdiploid karyotype": 40,
+            "ALL with t(12;21)": 58,
+            "ALL with t(1;19)": 36,
+            "AML complex aberrant karyotype": 48,
+            "AML with inv(16)/t(16;16)": 28,
+            "AML with normal karyotype + other abnormalities": 351,
+            "AML with t(11q23)/MLL": 38,
+            "AML with t(15;17)": 37,
+            "AML with t(8;21)": 40,
+            "CLL": 448,
+            "CML": 76,
+            "MDS": 206,
+            "Non-leukemia and healthy bone marrow": 74,
+            "Pro-B-ALL with t(11q23)/MLL": 70,
+            "T-ALL": 174,
+            "c-ALL/Pre-B-ALL with t(9;22)": 122,
+            "c-ALL/Pre-B-ALL without t(9;22)": 237,
+            "mature B-ALL with t(8;14)": 13
+          }
+        },
+        "sample type": {
+          "nonempty": 2096,
+          "conflicting": 0,
+          "distinct_single_values": 2,
+          "repeated_single_value_groups": 2,
+          "counts": {
+            "bone marrow": 1556,
+            "peripheral blood": 540
+          }
+        }
+      },
+      "candidate_identity_or_center_keys": [],
+      "candidate_identity_or_center_fields": [],
+      "sample_field_names": [
+        "!Sample_channel_count",
+        "!Sample_characteristics_ch1",
+        "!Sample_contact_address",
+        "!Sample_contact_city",
+        "!Sample_contact_country",
+        "!Sample_contact_email",
+        "!Sample_contact_institute",
+        "!Sample_contact_name",
+        "!Sample_contact_phone",
+        "!Sample_contact_state",
+        "!Sample_contact_zip/postal_code",
+        "!Sample_data_processing",
+        "!Sample_data_row_count",
+        "!Sample_extract_protocol_ch1",
+        "!Sample_geo_accession",
+        "!Sample_growth_protocol_ch1",
+        "!Sample_hyb_protocol",
+        "!Sample_label_ch1",
+        "!Sample_label_protocol_ch1",
+        "!Sample_last_update_date",
+        "!Sample_molecule_ch1",
+        "!Sample_organism_ch1",
+        "!Sample_platform_id",
+        "!Sample_relation",
+        "!Sample_scan_protocol",
+        "!Sample_source_name_ch1",
+        "!Sample_status",
+        "!Sample_submission_date",
+        "!Sample_supplementary_file",
+        "!Sample_taxid_ch1",
+        "!Sample_title",
+        "!Sample_treatment_protocol_ch1",
+        "!Sample_type"
+      ],
+      "eligibility": "pending_manual_provenance_review",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13159/matrix/GSE13159_series_matrix.txt.gz",
+      "decompressed_header_sha256": "765d2bd818f3bf661b60e03b8ed76466cf901efeabdc07b355075e71ff1bf630",
+      "decompressed_header_bytes": 4446874
+    },
+    {
+      "accession": "GSE13164",
+      "profiles": 1152,
+      "platform": "GPL7473",
+      "distinct_titles": 1152,
+      "characteristics": {
+        "leukemia class": {
+          "nonempty": 1152,
+          "conflicting": 0,
+          "distinct_single_values": 18,
+          "repeated_single_value_groups": 18,
+          "counts": {
+            "ALL with hyperdiploid karyotype": 35,
+            "ALL with t(12;21)": 64,
+            "ALL with t(1;19)": 10,
+            "AML complex aberrant karyotype": 24,
+            "AML with inv(16)/t(16;16)": 20,
+            "AML with normal karyotype + other abnormalities": 160,
+            "AML with t(11q23)/MLL": 17,
+            "AML with t(15;17)": 20,
+            "AML with t(8;21)": 16,
+            "CLL": 237,
+            "CML": 43,
+            "MDS": 121,
+            "Non-leukemia and healthy bone marrow": 58,
+            "Pro-B-ALL with t(11q23)/MLL": 23,
+            "T-ALL": 79,
+            "c-ALL/Pre-B-ALL with t(9;22)": 62,
+            "c-ALL/Pre-B-ALL without t(9;22)": 158,
+            "mature B-ALL with t(8;14)": 5
+          }
+        },
+        "sample type": {
+          "nonempty": 1152,
+          "conflicting": 0,
+          "distinct_single_values": 2,
+          "repeated_single_value_groups": 2,
+          "counts": {
+            "bone marrow": 893,
+            "peripheral blood": 259
+          }
+        }
+      },
+      "candidate_identity_or_center_keys": [],
+      "candidate_identity_or_center_fields": [],
+      "sample_field_names": [
+        "!Sample_channel_count",
+        "!Sample_characteristics_ch1",
+        "!Sample_contact_address",
+        "!Sample_contact_city",
+        "!Sample_contact_country",
+        "!Sample_contact_email",
+        "!Sample_contact_institute",
+        "!Sample_contact_name",
+        "!Sample_contact_phone",
+        "!Sample_contact_state",
+        "!Sample_contact_zip/postal_code",
+        "!Sample_data_processing",
+        "!Sample_data_row_count",
+        "!Sample_extract_protocol_ch1",
+        "!Sample_geo_accession",
+        "!Sample_growth_protocol_ch1",
+        "!Sample_hyb_protocol",
+        "!Sample_label_ch1",
+        "!Sample_label_protocol_ch1",
+        "!Sample_last_update_date",
+        "!Sample_molecule_ch1",
+        "!Sample_organism_ch1",
+        "!Sample_platform_id",
+        "!Sample_scan_protocol",
+        "!Sample_source_name_ch1",
+        "!Sample_status",
+        "!Sample_submission_date",
+        "!Sample_supplementary_file",
+        "!Sample_taxid_ch1",
+        "!Sample_title",
+        "!Sample_treatment_protocol_ch1",
+        "!Sample_type"
+      ],
+      "eligibility": "pending_manual_provenance_review",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13164/matrix/GSE13164_series_matrix.txt.gz",
+      "decompressed_header_sha256": "da5820afc8c0530a6ca2a1bab28a35d4596622c70b670071e7a75c6993d65fbd",
+      "decompressed_header_bytes": 2405929
+    }
+  ],
+  "cross_stage_gsm_overlap": 0,
+  "status": "metadata_inventory_only",
+  "limitations": [
+    "GSM disjointness does not establish patient independence",
+    "candidate fields require manual semantic verification",
+    "header digest is not a full expression file checksum",
+    "no expression evaluated; no split or model approved"
+  ]
+}
