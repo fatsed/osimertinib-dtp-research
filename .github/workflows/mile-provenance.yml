@@ -1,0 +1,26 @@
+name: MILE provenance and platform inventory
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'research/independent_benchmarks/mile_provenance.py'
+      - '.github/workflows/mile-provenance.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: python research/independent_benchmarks/mile_provenance.py --out local_runs/mile/provenance.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mile-provenance-${{ github.sha }}
+          path: local_runs/mile/
+          if-no-files-found: warn
