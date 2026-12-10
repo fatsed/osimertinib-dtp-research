@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-10",
+  "run": 48561678727,
+  "artifact_ids": {
+    "source": 16411808609,
+    "target": 16412943860,
+    "khan": 16412362921
+  },
+  "method": "Independent local CSV audit using exact Fraction endpoint comparisons and exhaustive threshold event oracle; no model training or rank solver invocation.",
+  "source": {
+    "zip_sha256": "9d1dbe9e9f95fa2aed8940a6eaeab965318f824b26d09e90c4d03a1b92e565c4",
+    "score_rows": 8316,
+    "cohort_rows": 604,
+    "exact_containment_checks": 8316,
+    "exact_ba_oracle_checks": 604,
+    "min_abs_endpoint": 0.0002741292437627966,
+    "exact_vs_float_shared_call_differences": 0,
+    "recomputed_cut_max_delta": 7.778028438334972e-16,
+    "recomputed_outer_cut_infeasible": 0,
+    "recomputed_outer_cut_ba_changes": 0,
+    "recomputed_outer_cut_decision_changes": 0,
+    "source_solver_counts": [
+      225,
+      151,
+      13,
+      0
+    ],
+    "source_solver_wrong": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "source_shared_fixed_cut_wrong": 4,
+    "full_data_flip": 0
+  },
+  "target": {
+    "zip_sha256": "db1081f97d10dad739ed2747c8473e6486ac5bbe704a01990a7a12eec28893c6",
+    "score_rows": 18,
+    "cohort_rows": 2,
+    "exact_containment_checks": 18,
+    "exact_ba_oracle_checks": 2,
+    "min_abs_endpoint": 0.05539447970544668,
+    "exact_vs_float_shared_call_differences": 0,
+    "recomputed_cut_max_delta": 3.018418848199644e-17,
+    "recomputed_outer_cut_infeasible": 0,
+    "recomputed_outer_cut_ba_changes": 0,
+    "recomputed_outer_cut_decision_changes": 0,
+    "fixed_cut_wrong": 3,
+    "full_data_flip": 0
+  },
+  "khan": {
+    "zip_sha256": "611485ecaca261fd44388765879e608fa7bd41a93b92077896b37dcae05f6504",
+    "score_rows": 9600,
+    "cohort_rows": 480,
+    "exact_containment_checks": 9600,
+    "exact_ba_oracle_checks": 480,
+    "min_abs_endpoint": 0.00012719609522556741,
+    "max_js_hull_error": 6.1012306318275476e-15,
+    "exact_vs_float_shared_call_differences": 0,
+    "accepted_by_k": [
+      2212,
+      2077,
+      1440,
+      256
+    ],
+    "wrong_by_k": [
+      16,
+      1,
+      0,
+      0
+    ],
+    "full_data_flip": 0,
+    "recomputed_envelope": "not available in artifact"
+  },
+  "limitations": [
+    "CSV audit is independent of rank solver but uses its reported endpoints; not independent verification of rank-extremum attainment.",
+    "Envelope sensitivity applies to the recomputed outer cutoff only; gap condition for recomputed envelope not independently rechecked from raw weights here.",
+    "ZIPs retained as Actions artifacts; SHA-256 identifies downloaded bytes, not a permanent retention guarantee.",
+    "No patient-level inference."
+  ]
+}
