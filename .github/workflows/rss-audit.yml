@@ -1,0 +1,47 @@
+name: RankCert isolated RSS audit
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'research/contribution_audit/rss_audit.py'
+      - '.github/workflows/rss-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rss:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PYTHONPATH: src
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: pip install -r requirements-replay.txt
+      - run: |
+          mkdir -p local_runs/rss
+          script=research/contribution_audit/rss_audit.py
+          python "$script" control > local_runs/rss/control.json
+          for p in 100 250 500 1000 2000 5000 10000; do
+            for rate in 10 30 55; do
+              for tied in 0 1; do
+                for method in hull chain dp box rational integer; do
+                  if [[ "$method" == dp && "$p" -gt 1000 ]] || [[ "$method" == box && "$p" -gt 2000 ]]; then continue; fi
+                  python "$script" worker --p "$p" --rate "$rate" --tied "$tied" --method "$method" >> local_runs/rss/cases.jsonl
+                done
+              done
+            done
+            echo "Completed isolated RSS p=$p"
+          done
+          python "$script" summary --rows local_runs/rss/cases.jsonl --control local_runs/rss/control.json --out local_runs/rss/summary.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rankcert-isolated-rss
+          path: local_runs/rss/
+          if-no-files-found: warn
