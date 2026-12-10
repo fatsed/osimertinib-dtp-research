@@ -1,0 +1,59 @@
+name: Real-data rational audit
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'research/contribution_audit/rational_replay.py'
+      - 'research/contribution_audit/khan_benchmark.mjs'
+      - 'src/rankcert/rational.py'
+      - '.github/workflows/rational-real-data.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [source, target, khan]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - uses: actions/setup-node@v4
+        if: matrix.mode == 'khan'
+        with:
+          node-version: '22.16.0'
+      - run: |
+          python -m pip install -r requirements-replay.txt
+          python -m pip install --no-deps -e .
+          python -m pip check
+          mkdir -p local_runs/inputs
+      - name: GEO input retrieval
+        if: matrix.mode != 'khan'
+        run: |
+          curl -fL --retry 3 -sS 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193258/suppl/GSE193258_RNAseq_log2TPM_abundance.tsv.gz' -o local_runs/inputs/source.gz
+          if [ "${{ matrix.mode }}" = target ]; then
+            curl -fL --retry 3 -sS 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE255nnn/GSE255958/suppl/GSE255958_RAW.tar' -o local_runs/inputs/target.tar
+          fi
+      - name: Khan checksum replay and export original model inputs
+        if: matrix.mode == 'khan'
+        run: |
+          for name in xtrain xtest ytrain ytest; do
+            curl -fL --retry 3 -sS "https://raw.githubusercontent.com/intro-stat-learning/ISLP/main/ISLP/data/Khan_${name}.csv" -o "local_runs/inputs/Khan_${name}.csv"
+          done
+          python tools/reproduce.py khan --khan-dir local_runs/inputs --out local_runs/khan-baseline
+          RANKCERT_AUDIT_EXPORT=local_runs/inputs/khan-cases.jsonl node research/contribution_audit/khan_benchmark.mjs local_runs/inputs/Khan_{xtrain,xtest,ytrain,ytest}.csv local_runs/inputs/khan-export-result.json
+          cmp local_runs/khan-baseline/khan.json local_runs/inputs/khan-export-result.json
+      - name: Rational comparison
+        run: |
+          python research/contribution_audit/rational_replay.py "${{ matrix.mode }}" --source local_runs/inputs/source.gz --target local_runs/inputs/target.tar --khan local_runs/inputs/khan-cases.jsonl --out local_runs/rational
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rational-${{ matrix.mode }}-${{ github.sha }}
+          path: local_runs/rational/
+          if-no-files-found: warn
