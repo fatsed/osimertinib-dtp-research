@@ -108,8 +108,8 @@ def stat(y,z,bx,clean,den):
 def run(a):
     models,roles,probes=load(a);m=next(m for m in models if m['model']==a.model)
     plan=json.loads(a.masks.read_text());require(plan['models_sha256']==MODEL_SHA,'mask model mismatch')
-    masks=[v for v in plan['rows'] if v['model']==a.model];require(len(masks)==480,'wrong mask count')
-    require(len({(v['family'],v['k'],v['rep']) for v in masks})==480,'duplicate scenario')
+    masks=[v for v in plan['rows'] if v['model']==a.model];expected=len(FAMILIES)*len(KS)*30;require(len(masks)==expected,'wrong mask count')
+    require(len({(v['family'],v['k'],v['rep']) for v in masks})==expected,'duplicate scenario')
     require(all(v['family'] in FAMILIES and v['k'] in KS and 0<=v['rep']<30 and len(set(v['mask']))==v['k'] and all(0<=j<100 for j in v['mask']) for v in masks),'invalid masks')
     rt=[r for r in roles if r['role'].startswith('target_')];data,qc=matrix(a.matrix,'target',set(probes),rt)
     require(qc['nonfinite']==0,'common clean panel unavailable')
