@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "inventory_date": "2026-12-10",
+  "scope": "Historical RankCert research run artifacts; provider-reported ZIP digests, not independently downloaded or rehashed in this inventory.",
+  "retention": "Temporary Actions storage only. Do not treat metadata as a permanent archive. Review rights and privately retain authorized bytes with independently verified SHA-256 before expiration.",
+  "runs": [
+    {
+      "run_id": 48556930518,
+      "url": "https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48556930518",
+      "artifacts": [
+        {
+          "id": 16410638638,
+          "name": "mile-metadata",
+          "size_in_bytes": 1511,
+          "expired": false,
+          "expires_at": "2027-03-10T13:29:58Z",
+          "digest": "sha256:5a72dbc7a5c379d041d37a080c2889f7a2351b3b057c967fdb7335364ae1675c"
+        }
+      ]
+    },
+    {
+      "run_id": 48562065385,
+      "url": "https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48562065385",
+      "artifacts": [
+        {
+          "id": 16412784783,
+          "name": "mile-provenance-53be9dd82f7fb18a20f00b509c823089938ff025",
+          "size_in_bytes": 1944,
+          "expired": false,
+          "expires_at": "2027-03-10T13:57:22Z",
+          "digest": "sha256:a36d56fa53c385d91a39d61a5cf7b99a1e34d982987e38f3fddd40c0d88dc7ca"
+        }
+      ]
+    },
+    {
+      "run_id": 48566375430,
+      "url": "https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48566375430",
+      "artifacts": [
+        {
+          "id": 16414384701,
+          "name": "mile-mapping-521432ad33a588d9b94d11aaddedec1494774808",
+          "size_in_bytes": 139790,
+          "expired": false,
+          "expires_at": "2027-03-10T14:19:29Z",
+          "digest": "sha256:cb694376bd8bc51864032c441ac1ead9492955add6a8b5199f37958ced0b1358"
+        }
+      ]
+    },
+    {
+      "run_id": 48567393191,
+      "url": "https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48567393191",
+      "artifacts": [
+        {
+          "id": 16415062768,
+          "name": "mile-affine-evaluation",
+          "size_in_bytes": 160335,
+          "expired": false,
+          "expires_at": "2027-03-10T14:24:30Z",
+          "digest": "sha256:e7ba790284c72fbf2a21137d244d00ed4cf0034505e62af30cb836ecb7b4b9fd"
+        },
+        {
+          "id": 16414683704,
+          "name": "mile-frozen-models",
+          "size_in_bytes": 9347,
+          "expired": false,
+          "expires_at": "2027-03-10T14:24:30Z",
+          "digest": "sha256:e20908fc3204bdf2731124be2573dd87775aabee99ccfd7121091e1bc6af9471"
+        }
+      ]
+    },
+    {
+      "run_id": 48561678727,
+      "url": "https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48561678727",
+      "artifacts": [
+        {
+          "id": 16412943860,
+          "name": "rational-target-df6461ec817dac4e73637bb40fe32019aafe8340",
+          "size_in_bytes": 3844,
+          "expired": false,
+          "expires_at": "2027-03-10T13:55:17Z",
+          "digest": "sha256:db1081f97d10dad739ed2747c8473e6486ac5bbe704a01990a7a12eec28893c6"
+        },
+        {
+          "id": 16412362921,
+          "name": "rational-khan-df6461ec817dac4e73637bb40fe32019aafe8340",
+          "size_in_bytes": 1099732,
+          "expired": false,
+          "expires_at": "2027-03-10T13:55:17Z",
+          "digest": "sha256:611485ecaca261fd44388765879e608fa7bd41a93b92077896b37dcae05f6504"
+        },
+        {
+          "id": 16411808609,
+          "name": "rational-source-df6461ec817dac4e73637bb40fe32019aafe8340",
+          "size_in_bytes": 967046,
+          "expired": false,
+          "expires_at": "2027-03-10T13:55:17Z",
+          "digest": "sha256:9d1dbe9e9f95fa2aed8940a6eaeab965318f824b26d09e90c4d03a1b92e565c4"
+        }
+      ]
+    },
+    {
+      "run_id": 48569091513,
+      "url": "https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48569091513",
+      "artifacts": [
+        {
+          "id": 16417710526,
+          "name": "mile-masks-nearest_centroid",
+          "size_in_bytes": 18331377,
+          "expired": false,
+          "expires_at": "2027-03-10T14:32:47Z",
+          "digest": "sha256:852f04e204163cad53ba07e5e2d53977bc39026115779f3f8cc4140685f86aaa"
+        },
+        {
+          "id": 16416970905,
+          "name": "mile-masks-logistic",
+          "size_in_bytes": 19471739,
+          "expired": false,
+          "expires_at": "2027-03-10T14:32:47Z",
+          "digest": "sha256:cf9adafbc009d4b0886cda3b392f59fb55defa1442681ff13f74fc0bbc3a0679"
+        },
+        {
+          "id": 16416134755,
+          "name": "mile-masks-linear_svm",
+          "size_in_bytes": 18949422,
+          "expired": false,
+          "expires_at": "2027-03-10T14:32:47Z",
+          "digest": "sha256:2609179d2d66a61b2cef835db829cb6529c0dc3fcb3d31888d9880577b818cb4"
+        },
+        {
+          "id": 16415623098,
+          "name": "mile-mask-plan",
+          "size_in_bytes": 36405,
+          "expired": false,
+          "expires_at": "2027-03-10T14:32:47Z",
+          "digest": "sha256:5e7a0818782f91e51ff30f345526d4ab61a63837654c3810f560c3fc535e631b"
+        }
+      ]
+    },
+    {
+      "run_id": 48575430866,
+      "url": "https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48575430866",
+      "artifacts": [
+        {
+          "id": 16420580653,
+          "name": "mile-disconnected",
+          "size_in_bytes": 3724,
+          "expired": false,
+          "expires_at": "2027-03-10T15:03:31Z",
+          "digest": "sha256:1f017003cbf4f9288e9f15d0a9dd8e715b9789f167f8d4ed26516a35b62675f2"
+        }
+      ]
+    },
+    {
+      "run_id": 48576504843,
+      "url": "https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48576504843",
+      "artifacts": [
+        {
+          "id": 16420671898,
+          "name": "mile-pathway-linear_svm",
+          "size_in_bytes": 2352359,
+          "expired": false,
+          "expires_at": "2027-03-10T15:08:34Z",
+          "digest": "sha256:36a4f9477d0f2dd15c73e2e0891a677ba42dfdcf33d4cd4923acd0ed2593183c"
+        },
+        {
+          "id": 16420650948,
+          "name": "mile-pathway-logistic",
+          "size_in_bytes": 2421245,
+          "expired": false,
+          "expires_at": "2027-03-10T15:08:34Z",
+          "digest": "sha256:76d47279ebbf33e072a9c76f0a83ac6cad4378b06de27d49a4c130f6b17c058d"
+        },
+        {
+          "id": 16418583695,
+          "name": "mile-pathway-plan",
+          "size_in_bytes": 10899,
+          "expired": false,
+          "expires_at": "2027-03-10T15:08:34Z",
+          "digest": "sha256:bd7e64272835311983d0b3b577aae8fdb069abb10971b658fb2e1fe8008653d7"
+        },
+        {
+          "id": 16418189050,
+          "name": "mile-pathway-nearest_centroid",
+          "size_in_bytes": 2293736,
+          "expired": false,
+          "expires_at": "2027-03-10T15:08:34Z",
+          "digest": "sha256:9927e0d386d0fed6466706584da2fad7cf4ecc434df00cd49e936b0d90d936fb"
+        },
+        {
+          "id": 16417854408,
+          "name": "mile-disconnected",
+          "size_in_bytes": 3758,
+          "expired": false,
+          "expires_at": "2027-03-10T15:08:34Z",
+          "digest": "sha256:42ddfa3a759cc76eb38bb4a15b8d3578c5753746741e5d4235d3ce443c4eff17"
+        }
+      ]
+    },
+    {
+      "run_id": 48572318175,
+      "url": "https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48572318175",
+      "artifacts": [
+        {
+          "id": 16417444458,
+          "name": "rankcert-scalability",
+          "size_in_bytes": 22518,
+          "expired": false,
+          "expires_at": "2027-03-10T14:48:30Z",
+          "digest": "sha256:177ef82b08155d8f3c21bd6283ec27a1842215f521936ce0795e83fb749b972d"
+        }
+      ]
+    },
+    {
+      "run_id": 48577717041,
+      "url": "https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48577717041",
+      "artifacts": [
+        {
+          "id": 16420911171,
+          "name": "rankcert-isolated-rss",
+          "size_in_bytes": 8139,
+          "expired": false,
+          "expires_at": "2027-03-10T15:14:15Z",
+          "digest": "sha256:54be4e1c7532d2bd0e05ad4fce7c6fd8c2c899a37fe59b97b38abeece9798c22"
+        }
+      ]
+    }
+  ]
+}
