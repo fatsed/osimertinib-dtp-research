@@ -44,4 +44,25 @@ The score is the bias plus the dot product of weights with average ranks divided
 
 The classifier uses the strict rule score > cutoff. `calls` additionally abstains near either boundary (default tolerance 1e-9): 1 means certified positive, -1 certified negative, 0 abstention. Hence a score equal to the cutoff counts as negative for BA but receives an abstention in the conservative decision output. This is deliberate; BA bounds and acceptance counts answer different questions.
 
-All numerical results are floating-point calculations rather than formal machine-verified arithmetic. Do not equate decision invariance with correctness, empirical bounds with sampling confidence intervals, or retrospective transfer with independent validation.
+The functions imported from `rankcert` above use floating-point calculations rather than formal machine-verified arithmetic. The opt-in rational module below uses a different numerical contract. Do not equate decision invariance with correctness, empirical bounds with sampling confidence intervals, or retrospective transfer with independent validation.
+
+## Opt-in rational API (integration review candidate)
+
+`rankcert.rational` is available alongside the unchanged legacy API. It does not replace top-level imports. Its score bounds and BA use exact Fraction arithmetic for represented inputs, not for measurement or model-fitting uncertainty.
+
+```python
+from fractions import Fraction
+from rankcert.rational import rank_bounds, half_gap_bound, certify_cohort
+
+assert rank_bounds([2, -1], [0, None]) == (Fraction(0), Fraction(3, 2))
+assert half_gap_bound([2, -1], [0, None]) == Fraction(3, 4)
+report = certify_cohort([2, -1], 0, [[0, 1]], [0, 0],
+                        [[0, 1], [1, 0]], [0, 1])
+assert report["status"] == "exact"
+assert report["decisions"] == [-1, 1]
+assert report["ba_bounds"] == (Fraction(1), Fraction(1))
+```
+
+Use Python integers, Fraction, or finite Python floats (interpreted as exact binary rationals); missing observations are None or Python float NaN. Convert NumPy values to supported Python scalars. For decimal intent use Fraction("0.1"). Both classes and nonempty references are required for cohort certification. Existing observed ties remain fixed, and missing observations may form new ties. Rational decisions use +1/-1/0 for positive/negative/abstain, respectively; a score equal to the cutoff is negative, with no floating tolerance. The top-level API's existing `decisions` coding and tolerance are not silently changed.
+
+The half-gap test is sufficient, not necessary. For `outer_only`, the returned BA enclosure is conservative, and a nonempty outer interval does not establish feasibility. The disconnected union and successor implementations in `research/rank_completion` and the scaled-integer benchmark implementation remain research code, not public API guarantees. See [numerical soundness](NUMERICAL_SOUNDNESS.md) and the [contribution audit](../research/rank_completion/FINAL_CONTRIBUTION_AUDIT_2026-12-10.md). Final release remains subject to fresh-checkout CI, archival and rights review.
