@@ -1,0 +1,29 @@
+name: MILE metadata eligibility gate
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'research/independent_benchmarks/mile_metadata.py'
+      - '.github/workflows/mile-metadata.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  metadata:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Parser self-test
+        run: python research/independent_benchmarks/mile_metadata.py --self-test
+      - name: Retrieve metadata headers only
+        run: python research/independent_benchmarks/mile_metadata.py --out local_runs/mile/metadata.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mile-metadata
+          path: local_runs/mile/
+          if-no-files-found: warn
