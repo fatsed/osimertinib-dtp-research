@@ -60,6 +60,9 @@ jobs:
       - name: Core regression
         if: matrix.mode == 'core'
         run: python tools/reproduce.py core --out local_runs/core
+      - name: Exact arithmetic regression
+        if: matrix.mode == 'core'
+        run: python -m unittest discover -s tests -p test_rational.py -v
       - name: Retrieve public Khan inputs
         if: matrix.mode == 'khan'
         run: |
