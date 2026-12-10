@@ -1,0 +1,121 @@
+name: MILE pathway and disconnected stress
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'research/independent_benchmarks/mile_pathway.py'
+      - 'research/independent_benchmarks/mile_disconnected.py'
+      - '.github/workflows/mile-pathway-disconnected.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pathway-plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 5ef5630c71fd980f708a4cb3182260ca9afdaa93
+          path: pinned-rational
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-mapping-521432ad33a588d9b94d11aaddedec1494774808
+          run-id: 48566375430
+          github-token: ${{ github.token }}
+          path: local_runs/mapping
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-frozen-models
+          run-id: 48567393191
+          github-token: ${{ github.token }}
+          path: local_runs/frozen
+      - run: |
+          pip install -r requirements-replay.txt
+          python research/independent_benchmarks/mile_pathway.py plan --mapping local_runs/mapping --models local_runs/frozen/models.json --out local_runs/pathway
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mile-pathway-plan
+          path: local_runs/pathway/
+  pathway:
+    needs: pathway-plan
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [logistic, linear_svm, nearest_centroid]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 5ef5630c71fd980f708a4cb3182260ca9afdaa93
+          path: pinned-rational
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-mapping-521432ad33a588d9b94d11aaddedec1494774808
+          run-id: 48566375430
+          github-token: ${{ github.token }}
+          path: local_runs/mapping
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-frozen-models
+          run-id: 48567393191
+          github-token: ${{ github.token }}
+          path: local_runs/frozen
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-pathway-plan
+          path: local_runs/pathway
+      - run: |
+          pip install -r requirements-replay.txt
+          curl -fLsS --retry 3 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13164/matrix/GSE13164_series_matrix.txt.gz -o local_runs/target.gz
+          python research/independent_benchmarks/mile_pathway.py run --mapping local_runs/mapping --models local_runs/frozen/models.json --matrix local_runs/target.gz --masks local_runs/pathway/masks.json --model ${{ matrix.model }} --rational pinned-rational/src/rankcert/rational.py --out local_runs/pathway-results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mile-pathway-${{ matrix.model }}
+          path: local_runs/pathway-results/
+  disconnected:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 5ef5630c71fd980f708a4cb3182260ca9afdaa93
+          path: pinned-rational
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-mapping-521432ad33a588d9b94d11aaddedec1494774808
+          run-id: 48566375430
+          github-token: ${{ github.token }}
+          path: local_runs/mapping
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-frozen-models
+          run-id: 48567393191
+          github-token: ${{ github.token }}
+          path: local_runs/frozen
+      - uses: actions/checkout@v4
+        with:
+          ref: 8a5ec526f5c8c63a4ec894c720b9ef8121c0791e
+          path: pinned-disconnected
+      - run: |
+          pip install -r requirements-replay.txt
+          curl -fLsS --retry 3 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13164/matrix/GSE13164_series_matrix.txt.gz -o local_runs/target.gz
+          python research/independent_benchmarks/mile_disconnected.py --mapping local_runs/mapping --models local_runs/frozen/models.json --matrix local_runs/target.gz --rational pinned-rational/src/rankcert/rational.py --disconnected pinned-disconnected/research/rank_completion --out local_runs/disconnected
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mile-disconnected
+          path: local_runs/disconnected/

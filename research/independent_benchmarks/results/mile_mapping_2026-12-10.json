@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-10",
+  "run_id": 48566375430,
+  "job_id": 149222157767,
+  "code_commit": "db84804726907be4fbdd3c4a34f898f41e2092c6",
+  "provenance": "Parsed JSON from successful job log; original CSV files and JSON retained in run artifact.",
+  "artifacts": [
+    {
+      "id": 16414384701,
+      "name": "mile-mapping-521432ad33a588d9b94d11aaddedec1494774808",
+      "size": 139790,
+      "expired": false
+    }
+  ],
+  "result": {
+    "status": "identifier_mapping_axes_only_no_expression_performance",
+    "source": {
+      "accession": "GSE13159",
+      "columns": 2096,
+      "rows": 54675,
+      "header_sha256": "765d2bd818f3bf661b60e03b8ed76466cf901efeabdc07b355075e71ff1bf630",
+      "matrix_body_sha256": "55198fd532e00ce1c81d3ce16f2757bf7a1ce197d04ac4cdcfc1322c9fa21604",
+      "bone_marrow_counts": {
+        "ALL": 710,
+        "AML": 501
+      },
+      "excluded": 885
+    },
+    "target": {
+      "accession": "GSE13164",
+      "columns": 1152,
+      "rows": 1480,
+      "header_sha256": "da5820afc8c0530a6ca2a1bab28a35d4596622c70b670071e7a75c6993d65fbd",
+      "matrix_body_sha256": "d9ded94cf9ce1e930ffea9030dcd9622afe822d648722cad97b4a080a889faf0",
+      "bone_marrow_counts": {
+        "ALL": 430,
+        "AML": 244
+      },
+      "excluded": 478
+    },
+    "annotation": {
+      "source": {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/soft/GPL570_family.soft.gz",
+        "columns": [
+          "ID",
+          "GB_ACC",
+          "SPOT_ID",
+          "Species Scientific Name",
+          "Annotation Date",
+          "Sequence Type",
+          "Sequence Source",
+          "Target Description",
+          "Representative Public ID",
+          "Gene Title",
+          "Gene Symbol",
+          "ENTREZ_GENE_ID",
+          "RefSeq Transcript ID",
+          "Gene Ontology Biological Process",
+          "Gene Ontology Cellular Component",
+          "Gene Ontology Molecular Function"
+        ],
+        "rows": 54675,
+        "table_sha256": "8f9d4b684160319c0e452f6639312759502a3937c50651e414dce2d1563fb569"
+      },
+      "target": {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL7nnn/GPL7473/soft/GPL7473_family.soft.gz",
+        "columns": [
+          "ID",
+          "GB_ACC",
+          "SPOT_ID"
+        ],
+        "rows": 1480,
+        "table_sha256": "770bda39e13c27ad9c78ac7f3be247fbd5311d0a5f6067b29263904da448671c"
+      }
+    },
+    "mapping": {
+      "source_full_genes": 20486,
+      "common_genes": 922,
+      "source_full_representative_observed_on_target": 612,
+      "source_full_representative_missing_on_target": 19874,
+      "candidate_shared_probes": 1273,
+      "reasons": {
+        "accepted_identifier_candidate": 1273,
+        "source_entrez_not_single": 184
+      }
+    },
+    "roles": [
+      {
+        "role": "source_calibration",
+        "lineage": "ALL",
+        "n": 142
+      },
+      {
+        "role": "source_calibration",
+        "lineage": "AML",
+        "n": 100
+      },
+      {
+        "role": "source_train",
+        "lineage": "ALL",
+        "n": 568
+      },
+      {
+        "role": "source_train",
+        "lineage": "AML",
+        "n": 401
+      },
+      {
+        "role": "target_evaluation",
+        "lineage": "ALL",
+        "n": 428
+      },
+      {
+        "role": "target_evaluation",
+        "lineage": "AML",
+        "n": 244
+      },
+      {
+        "role": "target_reference",
+        "lineage": "ALL",
+        "n": 2
+      }
+    ],
+    "files": {
+      "common_mapping.csv": "b39e6cd2359f07717c5367cdb12335b3b10737d46af59c22d5b396844bb76ec6",
+      "sample_roles.csv": "f7f46dcebc02fad6d5dc84ff7199672a7c4bf9b901db14d5e7b8b37400b03ad6",
+      "source_full_mapping.csv": "ea98c99c92f41dae590154270fff29da7e691470e05e1cdd8265a80b15ee3ef3"
+    },
+    "limitations": [
+      "row IDs and field counts checked; expression values not parsed or validated",
+      "identifier-level correspondence only; no direct probe sequence equivalence",
+      "GSM-level split not patient or center grouping",
+      "target labels used only for fixed endpoint and explicitly reference-assisted role assignment"
+    ]
+  }
+}

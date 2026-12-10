@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-10",
+  "run_id": 48576504843,
+  "code_commit": "2102a36f77f2f86b7d45d3b886a81d0b94e075d2",
+  "provenance": "Parsed successful job logs; original mask plans, scores, scenario summaries and disconnected cases retained as artifacts.",
+  "jobs": {
+    "disconnected": {
+      "job_id": 149258338244,
+      "result": {
+        "status": "disconnected_real_weight_stress_complete",
+        "models_sha256": "334fe826c9ed07500764d3c776b366f47d32a2997f9bb474060f81cc28df7992",
+        "scenarios": 120,
+        "aggregate": [
+          {
+            "envelope": "empirical",
+            "references": 1,
+            "n": 30,
+            "disconnected": 0,
+            "empty": 0,
+            "false_feasible_outer": 0,
+            "strict_ba_tightening": 0,
+            "max_components": 1,
+            "successor_subset_checks": 15
+          },
+          {
+            "envelope": "empirical",
+            "references": 2,
+            "n": 30,
+            "disconnected": 0,
+            "empty": 0,
+            "false_feasible_outer": 0,
+            "strict_ba_tightening": 0,
+            "max_components": 1,
+            "successor_subset_checks": 15
+          },
+          {
+            "envelope": "point_stress",
+            "references": 1,
+            "n": 30,
+            "disconnected": 30,
+            "empty": 0,
+            "false_feasible_outer": 0,
+            "strict_ba_tightening": 0,
+            "max_components": 38221,
+            "successor_subset_checks": 15
+          },
+          {
+            "envelope": "point_stress",
+            "references": 2,
+            "n": 30,
+            "disconnected": 0,
+            "empty": 30,
+            "false_feasible_outer": 6,
+            "strict_ba_tightening": 0,
+            "max_components": 0,
+            "successor_subset_checks": 15
+          }
+        ],
+        "limitations": [
+          "point envelope artificial stress, not empirical clinical calibration",
+          "one-reference results use first frozen reference only; evaluation excludes both",
+          "successor check restricted to small subsets at k=1; no full-cohort runtime claim",
+          "small k only; exponential worst case"
+        ]
+      }
+    },
+    "pathway-plan": {
+      "job_id": 149258338823,
+      "result": {
+        "status": "reactome_pathway_plan",
+        "models_sha256": "334fe826c9ed07500764d3c776b366f47d32a2997f9bb474060f81cc28df7992",
+        "release": "98",
+        "version_before": "98",
+        "version_after": "98",
+        "source_url": "https://reactome.org/download/current/NCBI2Reactome_All_Levels.txt",
+        "final_url": "https://reactome.org/download/current/NCBI2Reactome_All_Levels.txt",
+        "last_modified": "Sun, 18 Oct 2026 04:35:07 GMT",
+        "source_bytes": 97248132,
+        "source_sha256": "272ca73c16eb285be1698e07c81912335a1d3804e125f789f5160dff150be243",
+        "eligible_counts": {
+          "7": 14,
+          "10": 7,
+          "20": 0,
+          "30": 0
+        },
+        "levels": [
+          7,
+          10
+        ],
+        "skipped_levels": [
+          20,
+          30
+        ],
+        "rows": 180,
+        "mask_sha256": "95e1481df3b8965316e1c241469395b70ba1972402d28fc7c95f6016a42ac8bb"
+      }
+    },
+    "pathway (logistic)": {
+      "job_id": 149258942503,
+      "result": {
+        "status": "controlled_masks_complete",
+        "model": "logistic",
+        "denominator": "115292150460684697600",
+        "mask_sha256": "95e1481df3b8965316e1c241469395b70ba1972402d28fc7c95f6016a42ac8bb",
+        "models_sha256": "334fe826c9ed07500764d3c776b366f47d32a2997f9bb474060f81cc28df7992",
+        "scenarios": 60,
+        "score_cases": 40440,
+        "rational_oracle_checks": 180,
+        "python_heap_single_case_peak_bytes": 9256,
+        "aggregate": [
+          {
+            "family": "pathway",
+            "k": 7,
+            "scenarios": 30,
+            "score_cases": 20220,
+            "shared_status": {
+              "exact": 30
+            },
+            "exact": {
+              "accepted": 19017,
+              "wrong": 156,
+              "coverage": 0.9405044510385757,
+              "selective_error": 0.008203186622495662,
+              "correct_coverage": 0.9327893175074184,
+              "mean_width": 3.685142826447726
+            },
+            "box": {
+              "accepted": 18423,
+              "wrong": 98,
+              "coverage": 0.9111275964391692,
+              "selective_error": 0.00531943765944743,
+              "correct_coverage": 0.9062809099901088,
+              "mean_width": 4.657328599838004
+            },
+            "shared_mean_width": 0.4961327307083397,
+            "independent_mean_width": 0.9744829171135284,
+            "full_data_flip": 0,
+            "seconds": 4.46286471300003
+          },
+          {
+            "family": "pathway",
+            "k": 10,
+            "scenarios": 30,
+            "score_cases": 20220,
+            "shared_status": {
+              "exact": 30
+            },
+            "exact": {
+              "accepted": 17353,
+              "wrong": 76,
+              "coverage": 0.8582096933728981,
+              "selective_error": 0.004379646170690947,
+              "correct_coverage": 0.8544510385756676,
+              "mean_width": 5.382705436735292
+            },
+            "box": {
+              "accepted": 15523,
+              "wrong": 51,
+              "coverage": 0.7677052423343225,
+              "selective_error": 0.0032854474006313215,
+              "correct_coverage": 0.7651829871414441,
+              "mean_width": 6.636668124599669
+            },
+            "shared_mean_width": 0.5068835861294112,
+            "independent_mean_width": 0.999863387978142,
+            "full_data_flip": 0,
+            "seconds": 4.306766044
+          }
+        ],
+        "limitations": [
+          "common-mask repeated profile observations, not iid",
+          "integer solver independently matched pinned rational on two references and one evaluation specimen per scenario, not all endpoints",
+          "runtime includes checks and box radius; no speedup claim",
+          "pathway and disconnected-set experiments not included"
+        ]
+      }
+    },
+    "pathway (linear_svm)": {
+      "job_id": 149258942543,
+      "result": {
+        "status": "controlled_masks_complete",
+        "model": "linear_svm",
+        "denominator": "57646075230342348800",
+        "mask_sha256": "95e1481df3b8965316e1c241469395b70ba1972402d28fc7c95f6016a42ac8bb",
+        "models_sha256": "334fe826c9ed07500764d3c776b366f47d32a2997f9bb474060f81cc28df7992",
+        "scenarios": 60,
+        "score_cases": 40440,
+        "rational_oracle_checks": 180,
+        "python_heap_single_case_peak_bytes": 9264,
+        "aggregate": [
+          {
+            "family": "pathway",
+            "k": 7,
+            "scenarios": 30,
+            "score_cases": 20220,
+            "shared_status": {
+              "exact": 30
+            },
+            "exact": {
+              "accepted": 14055,
+              "wrong": 86,
+              "coverage": 0.6951038575667656,
+              "selective_error": 0.006118818925649235,
+              "correct_coverage": 0.6908506429277943,
+              "mean_width": 3.0378285989846256
+            },
+            "box": {
+              "accepted": 10971,
+              "wrong": 47,
+              "coverage": 0.5425816023738872,
+              "selective_error": 0.00428402151125695,
+              "correct_coverage": 0.5402571711177052,
+              "mean_width": 3.799594451829874
+            },
+            "shared_mean_width": 0.5328781727184516,
+            "independent_mean_width": 0.9985394004392013,
+            "full_data_flip": 0,
+            "seconds": 4.400011348999982
+          },
+          {
+            "family": "pathway",
+            "k": 10,
+            "scenarios": 30,
+            "score_cases": 20220,
+            "shared_status": {
+              "exact": 30
+            },
+            "exact": {
+              "accepted": 4702,
+              "wrong": 8,
+              "coverage": 0.23254203758654798,
+              "selective_error": 0.0017014036580178648,
+              "correct_coverage": 0.2321463897131553,
+              "mean_width": 4.832754807787191
+            },
+            "box": {
+              "accepted": 2056,
+              "wrong": 0,
+              "coverage": 0.1016815034619189,
+              "selective_error": 0,
+              "correct_coverage": 0.1016815034619189,
+              "mean_width": 5.656497461356564
+            },
+            "shared_mean_width": 0.8058149481640365,
+            "independent_mean_width": 1,
+            "full_data_flip": 0,
+            "seconds": 4.348130326999986
+          }
+        ],
+        "limitations": [
+          "common-mask repeated profile observations, not iid",
+          "integer solver independently matched pinned rational on two references and one evaluation specimen per scenario, not all endpoints",
+          "runtime includes checks and box radius; no speedup claim",
+          "pathway and disconnected-set experiments not included"
+        ]
+      }
+    },
+    "pathway (nearest_centroid)": {
+      "job_id": 149258942630,
+      "result": {
+        "status": "controlled_masks_complete",
+        "model": "nearest_centroid",
+        "denominator": "3602879701896396800",
+        "mask_sha256": "95e1481df3b8965316e1c241469395b70ba1972402d28fc7c95f6016a42ac8bb",
+        "models_sha256": "334fe826c9ed07500764d3c776b366f47d32a2997f9bb474060f81cc28df7992",
+        "scenarios": 60,
+        "score_cases": 40440,
+        "rational_oracle_checks": 180,
+        "python_heap_single_case_peak_bytes": 9248,
+        "aggregate": [
+          {
+            "family": "pathway",
+            "k": 7,
+            "scenarios": 30,
+            "score_cases": 20220,
+            "shared_status": {
+              "exact": 30
+            },
+            "exact": {
+              "accepted": 19381,
+              "wrong": 402,
+              "coverage": 0.9585064292779426,
+              "selective_error": 0.020741963778958775,
+              "correct_coverage": 0.9386251236399604,
+              "mean_width": 2.4569187789100218
+            },
+            "box": {
+              "accepted": 19281,
+              "wrong": 373,
+              "coverage": 0.9535608308605341,
+              "selective_error": 0.019345469633317774,
+              "correct_coverage": 0.9351137487636004,
+              "mean_width": 2.6432994015255304
+            },
+            "shared_mean_width": 0.48673395127930136,
+            "independent_mean_width": 0.6407467698278944,
+            "full_data_flip": 0,
+            "seconds": 2.781436422000013
+          },
+          {
+            "family": "pathway",
+            "k": 10,
+            "scenarios": 30,
+            "score_cases": 20220,
+            "shared_status": {
+              "exact": 30
+            },
+            "exact": {
+              "accepted": 18783,
+              "wrong": 285,
+              "coverage": 0.9289317507418398,
+              "selective_error": 0.015173295000798594,
+              "correct_coverage": 0.9148367952522255,
+              "mean_width": 3.4949303043736206
+            },
+            "box": {
+              "accepted": 18559,
+              "wrong": 243,
+              "coverage": 0.9178536102868448,
+              "selective_error": 0.013093377875963144,
+              "correct_coverage": 0.905835806132542,
+              "mean_width": 3.7578690425198773
+            },
+            "shared_mean_width": 0.49172667381645474,
+            "independent_mean_width": 0.9401932996271897,
+            "full_data_flip": 0,
+            "seconds": 2.7535374880000347
+          }
+        ],
+        "limitations": [
+          "common-mask repeated profile observations, not iid",
+          "integer solver independently matched pinned rational on two references and one evaluation specimen per scenario, not all endpoints",
+          "runtime includes checks and box radius; no speedup claim",
+          "pathway and disconnected-set experiments not included"
+        ]
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "id": 16420671898,
+      "name": "mile-pathway-linear_svm",
+      "size": 2352359,
+      "expired": false
+    },
+    {
+      "id": 16420650948,
+      "name": "mile-pathway-logistic",
+      "size": 2421245,
+      "expired": false
+    },
+    {
+      "id": 16418583695,
+      "name": "mile-pathway-plan",
+      "size": 10899,
+      "expired": false
+    },
+    {
+      "id": 16418189050,
+      "name": "mile-pathway-nearest_centroid",
+      "size": 2293736,
+      "expired": false
+    },
+    {
+      "id": 16417854408,
+      "name": "mile-disconnected",
+      "size": 3758,
+      "expired": false
+    }
+  ],
+  "totals": {
+    "n": 121320,
+    "exact": 93291,
+    "box": 84813,
+    "wrong": 1013,
+    "box_wrong": 812,
+    "flips": 0,
+    "shared_exact": 180
+  }
+}

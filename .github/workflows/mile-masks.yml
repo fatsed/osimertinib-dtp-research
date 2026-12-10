@@ -1,0 +1,82 @@
+name: MILE controlled missingness
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'research/independent_benchmarks/mile_masks.py'
+      - '.github/workflows/mile-masks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-mapping-521432ad33a588d9b94d11aaddedec1494774808
+          run-id: 48566375430
+          github-token: ${{ github.token }}
+          path: local_runs/mapping
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-frozen-models
+          run-id: 48567393191
+          github-token: ${{ github.token }}
+          path: local_runs/frozen
+      - run: |
+          pip install -r requirements-replay.txt
+          python -m py_compile research/independent_benchmarks/mile_masks.py
+          curl -fLsS --retry 3 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13159/matrix/GSE13159_series_matrix.txt.gz -o local_runs/source.gz
+          python research/independent_benchmarks/mile_masks.py plan --mapping local_runs/mapping --models local_runs/frozen/models.json --matrix local_runs/source.gz --out local_runs/masks
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mile-mask-plan
+          path: local_runs/masks/
+  evaluate:
+    needs: plan
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [logistic, linear_svm, nearest_centroid]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 5ef5630c71fd980f708a4cb3182260ca9afdaa93
+          path: pinned-rational
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-mapping-521432ad33a588d9b94d11aaddedec1494774808
+          run-id: 48566375430
+          github-token: ${{ github.token }}
+          path: local_runs/mapping
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-frozen-models
+          run-id: 48567393191
+          github-token: ${{ github.token }}
+          path: local_runs/frozen
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-mask-plan
+          path: local_runs/masks
+      - run: |
+          pip install -r requirements-replay.txt
+          curl -fLsS --retry 3 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13164/matrix/GSE13164_series_matrix.txt.gz -o local_runs/target.gz
+          python research/independent_benchmarks/mile_masks.py run --mapping local_runs/mapping --models local_runs/frozen/models.json --matrix local_runs/target.gz --masks local_runs/masks/masks.json --model ${{ matrix.model }} --rational pinned-rational/src/rankcert/rational.py --out local_runs/results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mile-masks-${{ matrix.model }}
+          path: local_runs/results/

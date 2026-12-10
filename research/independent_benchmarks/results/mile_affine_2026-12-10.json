@@ -1,0 +1,500 @@
+{
+  "date": "2026-12-10",
+  "run_id": 48567393191,
+  "code_commit": "c1f4166cf336d121e7e07c4067a90a470e48854b",
+  "provenance": "JSON parsed from completed Actions job logs",
+  "jobs": {
+    "fit": {
+      "job_id": 149225806762,
+      "result": {
+        "status": "source_only_frozen_models",
+        "source_qc": {
+          "profiles": 1211,
+          "parsed_probes": 20796,
+          "numeric_fields": 25183956,
+          "nonfinite": 0,
+          "profiles_with_nonfinite": 0,
+          "constant_probes": 0,
+          "matrix_body_sha256": "55198fd532e00ce1c81d3ce16f2757bf7a1ce197d04ac4cdcfc1322c9fa21604",
+          "role_counts": {
+            "source_train_ALL": 568,
+            "source_calibration_ALL": 142,
+            "source_train_AML": 401,
+            "source_calibration_AML": 100
+          }
+        },
+        "models": [
+          {
+            "universe": "common",
+            "model": "logistic",
+            "calibration_ba": 0.9794366197183099
+          },
+          {
+            "universe": "common",
+            "model": "linear_svm",
+            "calibration_ba": 0.9694366197183099
+          },
+          {
+            "universe": "common",
+            "model": "nearest_centroid",
+            "calibration_ba": 0.9647887323943662
+          },
+          {
+            "universe": "source_full",
+            "model": "logistic",
+            "calibration_ba": 0.9859154929577465
+          },
+          {
+            "universe": "source_full",
+            "model": "linear_svm",
+            "calibration_ba": 0.9759154929577465
+          },
+          {
+            "universe": "source_full",
+            "model": "nearest_centroid",
+            "calibration_ba": 0.9683098591549296
+          }
+        ]
+      }
+    },
+    "evaluate": {
+      "job_id": 149226741492,
+      "result": {
+        "status": "exploratory_identifier_level_frozen_transfer",
+        "frozen_models_sha256": "334fe826c9ed07500764d3c776b366f47d32a2997f9bb474060f81cc28df7992",
+        "target_qc": {
+          "profiles": 674,
+          "parsed_probes": 922,
+          "numeric_fields": 621428,
+          "nonfinite": 0,
+          "profiles_with_nonfinite": 0,
+          "constant_probes": 0,
+          "matrix_body_sha256": "d9ded94cf9ce1e930ffea9030dcd9622afe822d648722cad97b4a080a889faf0",
+          "role_counts": {
+            "target_evaluation_ALL": 428,
+            "target_evaluation_AML": 244,
+            "target_reference_ALL": 2
+          }
+        },
+        "results": [
+          {
+            "universe": "common",
+            "model": "logistic",
+            "mapped_genes": 100,
+            "unmapped_genes": 0,
+            "nonfinite_mapped_values": 0,
+            "full_panel_observed_profiles": 674,
+            "clean_ba": 0.9766298131910026,
+            "calibration_ba": 0.9794366197183099,
+            "exact": {
+              "n": 674,
+              "accepted": 674,
+              "wrong": 14,
+              "coverage": 1,
+              "correct_coverage": 0.9792284866468842,
+              "selective_error": 0.020771513353115726
+            },
+            "box": {
+              "n": 674,
+              "accepted": 674,
+              "wrong": 14,
+              "coverage": 1,
+              "correct_coverage": 0.9792284866468842,
+              "selective_error": 0.020771513353115726
+            },
+            "fixed_ba_bounds": [
+              "25617/26230",
+              "25617/26230"
+            ],
+            "exact_mean_width": 0,
+            "box_mean_width": 0,
+            "full_data_flip": 0,
+            "shared_status": "exact",
+            "shared_cutoff": [
+              "-356224824346438190687/57646075230342348800",
+              "60085122559760118919/28823037615171174400"
+            ],
+            "reference_half_gaps": [
+              "0",
+              "0"
+            ],
+            "shared": {
+              "ba_bounds": [
+                "19741/26108",
+                "51239/52216"
+              ],
+              "ba_width": 0.2251608702313467,
+              "independent_ba_bounds": [
+                "36807/52216",
+                "25963/26108"
+              ],
+              "independent_ba_width": 0.2895472652060671,
+              "metrics": {
+                "n": 672,
+                "accepted": 443,
+                "wrong": 4,
+                "coverage": 0.6592261904761905,
+                "correct_coverage": 0.6532738095238095,
+                "selective_error": 0.009029345372460496
+              }
+            },
+            "runtime_seconds": {
+              "rational_bounds_and_gaps": 1.499129529000001,
+              "exact_box": 0.3558907569999974
+            }
+          },
+          {
+            "universe": "common",
+            "model": "linear_svm",
+            "mapped_genes": 100,
+            "unmapped_genes": 0,
+            "nonfinite_mapped_values": 0,
+            "full_panel_observed_profiles": 674,
+            "clean_ba": 0.9675467022493328,
+            "calibration_ba": 0.9694366197183099,
+            "exact": {
+              "n": 674,
+              "accepted": 674,
+              "wrong": 18,
+              "coverage": 1,
+              "correct_coverage": 0.973293768545994,
+              "selective_error": 0.026706231454005934
+            },
+            "box": {
+              "n": 674,
+              "accepted": 674,
+              "wrong": 18,
+              "coverage": 1,
+              "correct_coverage": 0.973293768545994,
+              "selective_error": 0.026706231454005934
+            },
+            "fixed_ba_bounds": [
+              "20303/20984",
+              "20303/20984"
+            ],
+            "exact_mean_width": 0,
+            "box_mean_width": 0,
+            "full_data_flip": 0,
+            "shared_status": "exact",
+            "shared_cutoff": [
+              "-34370978749940350209/14411518807585587200",
+              "15408368220955101783/7205759403792793600"
+            ],
+            "reference_half_gaps": [
+              "0",
+              "0"
+            ],
+            "shared": {
+              "ba_bounds": [
+                "363/488",
+                "51147/52216"
+              ],
+              "ba_width": 0.2356748889229355,
+              "independent_ba_bounds": [
+                "14327/26108",
+                "487/488"
+              ],
+              "independent_ba_width": 0.44919181859966295,
+              "metrics": {
+                "n": 672,
+                "accepted": 381,
+                "wrong": 1,
+                "coverage": 0.5669642857142857,
+                "correct_coverage": 0.5654761904761905,
+                "selective_error": 0.0026246719160104987
+              }
+            },
+            "runtime_seconds": {
+              "rational_bounds_and_gaps": 1.477909855,
+              "exact_box": 0.35340927700000435
+            }
+          },
+          {
+            "universe": "common",
+            "model": "nearest_centroid",
+            "mapped_genes": 100,
+            "unmapped_genes": 0,
+            "nonfinite_mapped_values": 0,
+            "full_panel_observed_profiles": 674,
+            "clean_ba": 0.9688238658025162,
+            "calibration_ba": 0.9647887323943662,
+            "exact": {
+              "n": 674,
+              "accepted": 674,
+              "wrong": 23,
+              "coverage": 1,
+              "correct_coverage": 0.9658753709198813,
+              "selective_error": 0.03412462908011869
+            },
+            "box": {
+              "n": 674,
+              "accepted": 674,
+              "wrong": 23,
+              "coverage": 1,
+              "correct_coverage": 0.9658753709198813,
+              "selective_error": 0.03412462908011869
+            },
+            "fixed_ba_bounds": [
+              "101649/104920",
+              "101649/104920"
+            ],
+            "exact_mean_width": 0,
+            "box_mean_width": 0,
+            "full_data_flip": 0,
+            "shared_status": "exact",
+            "shared_cutoff": [
+              "-7792959632101138741/900719925474099200",
+              "1244656897113076847/1801439850948198400"
+            ],
+            "reference_half_gaps": [
+              "0",
+              "0"
+            ],
+            "shared": {
+              "ba_bounds": [
+                "31125/52216",
+                "12661/13054"
+              ],
+              "ba_width": 0.37381262448291713,
+              "independent_ba_bounds": [
+                "30269/52216",
+                "51255/52216"
+              ],
+              "independent_ba_width": 0.4019074613145396,
+              "metrics": {
+                "n": 672,
+                "accepted": 334,
+                "wrong": 15,
+                "coverage": 0.49702380952380953,
+                "correct_coverage": 0.47470238095238093,
+                "selective_error": 0.04491017964071856
+              }
+            },
+            "runtime_seconds": {
+              "rational_bounds_and_gaps": 1.4566036920000016,
+              "exact_box": 0.34959672000000097
+            }
+          },
+          {
+            "universe": "source_full",
+            "model": "logistic",
+            "mapped_genes": 45,
+            "unmapped_genes": 55,
+            "nonfinite_mapped_values": 0,
+            "full_panel_observed_profiles": 0,
+            "clean_ba": null,
+            "calibration_ba": 0.9859154929577465,
+            "exact": {
+              "n": 674,
+              "accepted": 0,
+              "wrong": 0,
+              "coverage": 0,
+              "correct_coverage": 0,
+              "selective_error": null
+            },
+            "box": {
+              "n": 674,
+              "accepted": 0,
+              "wrong": 0,
+              "coverage": 0,
+              "correct_coverage": 0,
+              "selective_error": null
+            },
+            "fixed_ba_bounds": [
+              "0",
+              "1"
+            ],
+            "exact_mean_width": 23.47722811125914,
+            "box_mean_width": 26.70984286396645,
+            "full_data_flip": null,
+            "shared_status": "exact",
+            "shared_cutoff": [
+              "-232847660792223225247/14411518807585587200",
+              "2206292420670609777437/115292150460684697600"
+            ],
+            "reference_half_gaps": [
+              "13765467420563563/900719925474099200",
+              "13765467420563563/900719925474099200"
+            ],
+            "shared": {
+              "ba_bounds": [
+                "0",
+                "1"
+              ],
+              "ba_width": 1,
+              "independent_ba_bounds": [
+                "0",
+                "1"
+              ],
+              "independent_ba_width": 1,
+              "metrics": {
+                "n": 672,
+                "accepted": 0,
+                "wrong": 0,
+                "coverage": 0,
+                "correct_coverage": 0,
+                "selective_error": null
+              }
+            },
+            "runtime_seconds": {
+              "rational_bounds_and_gaps": 1.1135366319999989,
+              "exact_box": 0.25435795199999944
+            }
+          },
+          {
+            "universe": "source_full",
+            "model": "linear_svm",
+            "mapped_genes": 45,
+            "unmapped_genes": 55,
+            "nonfinite_mapped_values": 0,
+            "full_panel_observed_profiles": 0,
+            "clean_ba": null,
+            "calibration_ba": 0.9759154929577465,
+            "exact": {
+              "n": 674,
+              "accepted": 0,
+              "wrong": 0,
+              "coverage": 0,
+              "correct_coverage": 0,
+              "selective_error": null
+            },
+            "box": {
+              "n": 674,
+              "accepted": 0,
+              "wrong": 0,
+              "coverage": 0,
+              "correct_coverage": 0,
+              "selective_error": null
+            },
+            "fixed_ba_bounds": [
+              "0",
+              "1"
+            ],
+            "exact_mean_width": 19.06233166672971,
+            "box_mean_width": 21.527119619873854,
+            "full_data_flip": null,
+            "shared_status": "exact",
+            "shared_cutoff": [
+              "-1358629044688836556187/115292150460684697600",
+              "1592304728137790460299/115292150460684697600"
+            ],
+            "reference_half_gaps": [
+              "2744940507073273/225179981368524800",
+              "2744940507073273/225179981368524800"
+            ],
+            "shared": {
+              "ba_bounds": [
+                "0",
+                "1"
+              ],
+              "ba_width": 1,
+              "independent_ba_bounds": [
+                "0",
+                "1"
+              ],
+              "independent_ba_width": 1,
+              "metrics": {
+                "n": 672,
+                "accepted": 0,
+                "wrong": 0,
+                "coverage": 0,
+                "correct_coverage": 0,
+                "selective_error": null
+              }
+            },
+            "runtime_seconds": {
+              "rational_bounds_and_gaps": 1.162508662999997,
+              "exact_box": 0.2125192219999974
+            }
+          },
+          {
+            "universe": "source_full",
+            "model": "nearest_centroid",
+            "mapped_genes": 45,
+            "unmapped_genes": 55,
+            "nonfinite_mapped_values": 0,
+            "full_panel_observed_profiles": 0,
+            "clean_ba": null,
+            "calibration_ba": 0.9683098591549296,
+            "exact": {
+              "n": 674,
+              "accepted": 0,
+              "wrong": 0,
+              "coverage": 0,
+              "correct_coverage": 0,
+              "selective_error": null
+            },
+            "box": {
+              "n": 674,
+              "accepted": 0,
+              "wrong": 0,
+              "coverage": 0,
+              "correct_coverage": 0,
+              "selective_error": null
+            },
+            "fixed_ba_bounds": [
+              "0",
+              "1"
+            ],
+            "exact_mean_width": 13.330591582132497,
+            "box_mean_width": 14.334927989006363,
+            "full_data_flip": null,
+            "shared_status": "exact",
+            "shared_cutoff": [
+              "-9253334091460684559/720575940379279360",
+              "12078369802032208001/900719925474099200"
+            ],
+            "reference_half_gaps": [
+              "4230634347762287/900719925474099200",
+              "4230634347762287/900719925474099200"
+            ],
+            "shared": {
+              "ba_bounds": [
+                "0",
+                "1"
+              ],
+              "ba_width": 1,
+              "independent_ba_bounds": [
+                "0",
+                "1"
+              ],
+              "independent_ba_width": 1,
+              "metrics": {
+                "n": 672,
+                "accepted": 0,
+                "wrong": 0,
+                "coverage": 0,
+                "correct_coverage": 0,
+                "selective_error": null
+              }
+            },
+            "runtime_seconds": {
+              "rational_bounds_and_gaps": 1.1227905030000045,
+              "exact_box": 0.21615833399999929
+            }
+          }
+        ],
+        "limitations": [
+          "no patient/center identity verification or probe sequence equivalence",
+          "missingness not a model for measurement shift",
+          "outer_only shared results conservative; infeasible has no BA",
+          "not clinical validation; no tuning or inferential confidence intervals"
+        ]
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "id": 16415062768,
+      "name": "mile-affine-evaluation",
+      "size": 160335,
+      "expired": false
+    },
+    {
+      "id": 16414683704,
+      "name": "mile-frozen-models",
+      "size": 9347,
+      "expired": false
+    }
+  ]
+}

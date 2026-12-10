@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-10",
+  "run_id": 48575430866,
+  "job_id": 149254521395,
+  "code_commit": "a9da7f6a4ba113e6f3b0d21fc1c59d2836a7bdf5",
+  "provenance": "Successful disconnected job log; pathway job failed separately (HTTP 403 version service).",
+  "artifacts": [
+    {
+      "id": 16420580653,
+      "name": "mile-disconnected",
+      "size": 3724,
+      "expired": false
+    }
+  ],
+  "result": {
+    "status": "disconnected_real_weight_stress_complete",
+    "models_sha256": "334fe826c9ed07500764d3c776b366f47d32a2997f9bb474060f81cc28df7992",
+    "scenarios": 120,
+    "aggregate": [
+      {
+        "envelope": "empirical",
+        "references": 1,
+        "n": 30,
+        "disconnected": 0,
+        "empty": 0,
+        "false_feasible_outer": 0,
+        "strict_ba_tightening": 0,
+        "max_components": 1,
+        "successor_subset_checks": 15
+      },
+      {
+        "envelope": "empirical",
+        "references": 2,
+        "n": 30,
+        "disconnected": 0,
+        "empty": 0,
+        "false_feasible_outer": 0,
+        "strict_ba_tightening": 0,
+        "max_components": 1,
+        "successor_subset_checks": 15
+      },
+      {
+        "envelope": "point_stress",
+        "references": 1,
+        "n": 30,
+        "disconnected": 30,
+        "empty": 0,
+        "false_feasible_outer": 0,
+        "strict_ba_tightening": 0,
+        "max_components": 38221,
+        "successor_subset_checks": 15
+      },
+      {
+        "envelope": "point_stress",
+        "references": 2,
+        "n": 30,
+        "disconnected": 0,
+        "empty": 30,
+        "false_feasible_outer": 6,
+        "strict_ba_tightening": 0,
+        "max_components": 0,
+        "successor_subset_checks": 15
+      }
+    ],
+    "limitations": [
+      "point envelope artificial stress, not empirical clinical calibration",
+      "one-reference results use first frozen reference only; evaluation excludes both",
+      "successor check restricted to small subsets at k=1; no full-cohort runtime claim",
+      "small k only; exponential worst case"
+    ]
+  }
+}

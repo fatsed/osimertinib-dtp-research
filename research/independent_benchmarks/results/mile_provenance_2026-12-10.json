@@ -1,0 +1,478 @@
+{
+  "source_run": 48562065385,
+  "job_id": 149206789643,
+  "code_commit": "8de1ef02174079255767dd0ef8039cc1f7ca240a",
+  "provenance": "Parsed from successful Actions log JSON; original artifact retained separately.",
+  "artifacts": [
+    {
+      "id": 16412784783,
+      "name": "mile-provenance-53be9dd82f7fb18a20f00b509c823089938ff025",
+      "size": 1944
+    }
+  ],
+  "result": {
+    "status": "mapping_inventory_only_not_approved",
+    "stages": [
+      {
+        "accession": "GSE13159",
+        "class_by_specimen": [
+          {
+            "class": "ALL with hyperdiploid karyotype",
+            "specimen": "bone marrow",
+            "n": 39
+          },
+          {
+            "class": "ALL with hyperdiploid karyotype",
+            "specimen": "peripheral blood",
+            "n": 1
+          },
+          {
+            "class": "ALL with t(12;21)",
+            "specimen": "bone marrow",
+            "n": 58
+          },
+          {
+            "class": "ALL with t(1;19)",
+            "specimen": "bone marrow",
+            "n": 33
+          },
+          {
+            "class": "ALL with t(1;19)",
+            "specimen": "peripheral blood",
+            "n": 3
+          },
+          {
+            "class": "AML complex aberrant karyotype",
+            "specimen": "bone marrow",
+            "n": 46
+          },
+          {
+            "class": "AML complex aberrant karyotype",
+            "specimen": "peripheral blood",
+            "n": 2
+          },
+          {
+            "class": "AML with inv(16)/t(16;16)",
+            "specimen": "bone marrow",
+            "n": 27
+          },
+          {
+            "class": "AML with inv(16)/t(16;16)",
+            "specimen": "peripheral blood",
+            "n": 1
+          },
+          {
+            "class": "AML with normal karyotype + other abnormalities",
+            "specimen": "bone marrow",
+            "n": 330
+          },
+          {
+            "class": "AML with normal karyotype + other abnormalities",
+            "specimen": "peripheral blood",
+            "n": 21
+          },
+          {
+            "class": "AML with t(11q23)/MLL",
+            "specimen": "bone marrow",
+            "n": 29
+          },
+          {
+            "class": "AML with t(11q23)/MLL",
+            "specimen": "peripheral blood",
+            "n": 9
+          },
+          {
+            "class": "AML with t(15;17)",
+            "specimen": "bone marrow",
+            "n": 34
+          },
+          {
+            "class": "AML with t(15;17)",
+            "specimen": "peripheral blood",
+            "n": 3
+          },
+          {
+            "class": "AML with t(8;21)",
+            "specimen": "bone marrow",
+            "n": 35
+          },
+          {
+            "class": "AML with t(8;21)",
+            "specimen": "peripheral blood",
+            "n": 5
+          },
+          {
+            "class": "CLL",
+            "specimen": "peripheral blood",
+            "n": 448
+          },
+          {
+            "class": "CML",
+            "specimen": "bone marrow",
+            "n": 66
+          },
+          {
+            "class": "CML",
+            "specimen": "peripheral blood",
+            "n": 10
+          },
+          {
+            "class": "MDS",
+            "specimen": "bone marrow",
+            "n": 206
+          },
+          {
+            "class": "Non-leukemia and healthy bone marrow",
+            "specimen": "bone marrow",
+            "n": 73
+          },
+          {
+            "class": "Non-leukemia and healthy bone marrow",
+            "specimen": "peripheral blood",
+            "n": 1
+          },
+          {
+            "class": "Pro-B-ALL with t(11q23)/MLL",
+            "specimen": "bone marrow",
+            "n": 55
+          },
+          {
+            "class": "Pro-B-ALL with t(11q23)/MLL",
+            "specimen": "peripheral blood",
+            "n": 15
+          },
+          {
+            "class": "T-ALL",
+            "specimen": "bone marrow",
+            "n": 170
+          },
+          {
+            "class": "T-ALL",
+            "specimen": "peripheral blood",
+            "n": 4
+          },
+          {
+            "class": "c-ALL/Pre-B-ALL with t(9;22)",
+            "specimen": "bone marrow",
+            "n": 111
+          },
+          {
+            "class": "c-ALL/Pre-B-ALL with t(9;22)",
+            "specimen": "peripheral blood",
+            "n": 11
+          },
+          {
+            "class": "c-ALL/Pre-B-ALL without t(9;22)",
+            "specimen": "bone marrow",
+            "n": 232
+          },
+          {
+            "class": "c-ALL/Pre-B-ALL without t(9;22)",
+            "specimen": "peripheral blood",
+            "n": 5
+          },
+          {
+            "class": "mature B-ALL with t(8;14)",
+            "specimen": "bone marrow",
+            "n": 12
+          },
+          {
+            "class": "mature B-ALL with t(8;14)",
+            "specimen": "peripheral blood",
+            "n": 1
+          }
+        ],
+        "lineage_by_specimen": [
+          {
+            "lineage": "ALL",
+            "specimen": "bone marrow",
+            "n": 710
+          },
+          {
+            "lineage": "ALL",
+            "specimen": "peripheral blood",
+            "n": 40
+          },
+          {
+            "lineage": "AML",
+            "specimen": "bone marrow",
+            "n": 501
+          },
+          {
+            "lineage": "AML",
+            "specimen": "peripheral blood",
+            "n": 41
+          },
+          {
+            "lineage": "excluded",
+            "specimen": "bone marrow",
+            "n": 345
+          },
+          {
+            "lineage": "excluded",
+            "specimen": "peripheral blood",
+            "n": 459
+          }
+        ],
+        "relation_nonempty_profiles": 1864,
+        "relation_type_counts": {
+          "Reanalyzed by": 2436
+        },
+        "unique_biosample_accessions": 0,
+        "title_patterns": {
+          "MILES stage # data N#_#": 2096
+        },
+        "contact_institute_distinct": 1,
+        "contact_institute_counts": [
+          2096
+        ],
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13159/matrix/GSE13159_series_matrix.txt.gz",
+        "header_sha256": "765d2bd818f3bf661b60e03b8ed76466cf901efeabdc07b355075e71ff1bf630"
+      },
+      {
+        "accession": "GSE13164",
+        "class_by_specimen": [
+          {
+            "class": "ALL with hyperdiploid karyotype",
+            "specimen": "bone marrow",
+            "n": 34
+          },
+          {
+            "class": "ALL with hyperdiploid karyotype",
+            "specimen": "peripheral blood",
+            "n": 1
+          },
+          {
+            "class": "ALL with t(12;21)",
+            "specimen": "bone marrow",
+            "n": 64
+          },
+          {
+            "class": "ALL with t(1;19)",
+            "specimen": "bone marrow",
+            "n": 10
+          },
+          {
+            "class": "AML complex aberrant karyotype",
+            "specimen": "bone marrow",
+            "n": 24
+          },
+          {
+            "class": "AML with inv(16)/t(16;16)",
+            "specimen": "bone marrow",
+            "n": 18
+          },
+          {
+            "class": "AML with inv(16)/t(16;16)",
+            "specimen": "peripheral blood",
+            "n": 2
+          },
+          {
+            "class": "AML with normal karyotype + other abnormalities",
+            "specimen": "bone marrow",
+            "n": 153
+          },
+          {
+            "class": "AML with normal karyotype + other abnormalities",
+            "specimen": "peripheral blood",
+            "n": 7
+          },
+          {
+            "class": "AML with t(11q23)/MLL",
+            "specimen": "bone marrow",
+            "n": 13
+          },
+          {
+            "class": "AML with t(11q23)/MLL",
+            "specimen": "peripheral blood",
+            "n": 4
+          },
+          {
+            "class": "AML with t(15;17)",
+            "specimen": "bone marrow",
+            "n": 20
+          },
+          {
+            "class": "AML with t(8;21)",
+            "specimen": "bone marrow",
+            "n": 16
+          },
+          {
+            "class": "CLL",
+            "specimen": "bone marrow",
+            "n": 1
+          },
+          {
+            "class": "CLL",
+            "specimen": "peripheral blood",
+            "n": 236
+          },
+          {
+            "class": "CML",
+            "specimen": "bone marrow",
+            "n": 40
+          },
+          {
+            "class": "CML",
+            "specimen": "peripheral blood",
+            "n": 3
+          },
+          {
+            "class": "MDS",
+            "specimen": "bone marrow",
+            "n": 120
+          },
+          {
+            "class": "MDS",
+            "specimen": "peripheral blood",
+            "n": 1
+          },
+          {
+            "class": "Non-leukemia and healthy bone marrow",
+            "specimen": "bone marrow",
+            "n": 58
+          },
+          {
+            "class": "Pro-B-ALL with t(11q23)/MLL",
+            "specimen": "bone marrow",
+            "n": 20
+          },
+          {
+            "class": "Pro-B-ALL with t(11q23)/MLL",
+            "specimen": "peripheral blood",
+            "n": 3
+          },
+          {
+            "class": "T-ALL",
+            "specimen": "bone marrow",
+            "n": 79
+          },
+          {
+            "class": "c-ALL/Pre-B-ALL with t(9;22)",
+            "specimen": "bone marrow",
+            "n": 61
+          },
+          {
+            "class": "c-ALL/Pre-B-ALL with t(9;22)",
+            "specimen": "peripheral blood",
+            "n": 1
+          },
+          {
+            "class": "c-ALL/Pre-B-ALL without t(9;22)",
+            "specimen": "bone marrow",
+            "n": 157
+          },
+          {
+            "class": "c-ALL/Pre-B-ALL without t(9;22)",
+            "specimen": "peripheral blood",
+            "n": 1
+          },
+          {
+            "class": "mature B-ALL with t(8;14)",
+            "specimen": "bone marrow",
+            "n": 5
+          }
+        ],
+        "lineage_by_specimen": [
+          {
+            "lineage": "ALL",
+            "specimen": "bone marrow",
+            "n": 430
+          },
+          {
+            "lineage": "ALL",
+            "specimen": "peripheral blood",
+            "n": 6
+          },
+          {
+            "lineage": "AML",
+            "specimen": "bone marrow",
+            "n": 244
+          },
+          {
+            "lineage": "AML",
+            "specimen": "peripheral blood",
+            "n": 13
+          },
+          {
+            "lineage": "excluded",
+            "specimen": "bone marrow",
+            "n": 219
+          },
+          {
+            "lineage": "excluded",
+            "specimen": "peripheral blood",
+            "n": 240
+          }
+        ],
+        "relation_nonempty_profiles": 0,
+        "relation_type_counts": {},
+        "unique_biosample_accessions": 0,
+        "title_patterns": {
+          "MILES stage # data N#_#": 1152
+        },
+        "contact_institute_distinct": 1,
+        "contact_institute_counts": [
+          1152
+        ],
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13164/matrix/GSE13164_series_matrix.txt.gz",
+        "header_sha256": "da5820afc8c0530a6ca2a1bab28a35d4596622c70b670071e7a75c6993d65fbd"
+      }
+    ],
+    "cross_stage_biosample_overlap": 0,
+    "platform": {
+      "source": {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/soft/GPL570_family.soft.gz",
+        "columns": [
+          "ID",
+          "GB_ACC",
+          "SPOT_ID",
+          "Species Scientific Name",
+          "Annotation Date",
+          "Sequence Type",
+          "Sequence Source",
+          "Target Description",
+          "Representative Public ID",
+          "Gene Title",
+          "Gene Symbol",
+          "ENTREZ_GENE_ID",
+          "RefSeq Transcript ID",
+          "Gene Ontology Biological Process",
+          "Gene Ontology Cellular Component",
+          "Gene Ontology Molecular Function"
+        ],
+        "rows": 54675,
+        "table_sha256": "8f9d4b684160319c0e452f6639312759502a3937c50651e414dce2d1563fb569"
+      },
+      "target": {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL7nnn/GPL7473/soft/GPL7473_family.soft.gz",
+        "columns": [
+          "ID",
+          "GB_ACC",
+          "SPOT_ID"
+        ],
+        "rows": 1480,
+        "table_sha256": "770bda39e13c27ad9c78ac7f3be247fbd5311d0a5f6067b29263904da448671c"
+      },
+      "source_noncontrol_probes": 54613,
+      "target_noncontrol_probes": 1457,
+      "same_probe_ids": 1457,
+      "target_accession_candidate_counts": {
+        "1": 1310,
+        "2": 140,
+        "3": 1,
+        "8": 2,
+        "11": 4
+      },
+      "same_id_accession_single_entrez": 1273,
+      "unique_genes": 922,
+      "genes_with_one_confirmed_probe": 700
+    },
+    "limitations": [
+      "BioSample disjointness not patient disjointness",
+      "submission contact is not collection center",
+      "GenBank/probe match not proof of identical sequence or measurement",
+      "no expression evaluated"
+    ]
+  }
+}

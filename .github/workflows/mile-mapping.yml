@@ -1,0 +1,27 @@
+name: MILE mapping and matrix-axis gate
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'research/independent_benchmarks/mile_mapping.py'
+      - '.github/workflows/mile-mapping.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mapping:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: python research/independent_benchmarks/mile_mapping.py --self-test
+      - run: python research/independent_benchmarks/mile_mapping.py --out local_runs/mile-mapping
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mile-mapping-${{ github.sha }}
+          path: local_runs/mile-mapping/
+          if-no-files-found: warn
