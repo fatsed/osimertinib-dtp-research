@@ -1,0 +1,11 @@
+# MILE mapping and actual matrix axes — 2026-12-10
+
+Successful run https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48566375430 (job 149222157767), code db84804726907be4fbdd3c4a34f898f41e2092c6. Fixture and full gate passed. Adjacent JSON was parsed from the actual log; CSVs and original summary retained in run artifact. 
+
+Actual GSE13159 matrix: 54,675 rows x 2,096 columns. GSE13164: 1,480 x 1,152. Both have unique probe rows, exact column order matching header GSMs, correct field counts, all row IDs in the associated platform table, and pinned header/annotation digests. Full decompressed matrix body including end marker was hashed. Expression fields were not numerically parsed or validated. 
+
+Mapping after axis verification: 20,486 source-full gene representatives; 1,273 accepted common candidate probe IDs; 922 common gene representatives. 184 target non-control rows fail the single-Entrez criterion. Of source-full representatives, 612 are observed by the conservative identifier rule and 19,874 absent/unverified (97.01% of the entire candidate universe). This is NOT the missingness of a source-selected 100-gene panel. The common universe separately selects representatives from shared probes; never substitute a different probe for a selected source-full gene. Sequence identity and measurement comparability remain unverified.
+
+Frozen profile roles: train 401 AML/568 ALL (969); calibration 100 AML/142 ALL (242); full unassisted target 244 AML/430 ALL (674); reference-assisted target excludes 2 known-negative profiles, leaving 244 AML/428 ALL (672). No patient or center grouping inferred. No performance inspected. 
+
+Decision: identifier-level mapping/axis gate passes; proceed only to the fixed exploratory benchmark after numeric technical QC, frozen model implementation and explicit checks against the retained mapping/role digests. Confirmatory biological validation remains blocked by absent patient-level linkage and direct probe-sequence evidence. If selected source-full panel has very few observed genes, retain it and report the resulting abstention/uncertainty rather than selecting a more favorable panel on target. No model training, clean BA, certification or missingness results have yet been produced for MILE. Keep PR draft.
