@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-10",
+  "tested_pr": 28,
+  "tested_head": "332d4d10390d9f009fe13715f7d5f47a9022b50c",
+  "integrated_commit": "ddf25268bc3effd6ab1d52e41c556088a2aea15a",
+  "run_id": 48590550933,
+  "standard_ci_run_id": 48590550815,
+  "source": "Actual successful job logs parsed by reviewer; not byte-identical copies of artifacts.",
+  "jobs": [
+    {
+      "id": 149308933927,
+      "name": "osimertinib (source)",
+      "conclusion": "success",
+      "comparison": {
+        "detail": "\"detail\": \"archived source model metrics, shared bounds and solver counts matched\"",
+        "status": "passed"
+      }
+    },
+    {
+      "id": 149308934391,
+      "name": "mile-masked (masks, logistic)",
+      "conclusion": "success",
+      "comparison": {
+        "mode": "mask",
+        "byte_or_decompressed_matches": {
+          "score_cases.csv.gz": "cbd0a809325f87578bde5be15dc085595d6f734c7a6992e266f382295d6a887a"
+        },
+        "deterministic_json_matches": {
+          "scenarios.json": true,
+          "summary.json": true
+        },
+        "excluded_diagnostic_keys": [
+          "elapsed_seconds",
+          "python_heap_single_case_peak_bytes",
+          "runtime_seconds",
+          "seconds"
+        ],
+        "status": "passed"
+      }
+    },
+    {
+      "id": 149308934495,
+      "name": "mile-masked (pathway, logistic)",
+      "conclusion": "success",
+      "comparison": {
+        "mode": "mask",
+        "byte_or_decompressed_matches": {
+          "score_cases.csv.gz": "8a9282184fd0b9bddf0b0fc5cf1452f9be36958b90705a70de0965e5077195a1"
+        },
+        "deterministic_json_matches": {
+          "scenarios.json": true,
+          "summary.json": true
+        },
+        "excluded_diagnostic_keys": [
+          "elapsed_seconds",
+          "python_heap_single_case_peak_bytes",
+          "runtime_seconds",
+          "seconds"
+        ],
+        "status": "passed"
+      }
+    },
+    {
+      "id": 149308934497,
+      "name": "mile-masked (masks, nearest_centroid)",
+      "conclusion": "success",
+      "comparison": {
+        "mode": "mask",
+        "byte_or_decompressed_matches": {
+          "score_cases.csv.gz": "e2a85f94a84680c7a54d7b2478c93467151dfb1a747be668e0170a1da125ca63"
+        },
+        "deterministic_json_matches": {
+          "scenarios.json": true,
+          "summary.json": true
+        },
+        "excluded_diagnostic_keys": [
+          "elapsed_seconds",
+          "python_heap_single_case_peak_bytes",
+          "runtime_seconds",
+          "seconds"
+        ],
+        "status": "passed"
+      }
+    },
+    {
+      "id": 149308934557,
+      "name": "mile-masked (pathway, nearest_centroid)",
+      "conclusion": "success",
+      "comparison": {
+        "mode": "mask",
+        "byte_or_decompressed_matches": {
+          "score_cases.csv.gz": "dd6ed582b58c1e0570b4d906c9cb89be6de6f24737835cbabbbeec07d4dc3161"
+        },
+        "deterministic_json_matches": {
+          "scenarios.json": true,
+          "summary.json": true
+        },
+        "excluded_diagnostic_keys": [
+          "elapsed_seconds",
+          "python_heap_single_case_peak_bytes",
+          "runtime_seconds",
+          "seconds"
+        ],
+        "status": "passed"
+      }
+    },
+    {
+      "id": 149308934620,
+      "name": "mile-affine",
+      "conclusion": "success",
+      "comparison": {
+        "mode": "affine",
+        "byte_or_decompressed_matches": {
+          "scores.csv": "3f0a628bc1f4754f1438bbe8a08ca113417d3cc0cee0575f8e0a5f4e3eb9f6c8"
+        },
+        "deterministic_json_matches": {
+          "summary.json": true
+        },
+        "excluded_diagnostic_keys": [
+          "elapsed_seconds",
+          "python_heap_single_case_peak_bytes",
+          "runtime_seconds",
+          "seconds"
+        ],
+        "status": "passed"
+      }
+    },
+    {
+      "id": 149308934665,
+      "name": "osimertinib (target)",
+      "conclusion": "success",
+      "comparison": {
+        "detail": "\"detail\": \"archived target score extrema and shared-threshold diagnostics matched\"",
+        "status": "passed"
+      }
+    },
+    {
+      "id": 149308934696,
+      "name": "mile-masked (pathway, linear_svm)",
+      "conclusion": "success",
+      "comparison": {
+        "mode": "mask",
+        "byte_or_decompressed_matches": {
+          "score_cases.csv.gz": "b2e6a71c6695f8c22dcd18a8517d7f3977364383653487c6b771850b58e4cd1c"
+        },
+        "deterministic_json_matches": {
+          "scenarios.json": true,
+          "summary.json": true
+        },
+        "excluded_diagnostic_keys": [
+          "elapsed_seconds",
+          "python_heap_single_case_peak_bytes",
+          "runtime_seconds",
+          "seconds"
+        ],
+        "status": "passed"
+      }
+    },
+    {
+      "id": 149308935068,
+      "name": "mile-masked (masks, linear_svm)",
+      "conclusion": "success",
+      "comparison": {
+        "mode": "mask",
+        "byte_or_decompressed_matches": {
+          "score_cases.csv.gz": "6556a609f136fee451128f7ab17155ba3519b5828b5de85f9d63df718662c801"
+        },
+        "deterministic_json_matches": {
+          "scenarios.json": true,
+          "summary.json": true
+        },
+        "excluded_diagnostic_keys": [
+          "elapsed_seconds",
+          "python_heap_single_case_peak_bytes",
+          "runtime_seconds",
+          "seconds"
+        ],
+        "status": "passed"
+      }
+    },
+    {
+      "id": 149308935145,
+      "name": "mile-fit",
+      "conclusion": "success",
+      "comparison": {
+        "mode": "fit",
+        "byte_or_decompressed_matches": {
+          "models.json": "334fe826c9ed07500764d3c776b366f47d32a2997f9bb474060f81cc28df7992"
+        },
+        "deterministic_json_matches": {},
+        "excluded_diagnostic_keys": [
+          "elapsed_seconds",
+          "python_heap_single_case_peak_bytes",
+          "runtime_seconds",
+          "seconds"
+        ],
+        "status": "passed"
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16426845730,
+      "name": "mile-replay-pathway-linear_svm",
+      "digest": "sha256:c47742a9578d9da34fd4744d67e76de0761db108dea01e8b831fdfee47735ce6",
+      "expires_at": "2027-03-10T16:16:02Z"
+    },
+    {
+      "id": 16426534675,
+      "name": "mile-replay-masks-nearest_centroid",
+      "digest": "sha256:7eb88562d90c755898f38fc27ea7ddeb144bd29df0a8865a63f7a7fd1611242d",
+      "expires_at": "2027-03-10T16:16:02Z"
+    },
+    {
+      "id": 16426082523,
+      "name": "geo-target",
+      "digest": "sha256:999722d3cd80258f538ea77a60d501dfa534af0e81f8a52176c15f2b5e7edae8",
+      "expires_at": "2027-03-10T16:16:02Z"
+    },
+    {
+      "id": 16426027564,
+      "name": "mile-replay-masks-logistic",
+      "digest": "sha256:9f80ea97820543238544db03a8bd1c97594672ccf3910edbebfb31c27fe4d003",
+      "expires_at": "2027-03-10T16:16:02Z"
+    },
+    {
+      "id": 16425713090,
+      "name": "mile-replay-pathway-nearest_centroid",
+      "digest": "sha256:252a3f008965eaaea07399b5ae2a1feaa28af33bc8071201d3a3300b54eee034",
+      "expires_at": "2027-03-10T16:16:02Z"
+    },
+    {
+      "id": 16425648524,
+      "name": "mile-replay-masks-linear_svm",
+      "digest": "sha256:4e372620efda170598e1e4389fb257c36c2fcc9be1868260520c0e56e61737e5",
+      "expires_at": "2027-03-10T16:16:02Z"
+    },
+    {
+      "id": 16425323383,
+      "name": "geo-source",
+      "digest": "sha256:37587c301aa575293ccdcc873bf13d9bf57d0fa130c196f34725cdfe30abe641",
+      "expires_at": "2027-03-10T16:16:02Z"
+    },
+    {
+      "id": 16425054177,
+      "name": "mile-affine-check",
+      "digest": "sha256:f18cdfedc0932b3acededeccd208b3d32b382a4849ca1535efddb99538084c1c",
+      "expires_at": "2027-03-10T16:16:02Z"
+    },
+    {
+      "id": 16424274229,
+      "name": "mile-refit-check",
+      "digest": "sha256:c34206335949680ec8a547a3e64f4898ef7958ca069de257ab4cc058372c8661",
+      "expires_at": "2027-03-10T16:16:02Z"
+    },
+    {
+      "id": 16424129603,
+      "name": "mile-replay-pathway-logistic",
+      "digest": "sha256:413de7bffc032dbf19a00391dffb9a2b4d19e8e3c4e28b05bbdc2be502f2359a",
+      "expires_at": "2027-03-10T16:16:02Z"
+    }
+  ],
+  "limitations": [
+    "Processed GEO matrices, not raw sequencing/CEL preprocessing.",
+    "Historical mapping and mask inputs held fixed; mapping and pathway generation not freshly reproduced.",
+    "Bitwise model refit and six per-case CSV replays pass on tested environment, not universal platform guarantee.",
+    "Disconnected stress, raw upstream processing and auxiliary manuscript analyses not rerun here.",
+    "Runtime version snapshot not build/wheel hash or OS lock. Artifact digests are provider metadata; new comparison ZIPs not independently rehashed."
+  ]
+}
