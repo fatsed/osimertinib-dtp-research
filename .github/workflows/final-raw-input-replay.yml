@@ -1,0 +1,203 @@
+name: Final processed GEO input replay
+on:
+  pull_request:
+    branches: [review/rankcert-final-integration-2026-12-10]
+    paths:
+      - '.github/workflows/final-raw-input-replay.yml'
+      - 'tools/compare_mile_replay.py'
+      - 'requirements-replay-lock-py313-linux.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  osimertinib:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [source, target]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: |
+          python -m pip install -r requirements-replay-lock-py313-linux.txt
+          python -m pip install --no-deps -e .
+          python -m pip check
+          python -m pip freeze
+          mkdir -p local_runs
+      - run: |
+          curl --fail --location --retry 3 --silent --show-error 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193258/suppl/GSE193258_RNAseq_log2TPM_abundance.tsv.gz' -o local_runs/source.gz
+          if [ '${{ matrix.mode }}' = target ]; then
+            curl --fail --location --retry 3 --silent --show-error 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE255nnn/GSE255958/suppl/GSE255958_RAW.tar' -o local_runs/target.tar
+            python tools/reproduce.py target --source local_runs/source.gz --target local_runs/target.tar --out local_runs/replay
+          else
+            python tools/reproduce.py source --source local_runs/source.gz --out local_runs/replay
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: geo-${{ matrix.mode }}
+          path: local_runs/replay/verification.json
+          if-no-files-found: warn
+
+  mile-fit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: |
+          python -m pip install -r requirements-replay-lock-py313-linux.txt
+          python -m pip install --no-deps -e .
+          python -m pip check
+          python -m pip freeze
+          mkdir -p local_runs
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-mapping-521432ad33a588d9b94d11aaddedec1494774808
+          run-id: 48566375430
+          github-token: ${{ github.token }}
+          path: local_runs/mapping
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-frozen-models
+          run-id: 48567393191
+          github-token: ${{ github.token }}
+          path: local_runs/frozen
+      - run: |
+          curl --fail --location --retry 3 --silent --show-error 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13159/matrix/GSE13159_series_matrix.txt.gz' -o local_runs/source.gz
+          python research/independent_benchmarks/mile_affine.py fit --mapping local_runs/mapping --matrix local_runs/source.gz --out local_runs/refit
+          python tools/compare_mile_replay.py fit local_runs/frozen local_runs/refit --out local_runs/comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mile-refit-check
+          path: local_runs/comparison.json
+          if-no-files-found: warn
+
+  mile-affine:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: |
+          python -m pip install -r requirements-replay-lock-py313-linux.txt
+          python -m pip install --no-deps -e .
+          python -m pip check
+          python -m pip freeze
+          mkdir -p local_runs
+      - uses: actions/checkout@v4
+        with:
+          ref: 5ef5630c71fd980f708a4cb3182260ca9afdaa93
+          path: pinned-rational
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-mapping-521432ad33a588d9b94d11aaddedec1494774808
+          run-id: 48566375430
+          github-token: ${{ github.token }}
+          path: local_runs/mapping
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-frozen-models
+          run-id: 48567393191
+          github-token: ${{ github.token }}
+          path: local_runs/frozen
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-affine-evaluation
+          run-id: 48567393191
+          github-token: ${{ github.token }}
+          path: local_runs/historical
+      - run: |
+          curl --fail --location --retry 3 --silent --show-error 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13164/matrix/GSE13164_series_matrix.txt.gz' -o local_runs/target.gz
+          python research/independent_benchmarks/mile_affine.py evaluate --mapping local_runs/mapping --matrix local_runs/target.gz --models local_runs/frozen/models.json --rational pinned-rational/src/rankcert/rational.py --out local_runs/evaluation
+          python tools/compare_mile_replay.py affine local_runs/historical local_runs/evaluation --out local_runs/comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mile-affine-check
+          path: local_runs/comparison.json
+          if-no-files-found: warn
+
+  mile-masked:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        family: [masks, pathway]
+        model: [logistic, linear_svm, nearest_centroid]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: |
+          python -m pip install -r requirements-replay-lock-py313-linux.txt
+          python -m pip install --no-deps -e .
+          python -m pip check
+          python -m pip freeze
+          mkdir -p local_runs
+      - uses: actions/checkout@v4
+        with:
+          ref: 5ef5630c71fd980f708a4cb3182260ca9afdaa93
+          path: pinned-rational
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-mapping-521432ad33a588d9b94d11aaddedec1494774808
+          run-id: 48566375430
+          github-token: ${{ github.token }}
+          path: local_runs/mapping
+      - uses: actions/download-artifact@v4
+        with:
+          name: mile-frozen-models
+          run-id: 48567393191
+          github-token: ${{ github.token }}
+          path: local_runs/frozen
+      - if: matrix.family == 'masks'
+        uses: actions/download-artifact@v4
+        with:
+          name: mile-mask-plan
+          run-id: 48569091513
+          github-token: ${{ github.token }}
+          path: local_runs/plan
+      - if: matrix.family == 'masks'
+        uses: actions/download-artifact@v4
+        with:
+          name: mile-masks-${{ matrix.model }}
+          run-id: 48569091513
+          github-token: ${{ github.token }}
+          path: local_runs/historical
+      - if: matrix.family == 'pathway'
+        uses: actions/download-artifact@v4
+        with:
+          name: mile-pathway-plan
+          run-id: 48576504843
+          github-token: ${{ github.token }}
+          path: local_runs/plan
+      - if: matrix.family == 'pathway'
+        uses: actions/download-artifact@v4
+        with:
+          name: mile-pathway-${{ matrix.model }}
+          run-id: 48576504843
+          github-token: ${{ github.token }}
+          path: local_runs/historical
+      - run: |
+          curl --fail --location --retry 3 --silent --show-error 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13164/matrix/GSE13164_series_matrix.txt.gz' -o local_runs/target.gz
+          python research/independent_benchmarks/mile_${{ matrix.family }}.py run --mapping local_runs/mapping --models local_runs/frozen/models.json --matrix local_runs/target.gz --masks local_runs/plan/masks.json --model ${{ matrix.model }} --rational pinned-rational/src/rankcert/rational.py --out local_runs/replay
+          python tools/compare_mile_replay.py mask local_runs/historical local_runs/replay --out local_runs/comparison.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mile-replay-${{ matrix.family }}-${{ matrix.model }}
+          path: local_runs/comparison.json
+          if-no-files-found: warn
