@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-10",
+  "status": "passed",
+  "scope": "Local post-run verification of original ZIP bytes and fixed-zero recount; no rerun of trained model, rank solver or shared cutoff.",
+  "archive": {
+    "count": 20,
+    "original_bytes": 66288870,
+    "bundle_bytes": 66306269,
+    "bundle_sha256": "3a79074af43bc2dca948bd98d5f6cc3d9a5b8776a7f4595dcc6d3c579087be7a",
+    "provider_sha256_matches": 20,
+    "size_matches": 20,
+    "zip_crc_pass": 20,
+    "private_copy": "Owner-only Google Drive; size and SHA-256 independently read back from Drive metadata. Private locator intentionally omitted from public repo."
+  },
+  "tools": {
+    "tools/audit_archived_cases.py": "3a2a2fc39a6ae0b779481e6e7f4b948ec5b09072",
+    "tools/verify_artifacts.py": "ed3cfb4cf7a093250827c70cf3461155418fb38a"
+  },
+  "checks": {
+    "digest_mismatch_negative_control": "passed",
+    "scenario_counts_match": 1620,
+    "case_containment_violations": 0,
+    "box_call_preservation_violations": 0
+  },
+  "controlled": {
+    "n": 970560,
+    "exact": 478746,
+    "box": 407351,
+    "wrong": 4798,
+    "box_wrong": 3747,
+    "flips": 0,
+    "shared_exact_reported": 1440
+  },
+  "pathway": {
+    "n": 121320,
+    "exact": 93291,
+    "box": 84813,
+    "wrong": 1013,
+    "box_wrong": 812,
+    "flips": 0,
+    "shared_exact_reported": 180
+  },
+  "combined": {
+    "n": 1091880,
+    "exact": 572037,
+    "box": 492164,
+    "wrong": 5811,
+    "box_wrong": 4559,
+    "flips": 0,
+    "additional_certified": 79873
+  },
+  "limitations": [
+    "Shared statuses counted from archived scenario JSON, not independently recomputed.",
+    "No new expression input or score solver execution; no independent biological validation.",
+    "20 historical artifacts from tracked inventory, not all repo workflow artifacts; new CI artifacts outside this snapshot.",
+    "Private archive does not confer redistribution rights."
+  ]
+}
