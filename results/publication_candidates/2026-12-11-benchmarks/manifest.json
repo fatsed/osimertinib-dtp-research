@@ -1,0 +1,31 @@
+{
+  "status": "publication_candidates_not_manuscript_freeze",
+  "matplotlib": "3.10.8",
+  "replay_tested_commit": "7022d04cd268c02c82a1998efbdc861ae5652712",
+  "source_sha256": {
+    "results/replay/fresh-2026-12-09/source/solvers.json": "76df33dd8a7330238645c47e9b88e9c16e80cd7094c16f70de6162c2538ce9d2",
+    "results/replay/fresh-2026-12-09/source/shared.json": "42cc1cad4c911e23dbf3327878e782c9f1ad7304922b97d9a443529419dad9c2",
+    "results/replay/fresh-2026-12-09/target/external_alias.json": "c7ccfc7369a47f5d46d9cecf8b14fb80e1614b4738ada349f287f33c1ff9a5bf",
+    "results/replay/fresh-2026-12-09/khan/khan.json": "22bcfde296b4a5ee922b55d18c7bc20d34e135270b600bcd1932fb8439487511",
+    "results/replay/fresh-2026-12-09/core/verification.json": "03d922f54f10fe6eb56b3b0d99c3874056f76d5175f29aeb66e27fef75007965",
+    "results/replay/fresh-2026-12-09/source/verification.json": "99e4814c142bcedf0b7b36e340378318a93eccbd82f0f6291d86ad5645203a62",
+    "results/replay/fresh-2026-12-09/target/verification.json": "99bf3d938ee850cccc4b4c480b33fcc4413d72bdda73cb749f8a155b742f9840",
+    "results/replay/fresh-2026-12-09/khan/verification.json": "2312c56d38daedc6c269ffa8caa149ba094b9daae564c99b77633f97472993fc",
+    "results/replay/fresh-2026-12-09/provenance.json": "0ea80a813faa080fa94409a510f208b2631bfe7a8e6a58c7656a923b2595556f",
+    "research/contribution_audit/results/scalability_2026-12-10.json": "3b07babcbc57078e270f5235537f8dfe9f5ca01190c88999be9dc0cda7837cb3",
+    "research/contribution_audit/results/rss_audit_2026-12-10.json": "9d5731a4c24da2f1c7fe2644c651c5c035e28418c372f2d7f6646f1c5b8bbaf7",
+    "tools/plot_verified_replay.py": "baf29eefb632052a33b4f22c3552daaca3052cf56d4d166819a4f39b19c1c429",
+    "tools/publication.mplstyle": "7e32a22061b78184f97b94cc2b859664bed7b70881cc247cbe1a4dbbe918498c",
+    "tools/plot_benchmark_scale.py": "5c92b928f7390ae6d4dd833c0fc6f6089aacd4d72db722bf69cdfd24d4e26642"
+  },
+  "outputs": {
+    "fixed_cutoff.csv": "b20e4e5e3ed121652014c19bf9837889393f9dfc33a0b35cb5816b162f725deb",
+    "matched_benchmark.pdf": "ce3326787b8c1fdc0d4e0b5f8254c7c282313cf7ed06c7a8fb54e5fb941fff3a",
+    "matched_benchmark.png": "cfca9fa3aae60017d931b3a0982c16963161d689641ea59d57b637f94c12b71b",
+    "matched_benchmark.svg": "abb075f58fc0737a3edf41a07fe89423dd43927c1283afb43d2a842cd7ab090d",
+    "scalability_memory.pdf": "1b2d7d3bdda5f36116d285070f6054c46ed723c7de7f7fcb47c9581f66e773ec",
+    "scalability_memory.png": "5271c371f818dcb394b3f07f4b5cf26777bb9ea29bf0e55548effe72d5514376",
+    "scalability_memory.svg": "e1be0bf15b15ddff1090fb6d24e87c0832320c0ce0d14c55ba87b0b433447c7d",
+    "shared_cutoff.csv": "f2027d3ff96837b0426f234f312b4403c81d9edf1bd0c2467958e97e3fccbd92"
+  }
+}
