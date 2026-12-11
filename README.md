@@ -22,6 +22,8 @@ Raw expression data are not included. See the [input manifest](data/input_manife
 
 ## Running the code
 
+For the figure review branch, start with the [reviewer quick start](docs/REVIEWER_QUICKSTART_2026-12-11.md), which separates package checks, computational replay, figure generation and remaining release gates.
+
 The public package (version 0.1.0) requires Python 3.10 or later.
 
 ```bash

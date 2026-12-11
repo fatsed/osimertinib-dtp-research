@@ -1,0 +1,73 @@
+name: Reviewer installation and dependency inventory
+on:
+  push:
+    branches: [review/figure-typography-pilot-2026-12-11]
+    paths:
+      - 'docs/REVIEWER_QUICKSTART_2026-12-11.md'
+      - 'tools/inventory_dependencies.py'
+      - '.github/workflows/reviewer-readiness.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  minimum:
+    name: Declared minimum Python 3.10 and NumPy 1.24
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Build and install wheel in isolated environment
+        run: |
+          python -m pip wheel --no-deps . --wheel-dir "$RUNNER_TEMP/reviewer-wheel"
+          python -m venv "$RUNNER_TEMP/reviewer-min"
+          "$RUNNER_TEMP/reviewer-min/bin/python" -m pip install numpy==1.24.0
+          "$RUNNER_TEMP/reviewer-min/bin/python" -m pip install --no-deps "$RUNNER_TEMP"/reviewer-wheel/*.whl
+          "$RUNNER_TEMP/reviewer-min/bin/python" -m pip check
+      - name: Public and rational contract checks from installed wheel
+        run: |
+          cd "$RUNNER_TEMP"
+          py="$RUNNER_TEMP/reviewer-min/bin/python"
+          "$py" -c 'import importlib.util, rankcert, numpy; assert numpy.__version__=="1.24.0"; assert importlib.util.find_spec("scipy") is None; assert importlib.util.find_spec("sklearn") is None; print(rankcert.__file__)'
+          for test in test_public_api.py test_rational.py test_tie_aware_boundary.py test_joint_cohort_oracle.py; do
+            "$py" -m unittest discover -s "$GITHUB_WORKSPACE/tests" -p "$test" -v
+          done
+      - name: Inventory minimum installation
+        run: "$RUNNER_TEMP/reviewer-min/bin/python" tools/inventory_dependencies.py --out local_runs/reviewer-min/dependencies.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reviewer-minimum-dependencies
+          path: local_runs/reviewer-min/dependencies.json
+  metadata:
+    name: Dependency metadata (${{ matrix.environment }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        environment: [replay, figures]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - name: Install in isolated environment
+        run: |
+          python -m venv "$RUNNER_TEMP/reviewer-env"
+          py="$RUNNER_TEMP/reviewer-env/bin/python"
+          if [ "${{ matrix.environment }}" = replay ]; then
+            "$py" -m pip install -r requirements-replay.txt
+            "$py" -m pip install --no-deps .
+          else
+            "$py" -m pip install matplotlib==3.10.8 numpy==2.3.5 Pillow==12.3.0
+          fi
+          "$py" -m pip check
+          "$py" -m pip freeze
+      - run: |
+          "$RUNNER_TEMP/reviewer-env/bin/python" tools/inventory_dependencies.py --out local_runs/reviewer-metadata/dependencies.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reviewer-${{ matrix.environment }}-dependencies
+          path: local_runs/reviewer-metadata/dependencies.json
