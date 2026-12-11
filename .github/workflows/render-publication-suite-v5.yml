@@ -1,0 +1,50 @@
+name: Render and preserve clarified six-figure suite
+on:
+  push:
+    branches: [review/figure-typography-pilot-2026-12-11]
+    paths: ['.github/workflows/render-publication-suite-v5.yml', 'tools/plot_publication_suite_v5.py']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: sudo apt-get update && sudo apt-get install -y fonts-liberation poppler-utils
+      - run: python -m pip install matplotlib==3.10.8 numpy==2.3.5
+      - run: python -m pip install --no-deps -e .
+      - run: python tools/plot_publication_suite_v5.py --out results/publication_candidates/2026-12-11-suite-v5
+      - name: Verify output files and embedded fonts
+        run: |
+          python - <<'PY'
+          import json, hashlib
+          from pathlib import Path
+          from PIL import Image
+          d=Path('results/publication_candidates/2026-12-11-suite-v5')
+          m=json.loads((d/'manifest.json').read_text())
+          for key, prefix in [('source_sha256',Path('.')),('outputs',d)]:
+              for name, digest in m[key].items():
+                  assert hashlib.sha256((prefix/name).read_bytes()).hexdigest()==digest
+          stems={'matched_benchmark','shared_threshold_geometry','mile_certification','scalability_memory','methodological_framework','rank_completion_mechanism'}
+          assert set(m['outputs'])=={f'{s}.{e}' for s in stems for e in ('pdf','svg','png')}
+          for stem in stems:
+              with Image.open(d/f'{stem}.png') as im:
+                  assert abs(im.width-175/25.4*600)<2
+              assert 'Liberation Sans' in (d/f'{stem}.svg').read_text()
+          PY
+          for f in results/publication_candidates/2026-12-11-suite-v5/*.pdf; do
+            pdffonts "$f"
+            pdffonts "$f" | grep -q LiberationSans
+          done
+      - name: Preserve pilot in review branch
+        run: |
+          test "$GITHUB_REF" = "refs/heads/review/figure-typography-pilot-2026-12-11"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- results/publication_candidates/2026-12-11-suite-v5
+          git commit -m 'Preserve six publication candidate originals'
+          git push origin HEAD:refs/heads/review/figure-typography-pilot-2026-12-11
