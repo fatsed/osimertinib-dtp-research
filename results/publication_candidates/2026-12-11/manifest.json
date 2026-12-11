@@ -1,0 +1,23 @@
+{
+  "status": "publication_candidate_not_manuscript_freeze",
+  "matplotlib": "3.10.8",
+  "inputs": {
+    "research/independent_benchmarks/results/mile_evaluation_only_audit_2026-12-10.json": {
+      "git_blob": "e64ef5177deec328fd73d113ba553a24ebd81488",
+      "sha256": "ba01077bcaa76ae0f8d18e5df65a6cda5a5e4cd59b4a4b90748d56df8484a903"
+    },
+    "research/independent_benchmarks/results/mile_reference_sensitivity_2026-12-10.json": {
+      "git_blob": "dc7382506f74a5a42519cc67091b2ebdeecdd337",
+      "sha256": "a0d090d6418fc4b5eb97b5b7262495628ac197149f0d0e0c7f2e30a982e964ee"
+    }
+  },
+  "outputs": {
+    "shared_threshold_geometry.svg": "202529b5b43eb22e75a918e44dc79043d7752196732509446dbc609735ee395e",
+    "shared_threshold_geometry.pdf": "dbc36366b15df4b1747441acc6fec18c7827ae1fe63f54e1af19ba3bd6d49e99",
+    "shared_threshold_geometry.png": "33ebe09be4b4fd8fe4071731b10caccdf57defb6a2571f14811b688a01c27751",
+    "mile_certification.svg": "70dac446c178d502c6452863fabbbd873ce3c8596411bd2b2e0700f400f89774",
+    "mile_certification.pdf": "dad5d2a9b29072d923bff98cd0466d2a4e3d2cc0087cae72a2d8311f547b571a",
+    "mile_certification.png": "4e747f16b63e792d54835332756eee0f3c82c32bf7b3cbcfff9e6ac57808a951"
+  },
+  "generator_sha256": "685bc36e1f970b0ea7de89bb5bd395ba9118a779112282ad3870fc1c3bbcfbdc"
+}
