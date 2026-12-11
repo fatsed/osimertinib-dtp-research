@@ -35,7 +35,8 @@ jobs:
             "$py" -m unittest discover -s "$GITHUB_WORKSPACE/tests" -p "$test" -v
           done
       - name: Inventory minimum installation
-        run: "$RUNNER_TEMP/reviewer-min/bin/python" tools/inventory_dependencies.py --out local_runs/reviewer-min/dependencies.json
+        run: |
+          "$RUNNER_TEMP/reviewer-min/bin/python" tools/inventory_dependencies.py --out local_runs/reviewer-min/dependencies.json
       - uses: actions/upload-artifact@v4
         with:
           name: reviewer-minimum-dependencies
