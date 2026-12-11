@@ -1,0 +1,22 @@
+# Disconnected certificate review — 2026-12-11
+
+Reviewed integration commit 1511316ccc3b0de4ec7ce22988c90bec6a7ab188. Research-only solvers, not public API. No algorithms, benchmarks or prior outputs changed.
+
+## Independent cross-solver check
+
+Run `python -m unittest discover -s tests -p test_disconnected_joint_oracle.py -v`.
+Local execution against byte-identical Git blobs 5c6c8ef56813ac798464aabe3a33028834c01652 (union DP), 25a1915f397cf3f3752bc2e0c9471a613381e021 (BA sweep), 0a14c3fa8d0bdb33966e6c2b6eada598a9917e81 (successor) passed. Test blob 9beb99d034f80a6509e612ec4a4ec726c19ceb55.
+
+300 synthetic cohorts (p=1–4, one to three references, three evaluation rows, integer weights, observed ties and missingness, fractional envelope endpoints). 135 had disconnected exact shared sets; 10 were empty. 2,448 shared successor queries passed. Dense weak-order label enumeration, all reference interval endpoints and evaluation scores plus intervening cell midpoints were used independently of the solver. Integer DP runs in tripled units; successor uses the original fractional endpoints. The exact unions, shared successors, both BA extrema algorithms and feasible witnesses agreed. Decision tuples enumerate all outcomes from attainable score sets, not continuous score intervals. No new biological result or claim of general exhaustive proof. The initial local oracle accidentally generated a float midpoint and was corrected before the passing run; the solver correctly rejected that float.
+
+## Algorithm boundary
+
+The DP enumerates choices of missing subsets and observed blocks, with a suffix interval union translated by the next tied group's doubled-rank numerator contribution. Every compatible weak order has precisely such a decomposition. Canonical merging preserves closed-set semantics. For successor, the least integer score N satisfying N >= t+a yields the least cutoff >= t if such a score exists; branch-and-bound relies on exact suffix extrema. Shared successor monotonically advances past a reference's infeasible region and either reaches a common point or exceeds the upper bound. The number of potential interval components/score events is finite but may be exponential. BA is constant on half-open threshold cells under strict positive prediction, with the final right endpoint checked separately. A witness threshold is not a biological correctness certificate.
+
+## Conservative bit-cost statement
+
+For the connected rational solver, let B denote total input bit length for coefficients, bias and observed rational values plus O(log p). The product of coefficient denominators has bit length bounded by their total input length; sums of weighted ranks have denominator dividing twice that product before normalization by p. Numerators have at most O(B) bits (rank factors and at most p additions contribute O(log p)). Density-pooling comparisons multiply these rationals by block sizes; temporary cross-products have O(B) bits. Thus the existing O(p log p) arithmetic/comparison-operation bound is not constant-time bit complexity. In a conventional elementary integer arithmetic model, a conservative bound of O(B^3) per rational operation follows from O(B) Euclidean divisions each bounded by O(B^2); this is an upper bound, not a tight Python runtime theorem. Conditional on deterministic comparison sorting/grouping, the resulting numerical work is O(p log p B^3), excluding hash-table worst-case behavior and representation conversion. O(p) stored numerical objects is not O(p) bits: O(p B) is a loose bound for their numeric payload. Python object overhead, hashing, memory allocator and interpreter costs are separate. The cohort BA event sweep includes O(n log n) comparisons for n evaluation specimens; this excludes score computation and uses threshold bit lengths including reference envelope endpoints. These bounds do not extend to disconnected DP/successor, whose states, transitions and output components can grow exponentially. Do not claim tight bit complexity, new scheduling complexity, or worst-case hardware-independent speed.
+
+## Decision
+
+No solver redesign indicated by the scoped independent test and proof review. Freeze research-only disconnected implementations as candidates; retain prior negative stress results and all historical evidence. Do not promote to public API or claim large-instance verification. Full CI must pass before integration.

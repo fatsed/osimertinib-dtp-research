@@ -23,3 +23,7 @@ Run after installing the package:
 The deliberately extreme cancellation example weights (2**54,1,-2**54), all observed tied, bias -1/4 has exact score 5/12. This regression is not evidence of actual cancellation in the biological models.
 
 Outstanding: fresh-checkout CI, actual-data replay against historical counts, end-to-end input provenance, runtime/bit complexity, and independent larger benchmark evaluation. No historical results or models changed. No global novelty claim.
+
+## Integration follow-up (2026-12-11)
+
+The historical outstanding list above predates integrated replay and rational real-data audits; consult [scientific freeze candidate](SCIENTIFIC_FREEZE_CANDIDATE_2026-12-10.md), [final processed-input replay](FINAL_PROCESSED_INPUT_REPLAY.md), and [disconnected certificate review](DISCONNECTED_CERTIFICATE_REVIEW_2026-12-11.md). The latter records an independent joint synthetic oracle and a conservative arithmetic-versus-bit-cost distinction. The disconnected fallback remains research-only; the public rational path can return outer_only. No change to historical results or public numerical semantics.
