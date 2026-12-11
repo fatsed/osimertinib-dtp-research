@@ -1,0 +1,54 @@
+name: Render repository editorial figure suite
+on:
+  push:
+    branches: [review/figure-typography-pilot-2026-12-11]
+    paths: ['tools/plot_editorial_suite.py', 'tools/editorial_figure_sources.json', '.github/workflows/render-editorial-suite.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13.5'
+      - run: sudo apt-get update && sudo apt-get install -y fonts-liberation poppler-utils
+      - run: python -m pip install matplotlib==3.10.8 numpy==2.3.5 Pillow==12.3.0
+      - run: python tools/plot_editorial_suite.py --out results/publication_candidates/2026-12-11-editorial-suite
+      - name: Verify output files and fonts
+        run: |
+          python - <<'PY'
+          import json, hashlib
+          from pathlib import Path
+          from PIL import Image
+          d=Path('results/publication_candidates/2026-12-11-editorial-suite')
+          m=json.loads((d/'manifest.json').read_text())
+          assert len(m['checks'])==7
+          assert len(m['outputs'])==22
+          for name,h in m['outputs'].items():
+              assert hashlib.sha256((d/name).read_bytes()).hexdigest()==h
+          for stem,c in m['checks'].items():
+              for ext in ('pdf','svg','png'): assert (d/f'{stem}.{ext}').is_file()
+              with Image.open(d/f'{stem}.png') as im:
+                  assert list(im.size)==c['png_px']
+                  assert all(abs(x-600)<1 for x in im.info['dpi'])
+          PY
+          for f in results/publication_candidates/2026-12-11-editorial-suite/Fig*.pdf; do
+            pdffonts "$f"
+            pdffonts "$f" | grep -q LiberationSans
+            pdffonts "$f" | awk 'NR>2 && NF && $(NF-4)!="yes" {exit 1}'
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: editorial-figure-suite
+          path: results/publication_candidates/2026-12-11-editorial-suite
+      - name: Preserve outputs in review branch
+        run: |
+          test "$GITHUB_REF" = "refs/heads/review/figure-typography-pilot-2026-12-11"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- results/publication_candidates/2026-12-11-editorial-suite
+          git commit -m 'Preserve seven repository-rendered editorial figures'
+          git push origin HEAD:refs/heads/review/figure-typography-pilot-2026-12-11

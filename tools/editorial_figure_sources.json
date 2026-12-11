@@ -1,0 +1,41 @@
+{
+  "source_commit": "74d8f3ba81526fabb6b083b397a97c7bbaa3f0d4",
+  "sources": {
+    "fixed": {
+      "path": "results/publication_candidates/2026-12-11-benchmarks/fixed_cutoff.csv",
+      "blob": "30b4fab7f72739cade3ff8b634d3d4a2d5c459b5"
+    },
+    "shared": {
+      "path": "results/publication_candidates/2026-12-11-benchmarks/shared_cutoff.csv",
+      "blob": "e91efd85749fa36790695adaf5e088b30a381efc"
+    },
+    "mile": {
+      "path": "research/independent_benchmarks/results/mile_evaluation_only_audit_2026-12-10.json",
+      "blob": "e64ef5177deec328fd73d113ba553a24ebd81488"
+    },
+    "reference": {
+      "path": "research/independent_benchmarks/results/mile_reference_sensitivity_2026-12-10.json",
+      "blob": "dc7382506f74a5a42519cc67091b2ebdeecdd337"
+    },
+    "masks": {
+      "path": "research/independent_benchmarks/results/mile_controlled_masks_2026-12-10.json",
+      "blob": "5322ddcd9d7f477474d83842b43796138f0aecd4"
+    },
+    "scale": {
+      "path": "research/contribution_audit/results/scalability_2026-12-10.json",
+      "blob": "2d854b4e0c0380ac0a8432a0ad3381cd55f887be"
+    },
+    "rss": {
+      "path": "research/contribution_audit/results/rss_audit_2026-12-10.json",
+      "blob": "f6badb94cc6c70d59bf5aa44f2ce7b3d002dbafe"
+    },
+    "framework": {
+      "path": "docs/FIGURE1_LAYOUT_V11.md",
+      "blob": "57d18b435f30695941bc680546fa57ada82c5740"
+    },
+    "theory": {
+      "path": "docs/FIGURE_SUITE_V6.md",
+      "blob": "0a1ad3cfc63f202e349860e707a6e2b581a47298"
+    }
+  }
+}
