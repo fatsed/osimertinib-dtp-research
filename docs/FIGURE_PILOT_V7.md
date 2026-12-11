@@ -1,0 +1,10 @@
+# V7 single-figure architecture pilot
+
+Author rejected V6 appearance and scientific communication. This pilot replaces no previous artifact and does not imply venue acceptance. It tests a paired horizontal layout rather than six line charts, with repeated dataset/missingness rows; compares actual endpoint geometry rather than width alone; reports shared invariant coverage beside BA. Exact/Box counts and both BA endpoints come from the checksum-locked public benchmark CSVs. No new model, solver, biological result, or private data.
+
+## Caption (candidate)
+
+Matched retrospective Osimertinib and original-split Khan benchmark. (a) Fixed-zero certification coverage, paired across identical masks within a dataset and missing count; squares are the box relaxation, circles attained rank extrema (archived floating evaluation, not machine-exact arithmetic). Each Osimertinib row has 720 repeated cases, Khan 2400. (b) Mean lower and upper conditional empirical balanced accuracy (BA) endpoints across reference-assisted cohorts; offset marks distinguish shared from independent cutoff assumptions, not statistical uncertainty. Osimertinib: four clean cohorts, 200 each at k=7,10,20, seven evaluation profiles per cohort. Khan: 120 cohorts per evaluated k, 18 evaluation profiles per cohort. (c) Fraction of evaluation cases invariant under shared cutoff; labels give percentages rounded to one decimal. Not evaluated is distinct from zero coverage. Repeated masks are not independent specimens. Khan k=7: exact 2212 certified (16 wrong), box 2165 (11 wrong); k=10 wrong counts 1 vs 0. Osimertinib fixed k=30 and shared k=20 yield zero coverage; shared BA [0,1] at k=20. Khan shared k=30 yields zero invariant coverage. Certification is not correctness.
+
+Reproduce: python tools/plot_figure_pilot_v7.py --out local_runs/figure-pilot-v7
+175 mm x 103 mm; PDF, SVG and PNG (600 dpi). Typography is a journal-neutral provisional choice, not a claim of compliance with a selected venue. Final actual-size page placement and author approval outstanding. No main change.
