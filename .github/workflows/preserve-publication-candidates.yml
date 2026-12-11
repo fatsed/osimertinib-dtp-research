@@ -1,0 +1,43 @@
+name: Preserve publication figure candidates
+on:
+  push:
+    branches: [review/preserve-publication-figures-2026-12-11]
+    paths: ['.github/workflows/preserve-publication-candidates.yml']
+permissions:
+  contents: write
+jobs:
+  preserve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: python -m pip install matplotlib==3.10.8
+      - name: Generate original vector and 600-dpi raster figures
+        run: python tools/plot_publication_candidate.py --out results/publication_candidates/2026-12-11
+      - name: Verify output and input checksums
+        run: |
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          d = Path('results/publication_candidates/2026-12-11')
+          m = json.loads((d/'manifest.json').read_text())
+          expected = {f'{stem}.{ext}' for stem in ('shared_threshold_geometry','mile_certification') for ext in ('pdf','svg','png')}
+          assert set(m['outputs']) == expected
+          assert set(p.name for p in d.iterdir()) == expected | {'manifest.json'}
+          for name, sha in m['outputs'].items():
+              assert hashlib.sha256((d/name).read_bytes()).hexdigest() == sha, name
+          for name, meta in m['inputs'].items():
+              assert hashlib.sha256(Path(name).read_bytes()).hexdigest() == meta['sha256'], name
+          assert hashlib.sha256(Path('tools/plot_publication_candidate.py').read_bytes()).hexdigest() == m['generator_sha256']
+          PY
+      - name: Commit generated originals on review branch only
+        run: |
+          test "$GITHUB_REF" = "refs/heads/review/preserve-publication-figures-2026-12-11"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- results/publication_candidates/2026-12-11
+          git commit -m 'Preserve original publication candidate figure exports and manifest'
+          git push origin HEAD:refs/heads/review/preserve-publication-figures-2026-12-11
