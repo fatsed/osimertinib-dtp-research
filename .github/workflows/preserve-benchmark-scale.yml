@@ -1,0 +1,40 @@
+name: Render and preserve matched benchmark figures
+on:
+  push:
+    branches: [review/benchmark-scale-figures-2026-12-11]
+    paths: ['.github/workflows/preserve-benchmark-scale.yml', 'tools/plot_benchmark_scale.py']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+      - run: python -m pip install matplotlib==3.10.8
+      - run: python tools/plot_benchmark_scale.py --out results/publication_candidates/2026-12-11-benchmarks
+      - name: Validate archived inputs and generated file hashes
+        run: |
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          d=Path('results/publication_candidates/2026-12-11-benchmarks')
+          m=json.loads((d/'manifest.json').read_text())
+          expected={f'{s}.{e}' for s in ('matched_benchmark','scalability_memory') for e in ('pdf','svg','png')}|{'fixed_cutoff.csv','shared_cutoff.csv'}
+          assert set(m['outputs'])==expected
+          for name,sha in m['source_sha256'].items():
+              assert hashlib.sha256(Path(name).read_bytes()).hexdigest()==sha, name
+          for name,sha in m['outputs'].items():
+              assert hashlib.sha256((d/name).read_bytes()).hexdigest()==sha, name
+          PY
+      - name: Preserve originals on dedicated review branch
+        run: |
+          test "$GITHUB_REF" = "refs/heads/review/benchmark-scale-figures-2026-12-11"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- results/publication_candidates/2026-12-11-benchmarks
+          git commit -m 'Preserve matched benchmark and scalability figure originals and tables'
+          git push origin HEAD:refs/heads/review/benchmark-scale-figures-2026-12-11
