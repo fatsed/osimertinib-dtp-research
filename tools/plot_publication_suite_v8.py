@@ -193,7 +193,7 @@ def mile(a,b):
     return fig
 
 def scaling(timing,rss):
-    fig=v5.clean_titles(v3.scalability(timing,rss))
+    fig=clean_titles(v3.scalability(timing,rss))
     fig.set_size_inches(W,100/25.4)
     # Separate legend from data and preserve log scales / protocol caps.
     fig.set_layout_engine(None)
