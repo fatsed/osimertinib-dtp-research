@@ -15,6 +15,7 @@ RankCert computes score bounds over possible rank completions while preserving t
 | [GSE193258](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193258) | Main study: 36 profiles from four cell lines |
 | [GSE255958](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255958) | Cross-study stress test on nine previously inspected PC9 profiles |
 | [Khan](https://intro-stat-learning.github.io/ISLP/datasets/Khan.html) | Additional computational benchmark |
+| [MILE Stage I](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE13159) / [Stage II](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE13164) | Exploratory identifier-level computational validation; patient/center linkage and probe sequence equivalence unverified |
 | [GSE150949](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150949) | Exploratory cross-platform analysis |
 
 Raw expression data are not included. See the [input manifest](data/input_manifest.json) for data sources and checksums.
@@ -24,19 +25,25 @@ Raw expression data are not included. See the [input manifest](data/input_manife
 The public package (version 0.1.0) requires Python 3.10 or later.
 
 ```bash
-git clone https://github.com/fatsed/osimertinib-dtp-research.git
+git clone --branch review/rankcert-final-integration-2026-12-10 https://github.com/fatsed/osimertinib-dtp-research.git
 cd osimertinib-dtp-research
 python -m pip install -e .
 ```
 
-For example, the following calculates the score bounds for a simple classifier with one missing feature:
+For new exact-certification work, explicitly use the rational API on this integration branch:
 
 ```python
-from rankcert import exact_bounds
+from fractions import Fraction
+from rankcert.rational import rank_bounds, certify_cohort
 
-exact_bounds([2, -1], [0, float("nan")])
-# (0.0, 1.5)
+assert rank_bounds([2, -1], [0, None]) == (Fraction(0), Fraction(3, 2))
+report = certify_cohort([2, -1], 0, [[0, 1]], [0, 0],
+                        [[0, 1], [1, 0]], [0, 1])
+assert report["status"] == "exact"
+assert report["decisions"] == [-1, 1]
 ```
+
+The existing top-level `rankcert.exact_bounds` and `rankcert.certify_cohort` remain floating-point interfaces for historical replay. Do not interpret their status or function names as machine-exact arithmetic. See the [numerical API](docs/PUBLIC_API.md) for boundary conventions and the scope of `outer_only` results.
 
 For the computational replay, use a fresh Python 3.13.5 environment:
 
@@ -70,7 +77,7 @@ In the archived comparison, the hull, dynamic programming and classical chain so
 
 All four unified replay modes passed fresh-checkout verification on 9 December 2026. This does not cover every historical training or auxiliary experiment.
 
-The results concern decision stability, not necessarily correct predictions. Repeated masks are not independent biological observations. The shared-threshold bounds depend on the reference envelope and independent-completion assumptions; an outer bound is not necessarily sharp or feasible. Treatment duration is confounded with treatment-state labels, and independent biological validation of DTP classification remains open. The method uses established scheduling mathematics and does not claim a new general scheduling algorithm. The public implementation uses floating-point arithmetic.
+The results concern decision stability, not necessarily correct predictions. Repeated masks are not independent biological observations. The shared-threshold bounds depend on the reference envelope and independent-completion assumptions; an outer bound is not necessarily sharp or feasible. Treatment duration is confounded with treatment-state labels, and independent biological validation of DTP classification remains open. The method uses established scheduling mathematics and does not claim a new general scheduling algorithm. The recommended exact-certification path uses rational arithmetic for represented inputs; legacy floating-point results are preserved separately. The disconnected-set solvers remain research implementations. This integration branch is a review candidate, not a released or clinically validated method.
 
 ## Further reading
 

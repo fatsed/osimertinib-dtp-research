@@ -10,7 +10,22 @@ python -m pip install .
 
 The numerical core imports only NumPy. Model fitting is optional (`python -m pip install ".[models]"`, adding SciPy and scikit-learn). For the complete research replay, use `requirements-replay.txt` and the commands in [REPRODUCIBILITY.md](REPRODUCIBILITY.md). The declared Python minimum is 3.10; the pinned research replay and wheel check target Python 3.13.5.
 
-## Example (synthetic; not biological evidence)
+## Choose the numerical contract
+
+Use `rankcert.rational.rank_bounds` and `rankcert.rational.certify_cohort` for new exact-certification calculations on this review branch. Use top-level imports only when intentionally reproducing the legacy floating-point interface. They are not interchangeable; neither implementation silently converts the other’s decision conventions.
+
+| Contract | Rational (recommended) | Legacy top-level |
+|---|---|---|
+| Arithmetic | Exact `Fraction` for represented inputs | IEEE floating point; rounding not certified |
+| Decision encoding | +1 positive, -1 negative, 0 abstain | Same encoding, conservative tolerance |
+| Equality at cutoff | Negative if upper score <= lower cutoff | `calls` abstains at the boundary |
+| Reference-gap gate | Tie-aware half-gap | Legacy `gap_bound` |
+| Returned BA | Shared bounds | Shared and independent bounds |
+| Nonempty `outer_only` | May hide infeasibility; bounds conditional on feasible completions | Same logical limitation, plus numerical rounding |
+
+Inspect `status` before interpreting results. `exact` refers to the established cutoff-set geometry under the model assumptions; only the rational path also computes in exact represented-input arithmetic. Do not report outer-only decisions as evidence that the reference constraints are feasible.
+
+## Legacy example (synthetic; not biological evidence)
 
 ```python
 from rankcert import exact_bounds, certify_cohort
@@ -46,9 +61,9 @@ The classifier uses the strict rule score > cutoff. `calls` additionally abstain
 
 The functions imported from `rankcert` above use floating-point calculations rather than formal machine-verified arithmetic. The opt-in rational module below uses a different numerical contract. Do not equate decision invariance with correctness, empirical bounds with sampling confidence intervals, or retrospective transfer with independent validation.
 
-## Opt-in rational API (integration review candidate)
+## Recommended rational API (integration review candidate)
 
-`rankcert.rational` is available alongside the unchanged legacy API. It does not replace top-level imports. Its score bounds and BA use exact Fraction arithmetic for represented inputs, not for measurement or model-fitting uncertainty.
+`rankcert.rational` is available alongside the unchanged legacy API. It does not replace top-level imports. Its score bounds and BA use exact Fraction arithmetic for represented inputs, not for measurement or model-fitting uncertainty. The legacy independent-cutoff BA field is not part of this rational return contract.
 
 ```python
 from fractions import Fraction
