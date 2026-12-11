@@ -1,0 +1,21 @@
+{
+  "status": "author_review_candidate",
+  "width_mm": 175,
+  "height_mm": 112,
+  "dpi": 600,
+  "nonoverlapping_text_labels": 39,
+  "font": "Liberation Sans",
+  "font_sha256": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144",
+  "matplotlib": "3.10.8",
+  "source_sha256": {
+    "tools/plot_figure1_layout_v11.py": "b724a65d1b9c0b980a19d4b68239cf49766eba6a05a257ffb2c8fd0d4bf656ce",
+    "src/rankcert/rational.py": "4d8e13839f8e995e6c32b2d7f67f0b8d021720bccd821379c2c40ac64370bdcc",
+    "tools/plot_publication_candidate.py": "685bc36e1f970b0ea7de89bb5bd395ba9118a779112282ad3870fc1c3bbcfbdc",
+    "docs/FIGURE1_LAYOUT_V11.md": "7c34266c8adcece141f5f5e6a67a10f55a09613511735719e2da4332d01ac18d"
+  },
+  "outputs": {
+    "methodological_framework.pdf": "17de08d0388ac592e98b02880ce20da3b95ff8faa9f3d3bec83e5b00f3837ceb",
+    "methodological_framework.png": "8c7c2a4f74a73fbf2469481b0035a446ae80889b6c80ab506a48738c388eecc3",
+    "methodological_framework.svg": "d09d39f202d0c1d005a20c7efcbee69b0582d316ab5daedc455be2eaeee9dd16"
+  }
+}

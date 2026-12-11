@@ -1,0 +1,42 @@
+name: Editorial suite integrity audit
+on:
+  push:
+    branches: [review/figure-typography-pilot-2026-12-11]
+  pull_request:
+    branches: [review/rankcert-final-integration-2026-12-10]
+    paths:
+      - 'tools/verify_editorial_suite.py'
+      - 'tools/export_manuscript_metrics.py'
+      - 'results/publication_candidates/2026-12-11-manuscript-metrics/**'
+      - 'tools/editorial_computational_lock.json'
+      - 'tools/plot_editorial_suite.py'
+      - 'tools/editorial_figure_sources.json'
+      - 'results/publication_candidates/2026-12-11-editorial-suite/**'
+      - '.github/workflows/verify-editorial-suite.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event_name == 'push' || github.head_ref == 'review/figure-typography-pilot-2026-12-11'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13.5'
+      - run: python tools/verify_editorial_suite.py --report local_runs/editorial-verification.json
+      - name: Verify manuscript numerical reference
+        run: python tools/export_manuscript_metrics.py --check
+      - name: Check embedded PDF fonts
+        run: |
+          sudo apt-get update && sudo apt-get install -y poppler-utils
+          for f in results/publication_candidates/2026-12-11-editorial-suite/Fig*.pdf; do
+            pdffonts "$f"
+            pdffonts "$f" | grep -q LiberationSans
+            pdffonts "$f" | awk 'NR>2 && NF && $(NF-4)!="yes" {exit 1}'
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: editorial-integrity-report
+          path: local_runs/editorial-verification.json

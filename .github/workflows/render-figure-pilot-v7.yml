@@ -1,0 +1,45 @@
+name: Render V7 paired benchmark pilot
+on:
+  push:
+    branches: [review/figure-typography-pilot-2026-12-11]
+    paths: ['tools/plot_figure_pilot_v7.py', '.github/workflows/render-figure-pilot-v7.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13.5'
+      - run: sudo apt-get update && sudo apt-get install -y fonts-liberation poppler-utils
+      - run: python -m pip install matplotlib==3.10.8 numpy==2.3.5
+      - run: python tools/plot_figure_pilot_v7.py --out results/publication_candidates/2026-12-11-pilot-v7
+      - name: Verify dimensions, fonts and checksums
+        run: |
+          python - <<'PY'
+          import json, hashlib
+          from pathlib import Path
+          from PIL import Image
+          d=Path('results/publication_candidates/2026-12-11-pilot-v7')
+          m=json.loads((d/'manifest.json').read_text())
+          for key,prefix in [('source_sha256',Path('.')),('outputs',d)]:
+              for name,h in m[key].items():
+                  assert hashlib.sha256((prefix/name).read_bytes()).hexdigest()==h
+          assert set(m['outputs'])=={'paired_benchmark.pdf','paired_benchmark.svg','paired_benchmark.png'}
+          with Image.open(d/'paired_benchmark.png') as im:
+              assert abs(im.width-175/25.4*600)<2 and abs(im.height-103/25.4*600)<2
+              assert all(abs(v-600)<1 for v in im.info['dpi'])
+          assert 'Liberation Sans' in (d/'paired_benchmark.svg').read_text()
+          PY
+          pdffonts results/publication_candidates/2026-12-11-pilot-v7/paired_benchmark.pdf | grep -q LiberationSans
+      - name: Preserve review pilot
+        run: |
+          test "$GITHUB_REF" = "refs/heads/review/figure-typography-pilot-2026-12-11"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- results/publication_candidates/2026-12-11-pilot-v7
+          git commit -m 'Preserve V7 paired benchmark pilot'
+          git push origin HEAD:refs/heads/review/figure-typography-pilot-2026-12-11

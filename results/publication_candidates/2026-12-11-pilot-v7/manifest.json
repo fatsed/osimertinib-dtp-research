@@ -1,0 +1,21 @@
+{
+  "status": "unapproved_single_figure_pilot",
+  "width_mm": 175,
+  "height_mm": 103,
+  "dpi": 600,
+  "font": "Liberation Sans",
+  "font_sha256": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144",
+  "matplotlib": "3.10.8",
+  "source_sha256": {
+    "results/publication_candidates/2026-12-11-benchmarks/fixed_cutoff.csv": "b20e4e5e3ed121652014c19bf9837889393f9dfc33a0b35cb5816b162f725deb",
+    "results/publication_candidates/2026-12-11-benchmarks/shared_cutoff.csv": "f2027d3ff96837b0426f234f312b4403c81d9edf1bd0c2467958e97e3fccbd92",
+    "results/publication_candidates/2026-12-11-benchmarks/manifest.json": "e297fecd330e2b7d0e39e197eeea0443837ed75fce592cdf734affb9b95e5bb9",
+    "tools/plot_figure_pilot_v7.py": "8cd4c57087eeac28f6c76cbabbe23a3718f85a0fe2a44d28fc8348195cb8c52a",
+    "docs/FIGURE_PILOT_V7.md": "a0c85ab701f8acb07215b58585ca8149a8b200519bdb723da91ee8499c527c54"
+  },
+  "outputs": {
+    "paired_benchmark.pdf": "47e3c94fc2e13792f2a7f43dda339b5bc21672a971af41d2d5910c1850fa1a1b",
+    "paired_benchmark.png": "627f1e63a44f4e0e3c7b5a36fbe5627ba0271164b225466863c27d9ce6738bb3",
+    "paired_benchmark.svg": "ad5da9a2c5adb2f987fb422788f454eeaf858ba17c58c891523acb65baa56ca7"
+  }
+}
