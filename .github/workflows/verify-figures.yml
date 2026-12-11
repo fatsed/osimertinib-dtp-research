@@ -1,11 +1,23 @@
 name: Verify replay figure rendering
 on:
   push:
-    branches: [main]
+    branches: [main, review/rankcert-final-integration-2026-12-10]
     paths:
       - '.github/workflows/verify-figures.yml'
       - 'tools/plot_verified_replay.py'
       - 'tools/publication.mplstyle'
+      - 'tools/plot_publication_candidate.py'
+      - 'research/independent_benchmarks/results/mile_evaluation_only_audit_2026-12-10.json'
+      - 'research/independent_benchmarks/results/mile_reference_sensitivity_2026-12-10.json'
+  pull_request:
+    branches: [main, review/rankcert-final-integration-2026-12-10]
+    paths:
+      - '.github/workflows/verify-figures.yml'
+      - 'tools/plot_verified_replay.py'
+      - 'tools/publication.mplstyle'
+      - 'tools/plot_publication_candidate.py'
+      - 'research/independent_benchmarks/results/mile_evaluation_only_audit_2026-12-10.json'
+      - 'research/independent_benchmarks/results/mile_reference_sensitivity_2026-12-10.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -24,3 +36,9 @@ jobs:
         with:
           name: verified-replay-figures
           path: local_runs/replay-figures/
+
+      - run: python tools/plot_publication_candidate.py --out local_runs/publication-candidates
+      - uses: actions/upload-artifact@v4
+        with:
+          name: publication-candidate-figures
+          path: local_runs/publication-candidates/
