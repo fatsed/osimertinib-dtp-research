@@ -1,0 +1,88 @@
+{
+  "status": "review_candidate_not_manuscript_freeze",
+  "font_family": "Liberation Sans",
+  "font_sha256": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144",
+  "matplotlib": "3.10.8",
+  "dpi": 600,
+  "dimensions_mm": {
+    "methodological_framework": [
+      175.0,
+      109.0
+    ],
+    "rank_completion_mechanism": [
+      175.0,
+      108.0
+    ],
+    "shared_threshold_geometry": [
+      175.0,
+      124.0
+    ],
+    "matched_benchmark": [
+      175.0,
+      103.0
+    ],
+    "mile_certification": [
+      175.0,
+      127.0
+    ],
+    "scalability_memory": [
+      175.0,
+      100.0
+    ]
+  },
+  "source_sha256": {
+    "results/replay/fresh-2026-12-09/source/solvers.json": "76df33dd8a7330238645c47e9b88e9c16e80cd7094c16f70de6162c2538ce9d2",
+    "results/replay/fresh-2026-12-09/source/shared.json": "42cc1cad4c911e23dbf3327878e782c9f1ad7304922b97d9a443529419dad9c2",
+    "results/replay/fresh-2026-12-09/target/external_alias.json": "c7ccfc7369a47f5d46d9cecf8b14fb80e1614b4738ada349f287f33c1ff9a5bf",
+    "results/replay/fresh-2026-12-09/khan/khan.json": "22bcfde296b4a5ee922b55d18c7bc20d34e135270b600bcd1932fb8439487511",
+    "results/replay/fresh-2026-12-09/core/verification.json": "03d922f54f10fe6eb56b3b0d99c3874056f76d5175f29aeb66e27fef75007965",
+    "results/replay/fresh-2026-12-09/source/verification.json": "99e4814c142bcedf0b7b36e340378318a93eccbd82f0f6291d86ad5645203a62",
+    "results/replay/fresh-2026-12-09/target/verification.json": "99bf3d938ee850cccc4b4c480b33fcc4413d72bdda73cb749f8a155b742f9840",
+    "results/replay/fresh-2026-12-09/khan/verification.json": "2312c56d38daedc6c269ffa8caa149ba094b9daae564c99b77633f97472993fc",
+    "research/contribution_audit/results/scalability_2026-12-10.json": "3b07babcbc57078e270f5235537f8dfe9f5ca01190c88999be9dc0cda7837cb3",
+    "research/contribution_audit/results/rss_audit_2026-12-10.json": "9d5731a4c24da2f1c7fe2644c651c5c035e28418c372f2d7f6646f1c5b8bbaf7",
+    "research/independent_benchmarks/results/mile_evaluation_only_audit_2026-12-10.json": "ba01077bcaa76ae0f8d18e5df65a6cda5a5e4cd59b4a4b90748d56df8484a903",
+    "research/independent_benchmarks/results/mile_reference_sensitivity_2026-12-10.json": "a0d090d6418fc4b5eb97b5b7262495628ac197149f0d0e0c7f2e30a982e964ee",
+    "results/replay/fresh-2026-12-09/provenance.json": "0ea80a813faa080fa94409a510f208b2631bfe7a8e6a58c7656a923b2595556f",
+    "tools/publication_v2.mplstyle": "19c215121cb863a062aee7043b55dd9a24dc6a73e6210f802eff5fcdf5a48b94",
+    "tools/plot_typography_pilot.py": "88c72cbed045800d6cd68f613bbae19c7b71b66684267cf12a71d538c5892816",
+    "tools/plot_publication_candidate.py": "685bc36e1f970b0ea7de89bb5bd395ba9118a779112282ad3870fc1c3bbcfbdc",
+    "tools/plot_benchmark_scale.py": "5c92b928f7390ae6d4dd833c0fc6f6089aacd4d72db722bf69cdfd24d4e26642",
+    "tools/plot_verified_replay.py": "baf29eefb632052a33b4f22c3552daaca3052cf56d4d166819a4f39b19c1c429",
+    "tools/plot_publication_teal.py": "6f287e92d577d37d4aa8e96aaae5c3ff14061a0df92b64882c5a577ef2310f5f",
+    "results/publication_candidates/2026-12-11-teal-v3/manifest.json": "66a80222d4383abba9d8f908734c4f8754dc7e1dce8e627ae0f7f6509eb8cd9c",
+    "src/rankcert/rational.py": "4d8e13839f8e995e6c32b2d7f67f0b8d021720bccd821379c2c40ac64370bdcc",
+    "research/rank_completion/TIE_AWARE_PROOF_REVIEW_2026-12-10.md": "3173af6ed8a265a628e380f4f2b44d878986c005f7b8c5f5e6799e186ddb2523",
+    "docs/PUBLIC_API.md": "65efe0405793e7c96d454f20b92cbcb008a4fb0923df45af4a1910ec7aa8ab8f",
+    "tools/plot_publication_suite_v6.py": "fc8b825e25f4efa6e47e33bb9b39c39045b918d45b8bd96ffe87ee84a46a987b",
+    "tools/plot_publication_suite_v5.py": "f7e95237590d491b6c034c08d90362fd999b592f7f4e842f615b6838a681ebd5",
+    "research/independent_benchmarks/MILE_AFFINE_RESULTS.md": "a389e7e0e696cf43af2cc80f0f87f7156a802ecaf6fcf8449364e4fb85365703",
+    "docs/FIGURE_SUITE_V6.md": "98260ec8fd62b90930059dd7de6d6ad8efb8c2c884e136908fa5ca0715e3f0bc",
+    "results/publication_candidates/2026-12-11-benchmarks/fixed_cutoff.csv": "b20e4e5e3ed121652014c19bf9837889393f9dfc33a0b35cb5816b162f725deb",
+    "results/publication_candidates/2026-12-11-benchmarks/shared_cutoff.csv": "f2027d3ff96837b0426f234f312b4403c81d9edf1bd0c2467958e97e3fccbd92",
+    "results/publication_candidates/2026-12-11-suite-v6/manifest.json": "4a1aecfe4f05340114b57eb5d3675caf49a939bd2cc99fc8beac0bc5e6e0a6ef",
+    "tools/plot_publication_suite_v8.py": "f7389e656cfc33bb0d6126af8745daf278ad432e2c40c915ea5e63d428780ee4",
+    "tools/plot_figure_pilot_v7.py": "8cd4c57087eeac28f6c76cbabbe23a3718f85a0fe2a44d28fc8348195cb8c52a",
+    "docs/FIGURE_SUITE_V8.md": "20d532ac511408c8f86aa17a9ec899d5689efd1e8fba43098f28f9897f0e5ef7"
+  },
+  "outputs": {
+    "matched_benchmark.pdf": "f7231c31549810e635f54b705ac812ff67f265149a85f0227dabb78c1a5d747f",
+    "matched_benchmark.png": "bdabc1ac083deb053886f687156b28c49093fafc85812d59c6347e12855876c5",
+    "matched_benchmark.svg": "269e4a9e4854c929460d7ef4748a91b4876d35409a86680e5a717284c03cd363",
+    "methodological_framework.pdf": "8c27de4ef60e9cb222ec37420302e2497db6d96c4734697f7ffa068bae4a5eb1",
+    "methodological_framework.png": "8397b99378bf221a0d313d7f9f824b46974f60335e63b7b3420a191da7066951",
+    "methodological_framework.svg": "c9f426187cf8dad705c8bf2797af6b804233eeea8644b7e2292ba68ee098940b",
+    "mile_certification.pdf": "dfe7f84d59f4121383f8fb7c8546644cb762bbbad59d0bb0e8f388a49bee0724",
+    "mile_certification.png": "33d032a911c1d4ef5bfca9414ebb3ef439396a2d06ae2ef39939d99dc1d627dc",
+    "mile_certification.svg": "f5163c2ef50d761cc67910983930a4438478d8a0663a5742cf49f5625fc9ae00",
+    "rank_completion_mechanism.pdf": "405d3fa1837a6bc5aef30e1c0406d744649333cec100ffd1038527bc50837201",
+    "rank_completion_mechanism.png": "c1197a30da51ab228d77218c77b6fbf3f23275ae2a09291a86b1316afc2e12fc",
+    "rank_completion_mechanism.svg": "b7cc5afacbc94aed2184fe637af4f0f6734b3332416545531d33cfbc46db6080",
+    "scalability_memory.pdf": "fd1f83d2c6995ab608372f2486b2262eb69c0079c7e69452caf0ea6418b04eb4",
+    "scalability_memory.png": "1ff755a1ae33ceb3c65d4283bea2ad4c94cd5fc63d1980309be97f8b724cf97a",
+    "scalability_memory.svg": "a5d23e1d8faaa322b127f1c58480709864f2dfa2d9cca35e9958732dd7c37669",
+    "shared_threshold_geometry.pdf": "b08a09bc397801e4f3e765a13016d0dbb8fa991be5ac0c65a8d73749b96be4b1",
+    "shared_threshold_geometry.png": "ea60c58bfc0ce32e232190d518c5ec531a30a603634f4b502b3bcb9ed9e1f9ff",
+    "shared_threshold_geometry.svg": "39e0a325f55c4876de67d3ad874bc8908cf2086b0aa83fa3e6b1cb6162f103ed"
+  }
+}
