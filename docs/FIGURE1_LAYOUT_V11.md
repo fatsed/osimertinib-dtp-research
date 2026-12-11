@@ -1,0 +1,7 @@
+# Figure 1 V11 — uncluttered four-panel layout
+
+V10 rejected for overlapping and cramped elements. V11 uses actual plotting axes and two equal rows, a reserved legend strip, no arrows or body text inside the graphic. A renderer-based test rejects any intersecting visible text bounding boxes or text outside the canvas. This is not a guarantee of journal acceptance or a substitute for visual inspection.
+
+Caption: synthetic verified example from V9/V10. Frozen f=(2r_A+r_C)/3; A<B observed, C missing. (a) The five possible placements of C produce scores (5/3, 3/2, 4/3, 3/2, 5/3), respectively. Lines guide the eye between discrete states; highlighted columns indicate ties. (b) Source envelope [0,1/3] and known-negative references (0,1,missing) and (0,1,2) induce shared exact cutoff [4/3,5/3]. Three offset segments for T1 are its interval contributors before union. (c) Evaluation specimens (0,2,1), (0,1,missing), (2,0,1) yield negative, abstain, positive under f>t. (d) Evaluation labels (0,1,1) give attainable BA values 3/4 and 1 for t<5/3, and only 3/4 at t=5/3; the open endpoint marks exclusion. Global extrema [3/4,1] are not a continuous attainable BA set. Independent completions assumed; labels enter BA only. Outer-only bounds remain conditional on feasibility.
+
+Run: python tools/plot_figure1_layout_v11.py --out local_runs/figure1-v11. Prior versions preserved; no model or main change. Actual journal page placement remains outstanding.
