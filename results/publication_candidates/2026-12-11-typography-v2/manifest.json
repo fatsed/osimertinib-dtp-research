@@ -1,0 +1,33 @@
+{
+  "status": "visual_pilot_not_author_approved",
+  "matplotlib": "3.10.8",
+  "font_family": "Liberation Sans",
+  "font_sha256": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144",
+  "font_package": "fonts-liberation\t1:2.1.5-3",
+  "width_mm": 175,
+  "height_mm": 110,
+  "dpi": 600,
+  "source_sha256": {
+    "results/replay/fresh-2026-12-09/source/solvers.json": "76df33dd8a7330238645c47e9b88e9c16e80cd7094c16f70de6162c2538ce9d2",
+    "results/replay/fresh-2026-12-09/source/shared.json": "42cc1cad4c911e23dbf3327878e782c9f1ad7304922b97d9a443529419dad9c2",
+    "results/replay/fresh-2026-12-09/target/external_alias.json": "c7ccfc7369a47f5d46d9cecf8b14fb80e1614b4738ada349f287f33c1ff9a5bf",
+    "results/replay/fresh-2026-12-09/khan/khan.json": "22bcfde296b4a5ee922b55d18c7bc20d34e135270b600bcd1932fb8439487511",
+    "results/replay/fresh-2026-12-09/core/verification.json": "03d922f54f10fe6eb56b3b0d99c3874056f76d5175f29aeb66e27fef75007965",
+    "results/replay/fresh-2026-12-09/source/verification.json": "99e4814c142bcedf0b7b36e340378318a93eccbd82f0f6291d86ad5645203a62",
+    "results/replay/fresh-2026-12-09/target/verification.json": "99bf3d938ee850cccc4b4c480b33fcc4413d72bdda73cb749f8a155b742f9840",
+    "results/replay/fresh-2026-12-09/khan/verification.json": "2312c56d38daedc6c269ffa8caa149ba094b9daae564c99b77633f97472993fc",
+    "results/replay/fresh-2026-12-09/provenance.json": "0ea80a813faa080fa94409a510f208b2631bfe7a8e6a58c7656a923b2595556f",
+    "results/publication_candidates/2026-12-11-benchmarks/manifest.json": "e297fecd330e2b7d0e39e197eeea0443837ed75fce592cdf734affb9b95e5bb9",
+    "results/publication_candidates/2026-12-11-benchmarks/fixed_cutoff.csv": "b20e4e5e3ed121652014c19bf9837889393f9dfc33a0b35cb5816b162f725deb",
+    "results/publication_candidates/2026-12-11-benchmarks/shared_cutoff.csv": "f2027d3ff96837b0426f234f312b4403c81d9edf1bd0c2467958e97e3fccbd92",
+    "tools/publication_v2.mplstyle": "19c215121cb863a062aee7043b55dd9a24dc6a73e6210f802eff5fcdf5a48b94",
+    "tools/plot_benchmark_scale.py": "5c92b928f7390ae6d4dd833c0fc6f6089aacd4d72db722bf69cdfd24d4e26642",
+    "tools/plot_verified_replay.py": "baf29eefb632052a33b4f22c3552daaca3052cf56d4d166819a4f39b19c1c429",
+    "tools/plot_typography_pilot.py": "88c72cbed045800d6cd68f613bbae19c7b71b66684267cf12a71d538c5892816"
+  },
+  "outputs": {
+    "matched_benchmark_v2.pdf": "0356f3bdb9b8ecd8df3f9f8afa4ca751317c5ddaffa1a47b306cb4ebb1f0642d",
+    "matched_benchmark_v2.png": "6fad5860404f146b38f5718098e787c0278a0cf657261df197486c510b399aaf",
+    "matched_benchmark_v2.svg": "548ba0a0c60764384f2de437d0e04e3a1ba616cca78981f57684996385578367"
+  }
+}
