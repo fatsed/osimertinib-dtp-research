@@ -1,0 +1,26 @@
+{
+  "fixed": {
+    "path": "results/publication_candidates/2026-12-11-benchmarks/fixed_cutoff.csv",
+    "git_blob": "30b4fab7f72739cade3ff8b634d3d4a2d5c459b5"
+  },
+  "shared": {
+    "path": "results/publication_candidates/2026-12-11-benchmarks/shared_cutoff.csv",
+    "git_blob": "e91efd85749fa36790695adaf5e088b30a381efc"
+  },
+  "primary": {
+    "path": "research/independent_benchmarks/results/mile_evaluation_only_audit_2026-12-10.json",
+    "git_blob": "e64ef5177deec328fd73d113ba553a24ebd81488"
+  },
+  "historical": {
+    "path": "docs/archived_evidence_verification_2026-12-10.json",
+    "git_blob": "7c8cbf11833bca7404347525e346cdcd01df2a5b"
+  },
+  "ref": {
+    "path": "research/independent_benchmarks/results/mile_reference_sensitivity_2026-12-10.json",
+    "git_blob": "dc7382506f74a5a42519cc67091b2ebdeecdd337"
+  },
+  "platform": {
+    "path": "research/independent_benchmarks/results/mile_affine_2026-12-10.json",
+    "git_blob": "d3984048d0179b27d522ab3c430c84505faa3eb0"
+  }
+}
