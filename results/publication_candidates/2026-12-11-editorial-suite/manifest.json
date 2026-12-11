@@ -1,0 +1,149 @@
+{
+  "status": "author_review_candidate",
+  "source_commit": "74d8f3ba81526fabb6b083b397a97c7bbaa3f0d4",
+  "source_blobs": {
+    "fixed": {
+      "path": "results/publication_candidates/2026-12-11-benchmarks/fixed_cutoff.csv",
+      "blob": "30b4fab7f72739cade3ff8b634d3d4a2d5c459b5"
+    },
+    "shared": {
+      "path": "results/publication_candidates/2026-12-11-benchmarks/shared_cutoff.csv",
+      "blob": "e91efd85749fa36790695adaf5e088b30a381efc"
+    },
+    "mile": {
+      "path": "research/independent_benchmarks/results/mile_evaluation_only_audit_2026-12-10.json",
+      "blob": "e64ef5177deec328fd73d113ba553a24ebd81488"
+    },
+    "reference": {
+      "path": "research/independent_benchmarks/results/mile_reference_sensitivity_2026-12-10.json",
+      "blob": "dc7382506f74a5a42519cc67091b2ebdeecdd337"
+    },
+    "masks": {
+      "path": "research/independent_benchmarks/results/mile_controlled_masks_2026-12-10.json",
+      "blob": "5322ddcd9d7f477474d83842b43796138f0aecd4"
+    },
+    "scale": {
+      "path": "research/contribution_audit/results/scalability_2026-12-10.json",
+      "blob": "2d854b4e0c0380ac0a8432a0ad3381cd55f887be"
+    },
+    "rss": {
+      "path": "research/contribution_audit/results/rss_audit_2026-12-10.json",
+      "blob": "f6badb94cc6c70d59bf5aa44f2ce7b3d002dbafe"
+    },
+    "framework": {
+      "path": "docs/FIGURE1_LAYOUT_V11.md",
+      "blob": "57d18b435f30695941bc680546fa57ada82c5740"
+    },
+    "theory": {
+      "path": "docs/FIGURE_SUITE_V6.md",
+      "blob": "0a1ad3cfc63f202e349860e707a6e2b581a47298"
+    }
+  },
+  "source_sha256": {
+    "results/publication_candidates/2026-12-11-benchmarks/fixed_cutoff.csv": "b20e4e5e3ed121652014c19bf9837889393f9dfc33a0b35cb5816b162f725deb",
+    "results/publication_candidates/2026-12-11-benchmarks/shared_cutoff.csv": "f2027d3ff96837b0426f234f312b4403c81d9edf1bd0c2467958e97e3fccbd92",
+    "research/independent_benchmarks/results/mile_evaluation_only_audit_2026-12-10.json": "ba01077bcaa76ae0f8d18e5df65a6cda5a5e4cd59b4a4b90748d56df8484a903",
+    "research/independent_benchmarks/results/mile_reference_sensitivity_2026-12-10.json": "a0d090d6418fc4b5eb97b5b7262495628ac197149f0d0e0c7f2e30a982e964ee",
+    "research/independent_benchmarks/results/mile_controlled_masks_2026-12-10.json": "8913e088bf533eb5990d2520d6b6850aec61dc8fcb0731c68acdac62726a7702",
+    "research/contribution_audit/results/scalability_2026-12-10.json": "3b07babcbc57078e270f5235537f8dfe9f5ca01190c88999be9dc0cda7837cb3",
+    "research/contribution_audit/results/rss_audit_2026-12-10.json": "9d5731a4c24da2f1c7fe2644c651c5c035e28418c372f2d7f6646f1c5b8bbaf7",
+    "docs/FIGURE1_LAYOUT_V11.md": "7c34266c8adcece141f5f5e6a67a10f55a09613511735719e2da4332d01ac18d",
+    "docs/FIGURE_SUITE_V6.md": "98260ec8fd62b90930059dd7de6d6ad8efb8c2c884e136908fa5ca0715e3f0bc"
+  },
+  "generator_sha256": "5201a2341f9d8512c5e379a046489330b706bb026e6dde0feee1cc9fe4214929",
+  "environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "Pillow": "12.3.0"
+  },
+  "checks": {
+    "Fig1_framework": {
+      "width_mm": 175,
+      "height_mm": 106.00000000000001,
+      "png_px": [
+        4133,
+        2503
+      ],
+      "dpi": 600
+    },
+    "Fig2_rank_completion": {
+      "width_mm": 175,
+      "height_mm": 101.0,
+      "png_px": [
+        4133,
+        2385
+      ],
+      "dpi": 600
+    },
+    "Fig3_shared_threshold": {
+      "width_mm": 175,
+      "height_mm": 119.00000000000001,
+      "png_px": [
+        4133,
+        2811
+      ],
+      "dpi": 600
+    },
+    "Fig4_matched_benchmarks": {
+      "width_mm": 175,
+      "height_mm": 123.0,
+      "png_px": [
+        4133,
+        2905
+      ],
+      "dpi": 600
+    },
+    "Fig5_mile_validation": {
+      "width_mm": 175,
+      "height_mm": 119.00000000000001,
+      "png_px": [
+        4133,
+        2811
+      ],
+      "dpi": 600
+    },
+    "FigS1_scalability": {
+      "width_mm": 175,
+      "height_mm": 88.0,
+      "png_px": [
+        4133,
+        2078
+      ],
+      "dpi": 600
+    },
+    "FigS2_mask_atlas": {
+      "width_mm": 175,
+      "height_mm": 132.0,
+      "png_px": [
+        4133,
+        3118
+      ],
+      "dpi": 600
+    }
+  },
+  "outputs": {
+    "Fig1_framework.pdf": "b4b348bf9cacb011fb7a4051e16804f73d87467a224d9b4687b1415b0230feaa",
+    "Fig1_framework.png": "55f33e2356412e3d6d56a6e7381368742a78f0dce3a41ec093318834dcb6cb87",
+    "Fig1_framework.svg": "236a43c969966370726b2e13bc69e0d566fac8bf66e4cb865ea5cb4e74eeadcc",
+    "Fig2_rank_completion.pdf": "c7ad029a2c566e8c836092f1374719566eb97a9ca2457021cd20950adf123594",
+    "Fig2_rank_completion.png": "2a6f1fe4e38884bc720be4cd8651fe12d9c1a6f7fc0db5c0ffe059c4ceb8fac3",
+    "Fig2_rank_completion.svg": "de897345831333fa4992fc987fd0efea17f31262917c4a6db4c4f13e714e5247",
+    "Fig3_shared_threshold.pdf": "c3779c556a0d993616aa4dde240f389f4c9de0aef63a3493b45d56660f70b2a6",
+    "Fig3_shared_threshold.png": "5ed3ddaa1a53cafb9101191d50460f1ee3a486aee65f239e8a671fa68a779d16",
+    "Fig3_shared_threshold.svg": "677803011cf6798a98a7fe64ae116989167d2faec02b6415e82c8c42c133b057",
+    "Fig4_matched_benchmarks.pdf": "21659a63d8093008dd8ef54323206e8e3982e2b6414e8b94afef7a76b7f00f87",
+    "Fig4_matched_benchmarks.png": "84fd3af4cb4c42ec9bc17ae565820c7dd770e378a62471960370c938a0e9eeda",
+    "Fig4_matched_benchmarks.svg": "95fb98768e6066013f35cb0815ecfa50f98d0c5a53383bbbb121e26b04a9bb32",
+    "Fig5_mile_validation.pdf": "41bd44837dab87723f74bf76f3fe695dec2e1152021d1c6fc1a5a0a868138590",
+    "Fig5_mile_validation.png": "c5d44fa46be8413ec8ef000077865ee5f459f8505a54fdec47ee2404e9afde04",
+    "Fig5_mile_validation.svg": "4adf926f042be1214cb3591d21e07f4a873e4e34a2feecf7808247eee53d8da6",
+    "FigS1_scalability.pdf": "cdf4d9a47085fdf180571dfb1f91157244dc007bd39902d6008074e20ecca50e",
+    "FigS1_scalability.png": "2a47b4c42ffa8948dd408a2269f65ba8f1559fd366496b2626e1b00008859120",
+    "FigS1_scalability.svg": "8db5ac5b0e149cc9b4fac1f1579d75787b579c61db96bd0f5cc745da029dd48f",
+    "FigS2_mask_atlas.pdf": "d17ff427ee74d0cfb6e36b2c57b83ef6ce34d1e381ecbac98f3a09e789ee410f",
+    "FigS2_mask_atlas.png": "6878dd952026d6ed315d63cea761245be24818f1153b6477b61c59b02230773a",
+    "FigS2_mask_atlas.svg": "d673d4ba9f3dcc2e2cd571b0312f526b9e07e174972af3c160c0163b9bf17be7",
+    "overview.png": "daca374e6672489a180ce51b271401bde3337fbdaa429d9bb9c5bb76982de4ed"
+  }
+}
