@@ -1,6 +1,6 @@
 # Reviewer quick start — review candidate, 2026-12-11
 
-This is an entry point for the existing computational evidence, not a release, a new experiment, or a claim that the current unpublished manuscript has been checked. The numerical integration baseline is `0c9ecdb6a577e851d0f3231e5e7514048cc9bae1`. The editorial figure exports are preserved at `4975d9c7563f1ede779a9f564235057cadbcecf7`. All three standard fresh-checkout jobs and the editorial integrity audit passed on `17548a23e16e0c1caf82b98ef046ee481ecc6936`: [standard CI](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48861430563), [integrity CI](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48861430687). The new minimum-version/dependency inventory workflow is a separate gate; its results must be inspected before claiming compatibility.
+This is an entry point for the existing computational evidence, not a release, a new experiment, or a claim that the current unpublished manuscript has been checked. The numerical integration baseline is `0c9ecdb6a577e851d0f3231e5e7514048cc9bae1`. The editorial figure exports are preserved at `4975d9c7563f1ede779a9f564235057cadbcecf7`. All three standard fresh-checkout jobs and the editorial integrity audit passed on `17548a23e16e0c1caf82b98ef046ee481ecc6936`: [standard CI](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48861430563), [integrity CI](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48861430687). The separate [reviewer-readiness workflow](https://github.com/fatsed/osimertinib-dtp-research/actions/runs/48863201748) completed successfully on `0d8fb0439132e752c233076878f51c7489954e6c`: the declared minimum-version wheel check and both dependency-inventory jobs passed. This is scoped Linux evidence, not a general compatibility or license clearance.
 
 ## 1. Get the review candidate
 
@@ -23,7 +23,7 @@ Record the SHA and optionally detach at the reviewed commit for subsequent rerun
 | Inspect and regenerate manuscript artwork | Separate Python 3.13.5 figure environment, Liberation Sans | [Editorial suite](EDITORIAL_SUITE_INTEGRITY_2026-12-11.md) |
 | Independently recount MILE / compare processed replay | Authorized original archive and frozen inputs, not the public package alone | [Offline replay](OFFLINE_EVIDENCE_REPLAY.md), [processed-input replay](FINAL_PROCESSED_INPUT_REPLAY.md) |
 
-Use separate environments for the core, replay and figures. Do not install historical requirements.txt as the recommended replay environment. The historical version snapshot requirements-replay-lock-py313-linux.txt is not a complete wheel-hash or OS lock. The declared floor Python 3.10 / NumPy 1.24 is being tested separately; do not infer all Python/NumPy/platform combinations are certified.
+Use separate environments for the core, replay and figures. Do not install historical requirements.txt as the recommended replay environment. The historical version snapshot requirements-replay-lock-py313-linux.txt is not a complete wheel-hash or OS lock. The declared floor Python 3.10 / NumPy 1.24.0 passed the separate isolated Linux wheel check in the reviewer-readiness run above; do not infer all Python/NumPy/platform combinations are certified.
 
 ### Minimal exact example (synthetic; no biological data)
 
